@@ -18,4 +18,18 @@
     <priority>0.9</priority>
   </url>
 
+  <url>
+    <loc>https://novedit.com.tr//film-yapim</loc>
+    <lastmod>2026-06-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://novedit.com.tr//bilgilendirme</loc>
+    <lastmod>2026-06-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
 </urlset>
