@@ -16,6 +16,9 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://www.novedit.com.tr/film-yapim">
+<meta property="og:site_name" content="NOV PRODUCTION">
+<meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="NOV PRODUCTION | Sinematik Yapay Zeka Film Yapımı">
 <meta property="og:description" content="Kendi filminizin yapımcısı olun. Senaryo, dublaj ve yapay zeka prodüksiyonu dahil uçtan uca film yapım hizmetleri.">
 
@@ -146,37 +149,60 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
 .cinema-intro h1 { font-family: 'Syncopate', sans-serif; font-size: 32px; font-weight: 900; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 15px; }
 .cinema-intro p { font-size: 14px; color: var(--text-muted); max-width: 700px; margin: 0 auto; line-height: 1.8; }
 
-/* ─── SİNEMATİK FİLM SLIDER (KAYDIRMALI PORTFÖY) ─── */
-.film-showcase { position: relative; width: 100%; padding-bottom: 60px; border-bottom: 1px solid var(--glass-border); }
-.slider-container { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; padding: 0 5% 25px 5%; gap: 30px; }
+/* ─── FİLM PORTFÖYÜ (AFİŞ KARTLARI — VİDEOSUZ) ─── */
+.film-showcase { padding: 10px 0 80px; border-bottom: 1px solid var(--glass-border); }
+.showcase-head { text-align: center; margin-bottom: 40px; }
+.showcase-label { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase; color: var(--text-muted); padding: 6px 16px; border: 1px solid var(--glass-border); border-radius: 30px; }
+.film-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 360px)); justify-content: center; gap: 40px; }
 
-/* PC İçin Özel Şık Kaydırma Çubuğu (Scrollbar) */
-.slider-container::-webkit-scrollbar { height: 10px; }
-.slider-container::-webkit-scrollbar-track { background: var(--glass-bg); border-radius: 10px; border: 1px solid var(--glass-border); margin: 0 5%; }
-.slider-container::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 10px; }
-.slider-container::-webkit-scrollbar-thumb:hover { background: var(--theme-color); }
+.film-card { --tint: rgba(255,255,255,0.12); display: flex; flex-direction: column; }
+.poster {
+  position: relative; aspect-ratio: 2 / 3; border-radius: 14px; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center;
+  padding: 30px 22px 26px;
+  background:
+    radial-gradient(ellipse 80% 55% at 50% 38%, var(--tint), transparent 70%),
+    linear-gradient(180deg, #0e0e0e 0%, #050505 55%, #000 100%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+  transition: transform .5s cubic-bezier(.2,.8,.2,1), box-shadow .5s ease, border-color .5s ease;
+}
+.poster::before { /* ışık huzmesi */
+  content: ''; position: absolute; top: -20%; left: 50%; width: 140%; height: 60%; transform: translateX(-50%);
+  background: radial-gradient(ellipse at top, rgba(255,255,255,0.10), transparent 65%); pointer-events: none;
+}
+.poster::after { /* film greni */
+  content: ''; position: absolute; inset: 0; opacity: .09; pointer-events: none; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.film-card:hover .poster { transform: translateY(-8px); border-color: rgba(255,255,255,0.3); box-shadow: 0 35px 70px rgba(0,0,0,0.7), 0 0 50px var(--tint); }
 
-.film-card { flex: 0 0 100%; max-width: 1000px; scroll-snap-align: center; margin: 0 auto; background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
+.poster-top { position: relative; z-index: 1; font-size: 9px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: rgba(255,255,255,0.6); }
+.poster-mid { position: relative; z-index: 1; width: 100%; }
+.poster-line { display: block; width: 40px; height: 1px; margin: 0 auto 22px; background: rgba(255,255,255,0.5); }
+.film-title {
+  font-family: 'Syncopate', sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 700; line-height: 1.15;
+  letter-spacing: 4px; margin-right: -4px; color: #fff; text-transform: uppercase;
+  text-shadow: 0 0 30px var(--tint), 0 2px 20px rgba(0,0,0,0.8);
+  word-break: break-word;
+}
+.film-genre { display: block; margin-top: 16px; font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.65); }
+.poster-bottom { position: relative; z-index: 1; width: 100%; }
+.poster-credits { font-size: 8.5px; line-height: 1.7; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.45); padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.12); }
+.poster-credits b { color: rgba(255,255,255,0.75); font-weight: 700; }
+.poster-brand { margin-top: 12px; font-family: 'Syncopate', sans-serif; font-size: 10px; letter-spacing: 5px; margin-right: -5px; color: #fff; }
 
-/* Video Player Oranı */
-.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #000; }
-.video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+.film-meta { padding: 22px 4px 0; }
+.film-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.film-tag { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--glass-border); color: var(--text-muted); background: var(--glass-bg); }
+.film-synopsis { font-size: 13px; color: #ccc; line-height: 1.8; }
+.film-crew { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--glass-border); }
+.crew-label { color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 2px; font-size: 9px; }
+.crew-value { color: var(--theme-color); font-weight: 700; font-size: 12px; }
 
-/* Film Detayları */
-.film-info { padding: 30px; }
-.film-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; margin-bottom: 20px; gap: 15px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px; }
-.film-title { font-family: 'Syncopate', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: 2px; color: var(--theme-color); text-transform: uppercase; }
-.film-channel { background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 4px; font-size: 10px; font-weight: 700; letter-spacing: 1px; color: var(--text-muted); text-transform: uppercase; border: 1px solid rgba(255,255,255,0.2); }
-
-.film-crew { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-bottom: 20px; }
-.crew-item { font-size: 12px; }
-.crew-label { color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 3px; font-size: 9px; }
-.crew-value { color: var(--theme-color); font-weight: 700; }
-
-.film-synopsis { font-size: 13px; color: #ccc; line-height: 1.8; padding-top: 15px; border-top: 1px dashed var(--glass-border); }
-
-.slider-hint { text-align: center; font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px; margin-top: 20px; display: flex; align-items: center; justify-content: center; gap: 15px; }
-.slider-hint span { display: inline-block; width: 40px; height: 1px; background: var(--glass-border); }
+.showcase-cta { text-align: center; margin-top: 50px; font-size: 13px; color: var(--text-muted); }
+.showcase-cta a { color: #fff; font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 2px; }
+.showcase-cta a:hover { border-color: #fff; }
 
 /* ─── PAKETLER VE FİYATLANDIRMA ─── */
 .pricing-section { padding: 80px 0; }
@@ -264,7 +290,6 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
 
 @media (max-width: 768px) {
   .cinema-intro h1 { font-size: 24px; }
-  .film-header { flex-direction: column; }
   .price-card { padding: 30px 20px; }
   .addon-item { flex: 1 1 100%; }
   
@@ -294,6 +319,8 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
     white-space: nowrap !important; background: rgba(255, 255, 255, 0.08);
     border-radius: 8px; color: #fff; text-align: center;
   }
+  .floating-demo { bottom: calc(85px + env(safe-area-inset-bottom)) !important; right: 16px !important; }
+  .film-grid { grid-template-columns: minmax(0, 340px); gap: 50px; }
 }
 
 @media (max-width: 480px) {
@@ -338,68 +365,81 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
   </div>
 </section>
 
-<!-- FİLM PORTFÖYÜ (KAYDIRMALI SLIDER) -->
-<section id="portfoy" class="film-showcase">
-  <div class="slider-container" id="sliderContainer">
-    
-    <!-- FİLM KARTI 1 -->
-    <article class="film-card">
-      <div class="video-wrapper">
-        <iframe src="" title="KANUNSUZ Film İzle" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-      <div class="film-info">
-        <div class="film-header">
-          <h2 class="film-title">KANUNSUZ</h2>
-          <span class="film-channel">Yayın: NOV Dijital / YouTube</span>
-        </div>
-        
-        <div class="film-crew">
-          <div class="crew-item">
-            <span class="crew-label">Yönetmen</span>
-            <span class="crew-value">NOV PRODUCTİON</span>
-          </div>
-          <div class="crew-item">
-            <span class="crew-label">Senaryo Yazarları</span>
-            <span class="crew-value">Kazım Yaman</span>
-          </div>
-          <div class="crew-item">
-            <span class="crew-label">Dublaj / Ses</span>
-            <span class="crew-value">Premium Neural Voice</span>
-          </div>
-          <div class="crew-item">
-            <span class="crew-label">Tür</span>
-            <span class="crew-value">Aksiyon / Drama</span>
-          </div>
-        </div>
-        
-        <p class="film-synopsis">
-          Kanunların bittiği yerde adalet başlar... Şehrin karanlık sokaklarında kendi kurallarını yazan bir adamın, sisteme karşı verdiği amansız ve epik mücadelenin yapay zeka destekli sinematik hikayesi.
-        </p>
-      </div>
-    </article>
+<!-- FİLM PORTFÖYÜ (AFİŞ KARTLARI) -->
+<section id="portfoy" class="film-showcase" aria-label="Film portföyü">
+  <div class="container">
+    <div class="showcase-head">
+      <span class="showcase-label">Yapımlarımız</span>
+    </div>
 
-    <!-- FİLM KARTI 2 -->
-    <article class="film-card">
-      <div class="video-wrapper">
-        <iframe src="" title="Örnek Film 2" allowfullscreen></iframe>
-      </div>
-      <div class="film-info">
-        <div class="film-header">
-          <h2 class="film-title">KARANLIK YÜZ</h2>
-          <span class="film-channel">Yayın: Özel Gösterim</span>
-        </div>
-        <div class="film-crew">
-          <div class="crew-item"><span class="crew-label">Yönetmen</span><span class="crew-value">NOV Production</span></div>
-          <div class="crew-item"><span class="crew-label">Senaryo</span><span class="crew-value">Kreatif Ekip</span></div>
-        </div>
-        <p class="film-synopsis">Bir diğer portföy çalışmamız. Kullanıcılar mobil cihazlarda parmaklarıyla sola kaydırarak (swipe) bu videolara kolayca geçiş yapabilirler. Tasarım tamamen mobil uyumludur.</p>
-      </div>
-    </article>
+    <div class="film-grid">
 
-  </div>
-  
-  <div class="slider-hint">
-    <span></span> DİĞER FİLMLER İÇİN KAYDIRIN <span></span>
+      <!-- FİLM 1 — KANUNSUZ  (--tint ile afişin renk tonunu değiştirebilirsiniz) -->
+      <article class="film-card" style="--tint: rgba(220, 38, 38, 0.28);">
+        <div class="poster">
+          <div class="poster-top">NOV Production Sunar</div>
+          <div class="poster-mid">
+            <span class="poster-line"></span>
+            <h2 class="film-title">Kanunsuz</h2>
+            <span class="film-genre">Aksiyon · Drama</span>
+          </div>
+          <div class="poster-bottom">
+            <div class="poster-credits">
+              Yönetmen <b>NOV Production</b> · Senaryo <b>Kazım Yaman</b><br>
+              Ses <b>Premium Neural Voice</b>
+            </div>
+            <div class="poster-brand">NOV</div>
+          </div>
+        </div>
+        <div class="film-meta">
+          <div class="film-tags">
+            <span class="film-tag">Yayın: NOV Dijital / YouTube</span>
+          </div>
+          <p class="film-synopsis">Kanunların bittiği yerde adalet başlar... Şehrin karanlık sokaklarında kendi kurallarını yazan bir adamın, sisteme karşı verdiği amansız ve epik mücadelenin yapay zeka destekli sinematik hikayesi.</p>
+          <div class="film-crew">
+            <div><span class="crew-label">Yönetmen</span><span class="crew-value">NOV Production</span></div>
+            <div><span class="crew-label">Senaryo</span><span class="crew-value">Kazım Yaman</span></div>
+            <div><span class="crew-label">Dublaj / Ses</span><span class="crew-value">Premium Neural Voice</span></div>
+            <div><span class="crew-label">Tür</span><span class="crew-value">Aksiyon / Drama</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- FİLM 2 — KARANLIK YÜZ -->
+      <article class="film-card" style="--tint: rgba(99, 102, 241, 0.26);">
+        <div class="poster">
+          <div class="poster-top">NOV Production Sunar</div>
+          <div class="poster-mid">
+            <span class="poster-line"></span>
+            <h2 class="film-title">Karanlık Yüz</h2>
+            <span class="film-genre">Özel Gösterim</span>
+          </div>
+          <div class="poster-bottom">
+            <div class="poster-credits">
+              Yönetmen <b>NOV Production</b> · Senaryo <b>Kreatif Ekip</b>
+            </div>
+            <div class="poster-brand">NOV</div>
+          </div>
+        </div>
+        <div class="film-meta">
+          <div class="film-tags">
+            <span class="film-tag">Yayın: Özel Gösterim</span>
+          </div>
+          <!-- Filmin konusunu buraya yazın -->
+          <p class="film-synopsis">Özel gösterim için hazırlanan, senaryodan dublaja tamamen NOV Production ekibi tarafından üretilen yapay zeka destekli sinema projesi.</p>
+          <div class="film-crew">
+            <div><span class="crew-label">Yönetmen</span><span class="crew-value">NOV Production</span></div>
+            <div><span class="crew-label">Senaryo</span><span class="crew-value">Kreatif Ekip</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- YENİ FİLM EKLEMEK İÇİN: yukarıdaki <article class="film-card"> bloğunu kopyalayıp
+           ismi, türü, ekibi ve konuyu değiştirin. -->
+
+    </div>
+
+    <p class="showcase-cta">Kendi filminizin yapımcısı olmak ister misiniz? <a href="#paketler">Film paketlerini inceleyin →</a></p>
   </div>
 </section>
 
@@ -469,7 +509,7 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
     <div class="shorts-banner">
       <h3>KISA FİLMLER & YOUTUBE SHORTS</h3>
       <p>Sosyal medya algoritmalarını sarsacak dikey formattaki (9:16) kısa filmler, Reels ve Shorts projeleriniz için özel senaryo ve prodüksiyon çözümleri sunuyoruz.</p>
-      <a href="https://wa.me/905331400419" class="btn-whatsapp">WhatsApp'tan Fiyat Alın</a>
+      <a href="https://wa.me/905331400419?text=Merhaba,%20k%C4%B1sa%20film%20/%20Shorts%20projesi%20i%C3%A7in%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener" class="btn-whatsapp">WhatsApp'tan Fiyat Alın</a>
     </div>
   </div>
 </section>
@@ -509,7 +549,7 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
           <li><a href="#portfoy">Film Portföyü</a></li>
           <li><a href="#paketler">Film Yapım Paketleri</a></li>
           <li><a href="portfoy#paketler-muzik">Müzik Klibi Hizmetleri</a></li>
-          <li><a href="portfoy#paketler-dugun">Düğün Klibi Hizmetleri</a></li>
+          <li><a href="portfoy#klipler">Klip Portföyü</a></li>
         </ul>
       </div>
       
@@ -531,7 +571,7 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
 </footer>
 
 <!-- SABİT BİLGİ AL BUTONU -->
-<a href="https://wa.me/905331400419?text=Merhaba,%20film%20yap%C4%B1m%20paketleriniz%20hakk%C4%B1nda%20detayl%C4%B1%20bilgi%20almak%20istiyorum." target="_blank" class="floating-demo">Bilgi Al</a>
+<a href="https://wa.me/905331400419?text=Merhaba,%20film%20yap%C4%B1m%20paketleriniz%20hakk%C4%B1nda%20detayl%C4%B1%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="floating-demo">Bilgi Al</a>
 
 </body>
 </html>
