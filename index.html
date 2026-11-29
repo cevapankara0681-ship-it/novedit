@@ -71,6 +71,18 @@
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Türkiye'nin her yerinden hizmet alabilir miyim?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Süreçlerimiz tamamen online ilerlemekte olup, ham videolarınızı veya ses kayıtlarınızı dijital ortamdan iletmeniz yeterlidir. Türkiye'nin 81 iline ve yurtdışına hizmet sunuyoruz." } },
+    { "@type": "Question", "name": "Film ve Müzik üretim süreci nasıl işliyor?", "acceptedAnswer": { "@type": "Answer", "text": "Müzik projelerinde bize konuyu (veya ses kaydınızı) iletmeniz yeterlidir. Film projelerinde ise taslak senaryoyu onayladıktan sonra üretim süreci başlar." } },
+    { "@type": "Question", "name": "Videoların ve projelerin teslim süresi nedir?", "acceptedAnswer": { "@type": "Answer", "text": "Klip ve düğün montajları genellikle 3 ila 7 iş günü içinde, tam metrajlı yapay zeka film projeleri yaklaşık 15 iş günü içinde teslim edilir." } }
+  ]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&family=Syncopate:wght@700;900&display=swap" rel="stylesheet">
@@ -236,6 +248,77 @@ section { padding: 100px 0; position: relative; }
 ::-webkit-scrollbar-track { background: var(--bg-pure); }
 ::-webkit-scrollbar-thumb { background: var(--theme-color); border-radius: 10px; }
 
+/* ─── HERO EK ÖĞELER ─── */
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 10px; margin-bottom: 26px;
+  padding: 8px 16px; border-radius: 40px; border: 1px solid var(--glass-border);
+  background: rgba(0,0,0,0.45); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #e5e7eb;
+}
+.live-dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; flex: none; }
+.live-dot::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 1px solid #22c55e; animation: pulse 2s ease-out infinite; }
+.live-dot.off { background: #9ca3af; }
+.live-dot.off::after { display: none; }
+@keyframes pulse { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.8); opacity: 0; } }
+.scroll-cue { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); z-index: 2; width: 22px; height: 36px; border: 1px solid rgba(255,255,255,.35); border-radius: 12px; }
+.scroll-cue::before { content: ''; position: absolute; top: 7px; left: 50%; width: 3px; height: 7px; margin-left: -1.5px; border-radius: 2px; background: #fff; animation: cue 1.8s ease-in-out infinite; }
+@keyframes cue { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(12px); } }
+
+/* ─── RAKAMLARLA NOV ─── */
+.stats-section { padding: 0; background: var(--bg-pure); border-top: 1px solid var(--glass-border); }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stat { padding: 46px 20px; text-align: center; border-right: 1px solid var(--glass-border); }
+.stat:last-child { border-right: 0; }
+.stat-num { font-family: 'Syncopate', sans-serif; font-size: 40px; font-weight: 700; line-height: 1; color: #fff; text-shadow: 0 0 20px var(--theme-glow); font-variant-numeric: tabular-nums; }
+.stat-num small { font-size: 22px; margin-left: 2px; }
+.stat-label { margin-top: 12px; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); }
+
+/* ─── ÇALIŞMA SÜRECİ ─── */
+.process-section { background: var(--bg-gradient); }
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: step; position: relative; }
+.process-grid::before { content: ''; position: absolute; top: 27px; left: 12%; right: 12%; height: 1px; background: linear-gradient(90deg, transparent, var(--glass-border) 15%, var(--glass-border) 85%, transparent); }
+.process-step { position: relative; text-align: center; padding: 0 10px; }
+.process-num {
+  position: relative; z-index: 1; width: 54px; height: 54px; margin: 0 auto 22px; border-radius: 50%;
+  display: grid; place-items: center; background: #050505; border: 1px solid rgba(255,255,255,.3);
+  font-family: 'Syncopate', sans-serif; font-size: 13px; font-weight: 700; box-shadow: 0 0 18px rgba(255,255,255,.08);
+}
+.process-step h3 { font-size: 14px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; }
+.process-step p { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+
+/* ─── EKİBİMİZ ─── */
+.team-section { background: var(--bg-pure); border-top: 1px solid var(--glass-border); }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.team-card { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 16px; padding: 30px 26px; transition: all .4s ease; }
+.team-card:hover { border-color: rgba(255,255,255,.3); transform: translateY(-6px); }
+.team-icon { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 18px; border: 1px solid var(--glass-border); background: rgba(255,255,255,.04); }
+.team-icon svg { width: 22px; height: 22px; stroke: #fff; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.team-card h3 { font-size: 15px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+.team-card p { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+.team-note { margin-top: 34px; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted); text-align: center; }
+.team-note strong { color: #fff; font-weight: 700; }
+
+/* ─── SON TESLİMLER ─── */
+.recent-section { padding: 70px 0; background: var(--bg-gradient); border-top: 1px solid var(--glass-border); }
+.recent-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 26px; }
+.recent-head .section-title { font-size: 24px; margin-bottom: 4px; }
+.recent-link { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); padding-bottom: 2px; transition: border-color .3s; }
+.recent-link:hover { border-color: #fff; }
+.recent-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.recent-item {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 10px;
+  background: var(--glass-bg); border: 1px solid var(--glass-border); text-decoration: none; color: #fff; transition: all .3s ease;
+}
+.recent-item:hover { border-color: rgba(255,255,255,.3); background: var(--glass-hover); }
+.recent-play { width: 30px; height: 30px; border-radius: 50%; flex: none; display: grid; place-items: center; background: rgba(255,255,255,.08); }
+.recent-play svg { width: 11px; height: 11px; fill: #fff; margin-left: 2px; }
+.recent-item b { display: block; font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.recent-item small { display: block; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); }
+.recent-item > span:last-child { min-width: 0; }
+
+/* SSS butonu (erişilebilirlik) */
+button.faq-question { width: 100%; background: none; border: 0; text-align: left; font-family: inherit; }
+
 /* ─── MOBİL UYUM VE MOBİL YAPIŞKAN MENÜ ─── */
 @media (max-width: 900px) {
   .hero-h1 { font-size: 26px; letter-spacing: 2px; }
@@ -268,6 +351,27 @@ section { padding: 100px 0; position: relative; }
     background: rgba(255, 255, 255, 0.08); border-radius: 8px; color: #fff; text-align: center; text-decoration: none; font-weight: 600;
   }
   .floating-demo { bottom: 85px; right: 20px; padding: 12px 20px; font-size: 11px; }
+
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat { padding: 32px 12px; border-bottom: 1px solid var(--glass-border); }
+  .stat:nth-child(2n) { border-right: 0; }
+  .stat:nth-child(n+3) { border-bottom: 0; }
+  .stat-num { font-size: 30px; }
+  .stat-label { font-size: 10px; letter-spacing: 1.5px; }
+
+  .process-grid { grid-template-columns: 1fr; gap: 28px; }
+  .process-grid::before { top: 0; bottom: 0; left: 27px; right: auto; width: 1px; height: auto; background: var(--glass-border); }
+  .process-step { display: grid; grid-template-columns: 54px 1fr; gap: 0 18px; text-align: left; padding: 0; }
+  .process-num { margin: 0; grid-row: span 2; }
+  .process-step h3 { margin: 6px 0 4px; }
+  section { padding: 70px 0; }
+  .hero-video { min-height: 100svh; }
+  .scroll-cue { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .fade-up { opacity: 1; transform: none; }
 }
 @media (min-width: 769px) { .mobile-sticky-nav { display: none; } }
 </style>
@@ -321,6 +425,7 @@ section { padding: 100px 0; position: relative; }
   </video>
 
   <div class="hero-overlay">
+    <div class="hero-badge fade-up"><span class="live-dot" id="liveDot"></span><span id="liveText">359 klip teslim edildi</span></div>
     <h1 class="hero-h1 fade-up">VİZYONUNUZU <span>YAPAY ZEKA</span> İLE GERÇEĞE DÖNÜŞTÜRÜN</h1>
     <p class="hero-subtitle fade-up" style="transition-delay: 0.1s;">Kusursuz dudak senkronizasyonu, sıfırdan yapay zeka filmleri, özel müzik üretimleri ve Türkiye geneli profesyonel video kurgu hizmeti. Standartların ötesine geçin.</p>
     
@@ -333,6 +438,29 @@ section { padding: 100px 0; position: relative; }
       <a href="portfoy" class="cta-btn secondary-glass" title="Örnek Videoları İncele">
         <span aria-hidden="true">💎</span> Müzik Klibine Sahip Ol
       </a>
+    </div>
+  </div>
+  <a href="#rakamlar" class="scroll-cue" aria-label="Aşağı kaydır"></a>
+</section>
+
+<!-- RAKAMLARLA NOV -->
+<section id="rakamlar" class="stats-section" aria-label="Rakamlarla NOV Production">
+  <div class="container stats-grid">
+    <div class="stat">
+      <div class="stat-num"><span data-count="359">359</span></div>
+      <div class="stat-label">Tamamlanan Klip</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num"><span data-count="20">20</span><small>+</small></div>
+      <div class="stat-label">Sürekli Müşteri</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num"><span data-count="81">81</span></div>
+      <div class="stat-label">İle Online Hizmet</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">7<small>/7</small></div>
+      <div class="stat-label">09:00 – 24:00 Destek</div>
     </div>
   </div>
 </section>
@@ -385,7 +513,7 @@ section { padding: 100px 0; position: relative; }
       </a>
 
       <!-- HİZMET 4: DÜĞÜN & VİDEO -->
-      <a href="portfoy#paketler-dugun" class="service-col">
+      <a href="https://wa.me/905331400419?text=Merhaba,%20d%C3%BC%C4%9F%C3%BCn%20hikayesi%20ve%20kurgu%20hizmetiniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="service-col">
         <span class="service-icon" aria-hidden="true">💍</span>
         <h3 class="service-col-title">Düğün Hikayesi & Kurgu</h3>
         <ul class="service-list">
@@ -422,6 +550,97 @@ section { padding: 100px 0; position: relative; }
   </div>
 </section>
 
+<!-- ÇALIŞMA SÜRECİ -->
+<section id="surec" class="process-section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">Nasıl Çalışıyoruz</span>
+      <h2 class="section-title">4 Adımda Projeniz Hazır</h2>
+      <p class="section-subtitle">Her proje bir müşteri temsilcisiyle başlar, ekibimizin elinden geçer ve onayınızla teslim edilir.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step fade-up">
+        <div class="process-num">01</div>
+        <h3>Görüşme</h3>
+        <p>WhatsApp üzerinden müşteri temsilcimizle fikrinizi, şarkınızı ve beklentinizi konuşuruz.</p>
+      </div>
+      <div class="process-step fade-up" style="transition-delay:.08s">
+        <div class="process-num">02</div>
+        <h3>Planlama</h3>
+        <p>Paket ve teslim tarihi netleşir; fotoğraf, ses kaydı veya senaryo gibi materyaller toplanır.</p>
+      </div>
+      <div class="process-step fade-up" style="transition-delay:.16s">
+        <div class="process-num">03</div>
+        <h3>Üretim &amp; Kurgu</h3>
+        <p>Yapay zeka üretimi, kurgu ve renk çalışması ekibimiz tarafından yapılır; ara aşamalarda bilgilendirilirsiniz.</p>
+      </div>
+      <div class="process-step fade-up" style="transition-delay:.24s">
+        <div class="process-num">04</div>
+        <h3>Onay &amp; Teslim</h3>
+        <p>Önizlemeyi incelersiniz, son dokunuşlar yapılır ve projeniz yüksek kalitede teslim edilir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EKİBİMİZ -->
+<section id="ekibimiz" class="team-section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">Ekibimiz</span>
+      <h2 class="section-title">Projenizin Arkasındaki Ekip</h2>
+      <p class="section-subtitle">Her işte farklı uzmanlıklar bir arada çalışır. Sizinle tek bir temsilci ilgilenir, arka planda ekibimiz üretir.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card fade-up">
+        <div class="team-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Müşteri Temsilcisi</h3>
+        <p>İlk mesajdan teslimata kadar tek muhatabınız. Süreci takip eder, sorularınızı yanıtlar.</p>
+      </div>
+      <div class="team-card fade-up" style="transition-delay:.08s">
+        <div class="team-icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div>
+        <h3>Kurgu &amp; Montaj</h3>
+        <p>Ritim, geçiş ve renk çalışmalarıyla görüntüleri müziğe oturtan editörler.</p>
+      </div>
+      <div class="team-card fade-up" style="transition-delay:.16s">
+        <div class="team-icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
+        <h3>Yapay Zeka Üretim</h3>
+        <p>Yüz koruma, dudak senkronu ve sahne üretimini yapay zeka modelleriyle hazırlayan ekip.</p>
+      </div>
+      <div class="team-card fade-up" style="transition-delay:.24s">
+        <div class="team-icon"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <h3>Ses &amp; Müzik</h3>
+        <p>Şarkı üretimi, dublaj ve mastering işlerinde stüdyo kalitesini hedefleyen ses ekibi.</p>
+      </div>
+    </div>
+    <div class="team-note fade-up">
+      <span class="live-dot" id="liveDot2"></span>
+      <span id="liveText2">Müşteri temsilcimiz her gün <strong>09:00 – 24:00</strong> arası yanıt veriyor.</span>
+    </div>
+  </div>
+</section>
+
+<!-- SON TESLİMLER -->
+<section class="recent-section" aria-label="Son teslim edilen klipler">
+  <div class="container">
+    <div class="recent-head fade-up">
+      <div>
+        <span class="section-label">Portföyden</span>
+        <h2 class="section-title">Son Teslim Edilen Klipler</h2>
+      </div>
+      <a href="portfoy#klipler" class="recent-link">Tüm klipleri izle →</a>
+    </div>
+    <div class="recent-list fade-up">
+      <a href="portfoy#klipler" class="recent-item"><span class="recent-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Adını Sevdim Ben</b><small>Diamond Paket</small></span></a>
+      <a href="portfoy#klipler" class="recent-item"><span class="recent-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Beni Allah Korudu</b><small>Diamond Paket</small></span></a>
+      <a href="portfoy#klipler" class="recent-item"><span class="recent-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Gözü Sürmelim</b><small>Gold Paket</small></span></a>
+      <a href="portfoy#klipler" class="recent-item"><span class="recent-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Çaylavyu</b><small>Gold Paket</small></span></a>
+      <a href="portfoy#klipler" class="recent-item"><span class="recent-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Delicesine</b><small>Eko Paket</small></span></a>
+      <a href="portfoy#klipler" class="recent-item"><span class="recent-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span><b>Yarim Olsaydın</b><small>Eko Paket</small></span></a>
+    </div>
+  </div>
+</section>
+
 <!-- SIK SORULAN SORULAR -->
 <section id="sss" class="faq-section">
   <div class="container">
@@ -431,15 +650,15 @@ section { padding: 100px 0; position: relative; }
     </div>
     <div class="faq-list">
       <div class="faq-item fade-up">
-        <div class="faq-question">Türkiye'nin her yerinden hizmet alabilir miyim? <span class="faq-toggle">+</span></div>
+        <button type="button" class="faq-question" aria-expanded="false">Türkiye'nin her yerinden hizmet alabilir miyim? <span class="faq-toggle">+</span></button>
         <div class="faq-answer">Evet. Süreçlerimiz tamamen online ilerlemekte olup, ham videolarınızı veya ses kayıtlarınızı dijital ortamdan iletmeniz yeterlidir. Türkiye'nin 81 iline ve yurtdışına kusursuz hizmet sunuyoruz.</div>
       </div>
       <div class="faq-item fade-up">
-        <div class="faq-question">Film ve Müzik üretim süreci nasıl işliyor? <span class="faq-toggle">+</span></div>
+        <button type="button" class="faq-question" aria-expanded="false">Film ve Müzik üretim süreci nasıl işliyor? <span class="faq-toggle">+</span></button>
         <div class="faq-answer">Müzik projelerinde bize konuyu (veya ses kaydınızı) iletmeniz yeterlidir. Film projelerinde ise taslak senaryoyu onayladıktan sonra üretim süreci başlar. Tüm süreçlerde ekibimiz sizi adım adım bilgilendirir.</div>
       </div>
       <div class="faq-item fade-up">
-        <div class="faq-question">Videoların ve projelerin teslim süresi nedir? <span class="faq-toggle">+</span></div>
+        <button type="button" class="faq-question" aria-expanded="false">Videoların ve projelerin teslim süresi nedir? <span class="faq-toggle">+</span></button>
         <div class="faq-answer">Klip ve düğün montajları genellikle 3 ila 7 iş günü içinde teslim edilirken, tam metrajlı yapay zeka film projeleri yaklaşık 15 iş günü sürmektedir.</div>
       </div>
     </div>
@@ -464,7 +683,7 @@ section { padding: 100px 0; position: relative; }
         </div>
       </div>
       
-      <a href="https://wa.me/905331400419" class="cta-btn primary-diamond" title="WhatsApp Müşteri Temsilcisi">
+      <a href="https://wa.me/905331400419" target="_blank" rel="noopener" class="cta-btn primary-diamond" title="WhatsApp Müşteri Temsilcisi">
         WhatsApp'tan Ulaşın
       </a>
     </div>
@@ -488,7 +707,7 @@ section { padding: 100px 0; position: relative; }
           <li><a href="film-yapim">Yapay Zeka Film Yapımı</a></li>
           <li><a href="muzik-yapim">AI Müzik & Dublaj</a></li>
           <li><a href="portfoy#paketler-muzik">Müzik Klibi Hizmetleri</a></li>
-          <li><a href="portfoy#paketler-dugun">Düğün Klibi Hizmetleri</a></li>
+          <li><a href="portfoy#klipler">Klip Portföyü</a></li>
         </ul>
       </div>
       
@@ -517,7 +736,7 @@ section { padding: 100px 0; position: relative; }
 </footer>
 
 <!-- ORTAK SABİT BİLGİ AL BUTONU -->
-<a href="https://wa.me/905331400419?text=Merhaba,%20NOV%20Production%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="floating-demo">Bilgi Al</a>
+<a href="https://wa.me/905331400419?text=Merhaba,%20NOV%20Production%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="floating-demo">Bilgi Al</a>
   
 <script>
 (function() {
@@ -535,10 +754,47 @@ section { padding: 100px 0; position: relative; }
     q.addEventListener('click', function() {
       var item = this.closest('.faq-item');
       var isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(function(o) { o.classList.remove('open'); });
-      if (!isOpen) { item.classList.add('open'); }
+      document.querySelectorAll('.faq-item.open').forEach(function(o) {
+        o.classList.remove('open');
+        o.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) { item.classList.add('open'); this.setAttribute('aria-expanded', 'true'); }
     });
   });
+
+  /* Rakam sayacı (ekrana gelince 0'dan sayar) */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counters = document.querySelectorAll('[data-count]');
+  function runCount(el) {
+    var target = +el.getAttribute('data-count'), start = null, dur = 1600;
+    function step(t) {
+      if (!start) start = t;
+      var p = Math.min((t - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if (!reduce && 'IntersectionObserver' in window) {
+    var cObs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) { if (e.isIntersecting) { runCount(e.target); cObs.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    counters.forEach(function(el) { el.textContent = '0'; cObs.observe(el); });
+  }
+
+  /* Çevrimiçi durumu (Türkiye saatiyle 09:00 – 24:00) */
+  var hour = 12;
+  try {
+    hour = +new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Europe/Istanbul' }).format(new Date());
+  } catch (err) {}
+  var online = hour >= 9 && hour <= 23;
+  ['liveDot', 'liveDot2'].forEach(function(id) { var d = document.getElementById(id); if (d && !online) d.classList.add('off'); });
+  var t1 = document.getElementById('liveText');
+  if (t1) t1.textContent = online ? 'Şu an çevrimiçiyiz · 359 klip teslim edildi' : '359 klip teslim edildi · Sabah 09:00\'da dönüş yapıyoruz';
+  var t2 = document.getElementById('liveText2');
+  if (t2) t2.innerHTML = online
+    ? 'Müşteri temsilcimiz <strong>şu an çevrimiçi</strong>. Her gün 09:00 – 24:00 arası yanıt veriyoruz.'
+    : 'Şu an mesai dışındayız. Mesajınızı bırakın, <strong>09:00</strong>\'da dönüş yapalım.';
 })();
 </script>
 
