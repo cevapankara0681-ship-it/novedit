@@ -10,9 +10,10 @@
 </script>
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="google-site-verification" content="eFs4S7evlMEZ7f52gHJspAEyF8xWQIANzplqstJ22Yw" />
+<meta name="theme-color" content="#000000">
 
 <title>NOV PRODUCTION | Profesyonel Yapay Zeka Müzik ve Düğün Klibi Edit Hizmetleri</title>
 <meta name="description" content="Türkiye geneli profesyonel video kurgu, yapay zeka destekli müzik klibi ve sinematik düğün hikayesi edit hizmetleri. NOV Production özel paketlerini keşfedin.">
@@ -35,253 +36,375 @@
 
 <meta name="twitter:card" content="summary_large_image">
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "NOV PRODUCTION",
+  "url": "https://www.novedit.com.tr/portfoy",
+  "telephone": "+905331400419",
+  "areaServed": "TR",
+  "parentOrganization": { "@type": "Organization", "name": "Yaman Medya Ajansı" },
+  "description": "Yapay zeka destekli müzik klibi ve sinematik düğün hikayesi kurgu hizmetleri."
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800;900&family=Syncopate:wght@700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&family=Syncopate:wght@700&display=swap" rel="stylesheet">
 
 <style>
 /* ─── KÖK RENKLER VE TEMEL AYARLAR ─── */
 :root {
   --bg-pure: #000000;
   --bg-gradient: linear-gradient(145deg, #050505 0%, #111111 100%);
-  
-  /* Sitenin Genel Parlak Beyaz Teması */
+
   --theme-color: #ffffff;
   --theme-glow: rgba(255, 255, 255, 0.4);
 
-  /* Diamond Paket Renk */
   --diamond-color: #ffffff;
   --diamond-glow: rgba(255, 255, 255, 0.4);
-  
-  /* Diğer Paketler */
   --gold-color: #fbd341;
   --gold-glow: rgba(251, 211, 65, 0.4);
   --silver-color: #d1d5db;
   --silver-glow: rgba(209, 213, 219, 0.4);
-  
-  /* Genel Metin ve Arka Planlar */
+
   --text-main: #ffffff;
   --text-muted: #9ca3af;
   --glass-bg: rgba(255, 255, 255, 0.02);
   --glass-border: rgba(255, 255, 255, 0.08);
+
+  /* Vitrin şeridinin kenar boşluğu: container ile hizalı */
+  --edge: max(5vw, calc((100vw - 1300px) / 2));
+  --mobile-bar: 64px;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
-html { scroll-behavior: smooth; background-color: var(--bg-pure); }
+html { scroll-behavior: smooth; background-color: var(--bg-pure); -webkit-text-size-adjust: 100%; }
 body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6; overflow-x: hidden; min-height: 100vh; }
+body.no-scroll { overflow: hidden; }
+img { max-width: 100%; display: block; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 .container { width: 90%; max-width: 1300px; margin: auto; }
+:focus-visible { outline: 2px solid var(--theme-color); outline-offset: 3px; }
 
 /* ─── ÜST NAVİGASYON ─── */
-.top-nav {
-  padding: 20px 0;
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 100;
-}
-.nav-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
+.top-nav { padding: 20px 0; position: absolute; top: 0; left: 0; width: 100%; z-index: 100; }
+.nav-container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
 .back-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--text-muted);
-  text-decoration: none;
-  border: 1px solid var(--glass-border);
-  padding: 8px 18px;
-  border-radius: 30px;
-  background: var(--glass-bg);
-  backdrop-filter: blur(5px);
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px;
+  color: var(--text-muted); text-decoration: none;
+  border: 1px solid var(--glass-border); padding: 8px 18px; border-radius: 30px;
+  background: var(--glass-bg); backdrop-filter: blur(5px);
   transition: all 0.3s ease;
 }
-.back-btn:hover {
-  color: #000;
-  background: var(--theme-color);
-  border-color: var(--theme-color);
-  box-shadow: 0 0 15px var(--theme-glow);
-}
-
-.nav-right-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-}
+.back-btn:hover { color: #000; background: var(--theme-color); border-color: var(--theme-color); box-shadow: 0 0 15px var(--theme-glow); }
+.nav-right-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .nav-link {
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--text-muted);
-  text-decoration: none;
-  padding: 6px 14px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--glass-border);
-  backdrop-filter: blur(5px);
-  transition: all 0.3s ease;
-  white-space: nowrap;
+  font-size: 11px; font-weight: 600; color: var(--text-muted); text-decoration: none;
+  padding: 6px 14px; border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03); border: 1px solid var(--glass-border);
+  backdrop-filter: blur(5px); transition: all 0.3s ease; white-space: nowrap;
 }
-.nav-link:hover {
-  color: #fff;
-  border-color: var(--theme-color);
-  background: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 0 10px rgba(255,255,255,0.2);
-}
-
-/* ─── YANDAN SABİT ETIKETLER (SIDE NAV) ─── */
-.side-nav-tags {
-  position: fixed;
-  right: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 999;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.side-tag-link {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(10, 10, 10, 0.85);
-  backdrop-filter: blur(10px);
-  border: 1px solid var(--glass-border);
-  color: #fff;
-  padding: 10px 16px;
-  border-radius: 25px;
-  font-size: 11px;
-  font-weight: 700;
-  text-decoration: none;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.6);
-  transition: all 0.3s ease;
-  white-space: nowrap;
-}
-.side-tag-link:hover {
-  background: var(--theme-color);
-  color: #000;
-  border-color: var(--theme-color);
-  box-shadow: 0 0 15px var(--theme-glow);
-  transform: translateX(-5px);
-}
-.side-tag-link .dot {
-  width: 6px;
-  height: 6px;
-  background-color: var(--theme-color);
-  border-radius: 50%;
-}
-.side-tag-link:hover .dot {
-  background-color: #000;
-}
+.nav-link:hover { color: #fff; border-color: var(--theme-color); background: rgba(255, 255, 255, 0.1); box-shadow: 0 0 10px rgba(255,255,255,0.2); }
 
 /* ─── LOGO ─── */
-.brand-header {
-  text-align: center;
-  padding: 110px 0 40px;
-  background: transparent;
-  position: relative;
-}
+.brand-header { text-align: center; padding: 110px 0 30px; position: relative; }
+.logo-wrapper { display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .brand-logo-main {
-  font-family: 'Syncopate', sans-serif;
-  font-size: 70px;
-  font-weight: 900;
-  letter-spacing: 12px;
-  color: var(--theme-color);
-  text-shadow: 0 0 30px var(--theme-glow);
-  line-height: 1;
-}
-.logo-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  font-family: 'Syncopate', sans-serif; font-size: 70px; font-weight: 700;
+  letter-spacing: 12px; color: var(--theme-color); text-shadow: 0 0 30px var(--theme-glow); line-height: 1;
+  margin-right: -12px;
 }
 .logo-subtext {
-  font-family: 'Syncopate', sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 16px;
-  margin-top: 10px;
-  color: #ffffff;
-  margin-right: -16px; 
+  font-family: 'Syncopate', sans-serif; font-size: 14px; font-weight: 700;
+  letter-spacing: 16px; margin-top: 10px; color: #ffffff; margin-right: -16px;
 }
+.brand-tagline { margin-top: 18px; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); }
 
-/* ─── PAKET BÖLÜMÜ BAŞLIKLARI ─── */
-.section-title-wrapper {
-  text-align: center;
-  margin: 60px 0 35px;
+/* ─── BÖLÜM BAŞLIKLARI ─── */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted);
 }
-.section-title {
-  font-size: 28px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: #ffffff;
-  margin-bottom: 10px;
-}
+.eyebrow::before { content: ''; width: 22px; height: 1px; background: currentColor; }
+.section-title-wrapper { text-align: center; margin: 60px 0 35px; }
+.section-title { font-size: 28px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff; margin-bottom: 10px; }
+.panel-title { font-size: 26px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #fff; line-height: 1.25; margin: 8px 0 6px; }
+.panel-subtitle { font-size: 13px; color: var(--text-muted); max-width: 560px; }
 
-/* ─── KART DÜZENİ ─── */
-.packages-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 30px;
-  margin-bottom: 30px;
-}
+/* =========================================================
+   KLİP VİTRİNİ (YATAY KAYDIRMALI)
+   ========================================================= */
+.reel-section { padding: 20px 0 50px; position: relative; }
+.reel-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 22px; }
+.reel-tools { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 
-.card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+
+.reel-arrows { display: flex; gap: 8px; }
+.reel-arrow {
+  width: 42px; height: 42px; border-radius: 50%;
+  display: grid; place-items: center;
+  border: 1px solid var(--glass-border); background: rgba(255,255,255,0.04);
+  transition: all .25s ease;
+}
+.reel-arrow svg { width: 18px; height: 18px; }
+.reel-arrow:hover:not(:disabled) { background: #fff; color: #000; box-shadow: 0 0 16px var(--theme-glow); }
+.reel-arrow:disabled { opacity: .3; cursor: default; }
+
+.reel-track {
+  display: flex; gap: 20px;
+  overflow-x: auto; overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--edge);
+  padding: 10px var(--edge) 18px;
+  scrollbar-width: none; -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  cursor: grab;
+}
+.reel-track::-webkit-scrollbar { display: none; }
+.reel-track.dragging { cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; }
+.reel-track.dragging .reel-card { pointer-events: none; }
+
+.reel-card {
+  --accent: #fff;
+  flex: 0 0 clamp(270px, 29vw, 400px);
+  scroll-snap-align: start;
+  text-align: left;
   border-radius: 16px;
-  padding: 40px 30px;
-  position: relative;
+  background: #070707;
+  border: 1px solid var(--glass-border);
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease;
+  user-select: none; -webkit-user-select: none;
+}
+.reel-card[hidden] { display: none; }
+.reel-card:hover, .reel-card:focus-visible {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 26px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.reel-thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
+.reel-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease, filter .4s ease; filter: saturate(.9) brightness(.85); }
+.reel-card:hover .reel-thumb img { transform: scale(1.06); filter: saturate(1.05) brightness(1); }
+.reel-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, transparent 35%, transparent 55%, rgba(0,0,0,.75) 100%); }
+.reel-badge {
+  position: absolute; top: 12px; left: 12px;
+  font-size: 10px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;
+  padding: 5px 10px; border-radius: 6px;
+  background: var(--accent); color: #000;
+  box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 50%, transparent);
+}
+.reel-num { position: absolute; bottom: 10px; right: 14px; font-family: 'Syncopate', sans-serif; font-size: 12px; letter-spacing: 2px; color: rgba(255,255,255,.7); }
+.reel-play {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 62px; height: 62px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(255,255,255,.12); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,.35);
+  transition: all .35s ease;
+}
+.reel-play svg { width: 22px; height: 22px; margin-left: 3px; fill: #fff; transition: fill .35s ease; }
+.reel-card:hover .reel-play { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 30px color-mix(in srgb, var(--accent) 60%, transparent); transform: translate(-50%, -50%) scale(1.08); }
+.reel-card:hover .reel-play svg { fill: #000; }
+.reel-meta { display: block; padding: 14px 16px 16px; }
+.reel-title { display: block; font-size: 16px; font-weight: 800; color: #fff; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reel-sub { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+.reel-sub::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+
+.reel-progress { height: 2px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; margin-top: 6px; }
+.reel-progress span { display: block; height: 100%; width: 0; background: #fff; box-shadow: 0 0 10px var(--theme-glow); transition: width .15s linear; }
+.reel-hint { display: none; margin-top: 10px; font-size: 11px; letter-spacing: 1px; color: var(--text-muted); text-align: center; }
+
+/* =========================================================
+   ÖZEL VİDEO OYNATICI (MODAL)
+   ========================================================= */
+.player-modal {
+  position: fixed; inset: 0; z-index: 10000;
+  display: grid; place-items: center;
+  padding: 16px;
+  opacity: 0; visibility: hidden;
+  transition: opacity .35s ease, visibility .35s ease;
+}
+.player-modal.open { opacity: 1; visibility: visible; }
+.player-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.player-shell {
+  --accent: #fff;
+  position: relative;
+  width: min(1100px, 100%, calc((100vh - 210px) * 16 / 9));
+  width: min(1100px, 100%, calc((100dvh - 210px) * 16 / 9));
+  min-width: min(300px, 100%);
+  transform: translateY(20px) scale(.98);
+  transition: transform .4s cubic-bezier(.2,.8,.2,1);
+}
+.player-modal.open .player-shell { transform: none; }
+
+.player-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.player-info { min-width: 0; }
+.player-tag { font-size: 10px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 4px 9px; border-radius: 5px; background: var(--accent); color: #000; }
+.player-title { font-size: 20px; font-weight: 800; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player-count { font-family: 'Syncopate', sans-serif; font-size: 11px; letter-spacing: 2px; color: var(--text-muted); margin-left: 10px; font-weight: 700; }
+.player-close {
+  flex: none; width: 44px; height: 44px; border-radius: 50%;
+  display: grid; place-items: center;
+  border: 1px solid var(--glass-border); background: rgba(255,255,255,.05);
+  transition: all .25s ease;
+}
+.player-close:hover { background: #fff; color: #000; }
+.player-close svg { width: 18px; height: 18px; }
+
+.player-frame {
+  position: relative; width: 100%; aspect-ratio: 16 / 9;
+  background: #000; border-radius: 14px; overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  box-shadow: 0 30px 80px rgba(0,0,0,.8), 0 0 40px color-mix(in srgb, var(--accent) 15%, transparent);
+}
+.player-frame:fullscreen { width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; border: 0; }
+.player-frame:-webkit-full-screen { width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; border: 0; }
+.player-stage, .player-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.player-hit { position: absolute; inset: 0; z-index: 2; cursor: pointer; }
+
+.player-loader {
+  position: absolute; top: 50%; left: 50%; z-index: 3;
+  width: 46px; height: 46px; margin: -23px 0 0 -23px;
+  border: 3px solid rgba(255,255,255,.15); border-top-color: var(--accent); border-radius: 50%;
+  animation: spin .9s linear infinite; display: none; pointer-events: none;
+}
+.player-frame.is-loading .player-loader { display: block; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.player-bigplay {
+  position: absolute; top: 50%; left: 50%; z-index: 4;
+  width: 82px; height: 82px; transform: translate(-50%, -50%);
+  border-radius: 50%; display: none; place-items: center;
+  background: var(--accent); color: #000;
+  box-shadow: 0 0 40px color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: transform .25s ease;
+}
+.player-bigplay:hover { transform: translate(-50%, -50%) scale(1.08); }
+.player-bigplay svg { width: 30px; height: 30px; margin-left: 4px; fill: #000; }
+.player-frame.is-idle .player-bigplay { display: grid; }
+
+.player-error {
+  position: absolute; inset: 0; z-index: 5; display: none;
+  flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  background: #050505; text-align: center; padding: 20px; font-size: 14px; color: var(--text-muted);
+}
+.player-error a { color: #fff; font-weight: 700; }
+.player-frame.has-error .player-error { display: flex; }
+
+/* Alt kontrol çubuğu */
+.player-controls {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 6;
+  padding: 26px 16px 12px;
+  background: linear-gradient(0deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.4) 60%, transparent 100%);
+  display: flex; flex-direction: column; gap: 8px;
+  opacity: 1; transform: translateY(0);
+  transition: opacity .3s ease, transform .3s ease;
+}
+.player-frame.is-playing:not(.show-ui) .player-controls { opacity: 0; transform: translateY(8px); pointer-events: none; }
+.player-frame.is-playing:not(.show-ui) { cursor: none; }
+.player-frame.is-fallback .player-controls,
+.player-frame.is-fallback .player-hit,
+.player-frame.is-fallback .player-bigplay { display: none !important; }
+
+.ctrl-row { display: flex; align-items: center; gap: 10px; }
+.ctrl-spacer { flex: 1; }
+.ctrl-btn { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; transition: background .2s ease; flex: none; }
+.ctrl-btn:hover { background: rgba(255,255,255,.12); }
+.ctrl-btn svg { width: 20px; height: 20px; fill: #fff; }
+.ctrl-time { font-size: 12px; font-weight: 600; letter-spacing: .5px; color: #e5e7eb; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.ctrl-range {
+  --p: 0%;
+  -webkit-appearance: none; appearance: none;
+  width: 100%; height: 18px; background: transparent; cursor: pointer;
+}
+.ctrl-range::-webkit-slider-runnable-track {
+  height: 4px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent) var(--p), rgba(255,255,255,.22) var(--p));
+}
+.ctrl-range::-moz-range-track { height: 4px; border-radius: 4px; background: rgba(255,255,255,.22); }
+.ctrl-range::-moz-range-progress { height: 4px; border-radius: 4px; background: var(--accent); }
+.ctrl-range::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 14px; height: 14px; margin-top: -5px; border-radius: 50%;
+  background: #fff; box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 80%, transparent); border: 0;
+}
+.ctrl-range::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 0; }
+.ctrl-volume { width: 80px; }
+
+.player-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.player-step {
+  display: flex; align-items: center; gap: 10px; max-width: 48%;
+  padding: 10px 16px; border-radius: 40px;
+  border: 1px solid var(--glass-border); background: rgba(255,255,255,.04);
+  font-size: 12px; font-weight: 700; transition: all .25s ease;
+}
+.player-step:hover { background: #fff; color: #000; }
+.player-step:hover svg { fill: #000; }
+.player-step svg { width: 16px; height: 16px; fill: #fff; flex: none; }
+.player-step span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player-step small { display: block; font-size: 9px; letter-spacing: 2px; text-transform: uppercase; opacity: .6; }
+.player-step.next { text-align: right; margin-left: auto; }
+
+/* =========================================================
+   MÜŞTERİ YORUMLARI
+   ========================================================= */
+.reviews-section { padding: 30px 0 20px; }
+.reviews-head { text-align: center; margin-bottom: 34px; display: flex; flex-direction: column; align-items: center; }
+.reviews-head .panel-subtitle { margin: 0 auto; }
+.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+
+.review-card {
+  position: relative; display: flex; flex-direction: column; gap: 18px;
+  padding: 32px 28px 26px; border-radius: 16px;
+  background: var(--glass-bg); border: 1px solid var(--glass-border);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease;
+}
+.review-card:hover { transform: translateY(-6px); border-color: rgba(255,255,255,.25); box-shadow: 0 15px 40px rgba(255,255,255,.06); }
+.review-card::before {
+  content: '“'; position: absolute; top: 4px; right: 22px;
+  font-family: Georgia, serif; font-size: 96px; line-height: 1; color: rgba(255,255,255,.06);
+}
+.review-stars { display: flex; gap: 3px; color: var(--gold-color); font-size: 15px; letter-spacing: 1px; text-shadow: 0 0 10px var(--gold-glow); }
+.review-text { font-size: 14px; line-height: 1.8; color: #e5e7eb; flex-grow: 1; }
+.review-author { display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid var(--glass-border); }
+.review-avatar {
+  position: relative; flex: none; width: 52px; height: 52px; border-radius: 50%; overflow: hidden;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, #2a2a2a, #0d0d0d);
+  border: 1px solid rgba(255,255,255,.25);
+  box-shadow: 0 0 0 3px rgba(255,255,255,.04), 0 0 18px rgba(255,255,255,.08);
+}
+.review-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.review-avatar img[src=""] { display: none; }
+.avatar-initials { font-family: 'Syncopate', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #fff; }
+.avatar-user svg { width: 26px; height: 26px; fill: var(--text-muted); }
+.review-name { font-size: 15px; font-weight: 800; color: #fff; line-height: 1.3; }
+.review-role { display: block; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-top: 2px; }
+.review-verified { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; vertical-align: middle; }
+.review-verified svg { width: 14px; height: 14px; fill: #fff; }
+
+/* ─── PAKET KARTLARI ─── */
+.packages-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 30px; }
+.card {
+  background: var(--glass-bg); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-radius: 16px; padding: 40px 30px; position: relative; overflow: hidden;
+  display: flex; flex-direction: column; transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 .card:hover { transform: translateY(-8px); }
-
-.theme-diamond {
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.05), 0 10px 30px rgba(255, 255, 255, 0.08);
-}
-.theme-diamond:hover { 
-  box-shadow: inset 0 0 30px rgba(255, 255, 255, 0.1), 0 15px 40px var(--theme-glow); 
-  border-color: var(--theme-color); 
-}
-.theme-gold {
-  border: 1px solid rgba(251, 211, 65, 0.25);
-  box-shadow: inset 0 0 20px rgba(251, 211, 65, 0.05), 0 10px 30px rgba(251, 211, 65, 0.08);
-}
+.theme-diamond { border: 1px solid rgba(255, 255, 255, 0.25); box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.05), 0 10px 30px rgba(255, 255, 255, 0.08); }
+.theme-diamond:hover { box-shadow: inset 0 0 30px rgba(255, 255, 255, 0.1), 0 15px 40px var(--theme-glow); border-color: var(--theme-color); }
+.theme-gold { border: 1px solid rgba(251, 211, 65, 0.25); box-shadow: inset 0 0 20px rgba(251, 211, 65, 0.05), 0 10px 30px rgba(251, 211, 65, 0.08); }
 .theme-gold:hover { box-shadow: inset 0 0 30px rgba(251, 211, 65, 0.1), 0 15px 40px var(--gold-glow); border-color: var(--gold-color); }
-
-.theme-silver {
-  border: 1px solid rgba(209, 213, 219, 0.15);
-  box-shadow: inset 0 0 20px rgba(209, 213, 219, 0.03), 0 10px 30px rgba(209, 213, 219, 0.03);
-}
+.theme-silver { border: 1px solid rgba(209, 213, 219, 0.15); box-shadow: inset 0 0 20px rgba(209, 213, 219, 0.03), 0 10px 30px rgba(209, 213, 219, 0.03); }
 .theme-silver:hover { box-shadow: inset 0 0 30px rgba(209, 213, 219, 0.08), 0 15px 40px var(--silver-glow); border-color: var(--silver-color); }
 
-.card-badge {
-  position: absolute;
-  top: 0; right: 0;
-  padding: 8px 16px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  border-bottom-left-radius: 12px;
-}
+.card-badge { position: absolute; top: 0; right: 0; padding: 8px 16px; font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; border-bottom-left-radius: 12px; }
 .theme-diamond .card-badge { background: var(--diamond-color); color: #000; }
 .theme-gold .card-badge { background: var(--gold-color); color: #000; }
 .theme-silver .card-badge { background: var(--silver-color); color: #000; }
@@ -297,20 +420,8 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
 .price-unit { font-size: 14px; font-weight: 400; color: var(--text-muted); }
 
 .card-features { list-style: none; margin-bottom: 30px; flex-grow: 1; }
-.card-features li {
-  position: relative;
-  padding-left: 20px;
-  margin-bottom: 12px;
-  font-size: 13px;
-  color: #e5e7eb;
-}
-.card-features li::before {
-  content: '✦';
-  position: absolute;
-  left: 0;
-  top: 0;
-  font-size: 12px;
-}
+.card-features li { position: relative; padding-left: 20px; margin-bottom: 12px; font-size: 13px; color: #e5e7eb; }
+.card-features li::before { content: '✦'; position: absolute; left: 0; top: 0; font-size: 12px; }
 .theme-diamond .card-features li::before { color: var(--diamond-color); }
 .theme-gold .card-features li::before { color: var(--gold-color); }
 .theme-silver .card-features li::before { color: var(--silver-color); }
@@ -318,697 +429,116 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
 /* ─── BUTONLAR ─── */
 .btn-group { display: flex; gap: 10px; flex-direction: column; }
 .btn {
-  display: inline-block;
-  padding: 14px 20px;
-  text-align: center;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border-radius: 8px;
-  transition: all 0.3s ease;
-  cursor: pointer;
+  display: inline-block; padding: 14px 20px; text-align: center; text-decoration: none;
+  font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+  border-radius: 8px; transition: all 0.3s ease; cursor: pointer;
 }
-.btn-primary {
-  background: var(--theme-color);
-  color: #000;
-  border: 1px solid var(--theme-color);
-  box-shadow: 0 0 15px var(--theme-glow);
-}
-.btn-primary:hover {
-  background: transparent;
-  color: var(--theme-color);
-  box-shadow: 0 0 25px var(--theme-glow);
-}
-.btn-outline {
-  background: transparent;
-  color: var(--text-main);
-  border: 1px solid var(--glass-border);
-}
-.btn-outline:hover {
-  border-color: var(--text-main);
-  background: rgba(255,255,255,0.03);
-}
+.btn-primary { background: var(--theme-color); color: #000; border: 1px solid var(--theme-color); box-shadow: 0 0 15px var(--theme-glow); }
+.btn-primary:hover { background: transparent; color: var(--theme-color); box-shadow: 0 0 25px var(--theme-glow); }
+.btn-outline { background: transparent; color: var(--text-main); border: 1px solid var(--glass-border); }
+.btn-outline:hover { border-color: var(--text-main); background: rgba(255,255,255,0.03); }
 .extra-note { text-align: center; font-size: 12px; color: var(--text-muted); letter-spacing: 1px; margin-top: -10px; margin-bottom: 60px; }
 
 /* ─── SABİT BİLGİ AL BUTONU ─── */
 .floating-demo {
-  position: fixed;
-  bottom: 30px;
-  right: 30px;
-  background: var(--theme-color);
-  color: #000;
-  padding: 16px 26px;
-  border-radius: 30px;
-  font-weight: 800;
-  font-size: 13px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  text-decoration: none;
-  box-shadow: 0 10px 30px var(--theme-glow);
-  z-index: 1000;
-  transition: all 0.3s ease;
-  border: 2px solid transparent;
+  position: fixed; bottom: 30px; right: 30px;
+  background: var(--theme-color); color: #000;
+  padding: 16px 26px; border-radius: 30px;
+  font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; text-decoration: none;
+  box-shadow: 0 10px 30px var(--theme-glow); z-index: 1000; transition: all 0.3s ease; border: 2px solid transparent;
 }
-.floating-demo:hover {
-  background: #000;
-  color: var(--theme-color);
-  border-color: var(--theme-color);
-  transform: translateY(-4px);
-}
-
-/* ─── ORTAK SECTİON STİLLERİ ─── */
-.panel-section {
-  padding: 60px 0;
-  background: var(--glass-bg);
-  border-top: 1px solid var(--glass-border);
-  border-bottom: 1px solid var(--glass-border);
-  margin-top: 40px;
-}
-.panel-header {
-  margin-bottom: 40px;
-  border-bottom: 1px solid rgba(255,255,255,0.05);
-  padding-bottom: 20px;
-}
-.panel-title { font-size: 22px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; color: #fff; }
-.panel-subtitle { font-size: 13px; color: var(--text-muted); }
-
-/* ─── DEMO VİTRİNİ ─── */
-.demo-card-container {
-  background: var(--glass-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid var(--glass-border);
-  border-radius: 16px;
-  padding: 40px;
-  margin-bottom: 20px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
-}
-.demo-body {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-  margin-top: 30px;
-}
-.demo-input-area {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  border-bottom: 1px solid var(--glass-border);
-  padding-bottom: 25px;
-}
-.demo-step-title {
-  font-size: 16px;
-  font-weight: 800;
-  color: var(--theme-color);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 20px;
-  text-align: center;
-}
-
-.photo-grid {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-}
-.photo-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-}
-.photo-wrapper img {
-  width: 120px;
-  height: 150px;
-  object-fit: cover;
-  border-radius: 12px;
-  border: 1px solid var(--glass-border);
-  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
-}
-.photo-wrapper span {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--text-muted);
-  letter-spacing: 1px;
-}
-
-/* Tıklamaya Gerek Kalmadan 3 Paket Yan Yana Canlı Görünüm */
-/* =========================================================
-   PAKET SONUÇLARI GRID VE TAŞMAYI ÖNLEYİCİ VİDEO CSS
-   ========================================================= */
-
-/* Masaüstünde yan yana, mobilde alt alta kusursuz dizilim */
-
-
-/* DIŞARI TAŞMAYI ÖNLEYEN KAPSAYICI (Çok Önemli) */
-.video-container {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9; /* Yatay videolar için 16:9 oranı. Videolar Shorts/Dikey ise burayı 9 / 16 yapın */
-  background: #000;
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100% !important;
-  height: 100% !important;
-  border: none;
-  pointer-events: auto !important; /* Mobilde doğrudan play tuşuna basılmasını sağlar */
-}
-
-/* --- YENİ VİDEO GRID VE SIKIŞMAYI ÖNLEYİCİ KODLAR --- */
-
-/* Videoları asla daraltmayan, sığmazsa alta atan kapsayıcı */
-.demo-results-grid {
-  display: grid !important;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important;
-  gap: 25px !important;
-  width: 100% !important;
-  margin-top: 20px;
-}
-
-/* Video Kartı %100 Genişlikte Esnemeye Ayarlandı */
-.demo-video-card {
-  background: rgba(20, 20, 25, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 15px;
-  border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  width: 100% !important;
-  margin: 0 !important;
-  box-sizing: border-box; /* Padding taşmasını önler */
-}
-
-/* Videolar için daha stabil olan Padding yöntemi (16:9 oranı) */
-.video-container {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* aspect-ratio yerine her tarayıcıda çalışan kesin 16:9 oranı */
-  background: #000;
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100% !important;
-  height: 100% !important;
-  border: none;
-  pointer-events: auto !important;
-}
-
-/* MOBİL GÖRÜNÜM (Kartları tam ekran genişliğine yayar) */
-@media (max-width: 768px) {
-  .demo-results-grid {
-    grid-template-columns: 1fr !important; /* Telefonda yan yana zorlama, alt alta diz */
-    gap: 20px !important;
-  }
-  .demo-video-card {
-    padding: 10px !important;
-  }
-} 
-
-/* =========================================================
-   PARLAK ROZET (BADGE) RENKLERİ
-   ========================================================= */
-.demo-badge {
-  display: inline-block;
-  padding: 8px 16px;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  align-self: flex-start;
-}
-
-/* Eko - Parlak Gümüş (Silver) */
-.eko-badge { 
-  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
-  color: #222; 
-  box-shadow: 0 0 15px rgba(235, 237, 238, 0.7);
-  border: 1px solid #fff;
-}
-
-/* Gold - Parlak Altın */
-.gold-badge { 
-  background: linear-gradient(135deg, #ffdf00 0%, #d4af37 100%);
-  color: #000; 
-  box-shadow: 0 0 15px rgba(255, 223, 0, 0.6);
-  border: 1px solid #fff9c4;
-}
-
-/* Diamond - Parlak Beyaz */
-.diamond-badge { 
-  background: #ffffff;
-  color: #000; 
-  box-shadow: 0 0 20px rgba(255, 255, 255, 0.9);
-  border: 1px solid #f0f0f0;
-}
-
-/* ─── ÖRNEK VİDEOLAR BÖLÜMÜ STİLLERİ ─── */
-.category-title {
-  font-size: 18px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-bottom: 15px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.theme-diamond-title { color: var(--diamond-color); }
-.theme-gold-title { color: var(--gold-color); }
-.theme-silver-title { color: var(--silver-color); }
-
-.portfolio-scroll {
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding-bottom: 15px;
-}
-.portfolio-scroll::-webkit-scrollbar, .testimonials-scroll::-webkit-scrollbar { height: 4px; }
-.portfolio-scroll::-webkit-scrollbar-track, .testimonials-scroll::-webkit-scrollbar-track { background: var(--bg-pure); }
-.portfolio-scroll::-webkit-scrollbar-thumb, .testimonials-scroll::-webkit-scrollbar-thumb { background: var(--theme-color); border-radius: 10px; }
-
-.video-card {
-  flex: 0 0 320px;
-  scroll-snap-align: start;
-  background: #050505;
-  border: 1px solid var(--glass-border);
-  border-radius: 12px;
-  overflow: hidden;
-  transition: all 0.4s ease;
-}
-.video-card:hover { border-color: var(--theme-color); box-shadow: 0 5px 20px rgba(255, 255, 255, 0.15); }
-.video-wrapper {
-  width: 100%;
-  aspect-ratio: 16 / 9; /* Ekranı tam 16:9 yatay orana kilitler */
-  overflow: hidden;
-}
-
-.video-wrapper iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-.video-info { padding: 15px; }
-.video-tag { font-size: 10px; font-weight: 800; color: var(--theme-color); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; display: block; }
-.video-title { font-size: 14px; font-weight: 600; color: #fff; }
-
-/* ─── MÜŞTERİ MEMNUNİYETİ DİKEY VİDEO KARTLARI (9:16) ─── */
-.testimonials-scroll {
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding-bottom: 20px;
-}
-.vertical-video-card {
-  flex: 0 0 280px; 
-  scroll-snap-align: start;
-  background: #050505;
-  border: 1px solid var(--glass-border);
-  border-radius: 12px;
-  overflow: hidden;
-  transition: all 0.4s ease;
-}
-.vertical-video-card:hover {
-  border-color: var(--theme-color);
-  box-shadow: 0 5px 20px rgba(255, 255, 255, 0.15);
-}
-.video-wrapper-vertical {
-  position: relative;
-  width: 100%;
-  padding-bottom: 177.78%; 
-  background: #000;
-}
-.video-wrapper-vertical iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
+.floating-demo:hover { background: #000; color: var(--theme-color); border-color: var(--theme-color); transform: translateY(-4px); }
 
 /* ─── İLETİŞİM BANNERI ─── */
 .contact-banner {
   background: linear-gradient(90deg, rgba(255, 255, 255, 0.08), transparent);
   border-left: 3px solid var(--theme-color);
-  padding: 30px;
-  border-radius: 8px;
-  margin-top: 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
+  padding: 30px; border-radius: 8px; margin: 50px 0 70px;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;
 }
 .contact-banner-text h4 { font-size: 18px; margin-bottom: 5px; }
 .contact-banner-text p { font-size: 13px; color: var(--text-muted); }
 
 /* ─── FOOTER ─── */
-.site-footer {
-  padding: 80px 0 40px;
-  background: var(--bg-pure);
-  font-size: 13px;
-  color: var(--text-muted);
-}
-.footer-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 60px;
-  margin-bottom: 60px;
-}
-.footer-logo {
-  font-family: 'Syncopate', sans-serif;
-  font-size: 24px;
-  font-weight: 900;
-  color: var(--theme-color);
-  text-decoration: none;
-  display: block;
-  margin-bottom: 15px;
-  letter-spacing: 2px;
-}
+.site-footer { padding: 80px 0 40px; background: var(--bg-pure); font-size: 13px; color: var(--text-muted); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; margin-bottom: 60px; }
+.footer-logo { font-family: 'Syncopate', sans-serif; font-size: 24px; font-weight: 700; color: var(--theme-color); text-decoration: none; display: block; margin-bottom: 15px; letter-spacing: 2px; }
 .footer-desc { line-height: 1.8; max-width: 340px; margin-bottom: 20px; }
-.footer-umbrella {
-  display: inline-block;
-  font-size: 10px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--theme-color);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  padding: 6px 12px;
-  border-radius: 4px;
-}
-.footer-title {
-  font-size: 14px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--text-main);
-  margin-bottom: 20px;
-}
+.footer-umbrella { display: inline-block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: var(--theme-color); border: 1px solid rgba(255, 255, 255, 0.3); padding: 6px 12px; border-radius: 4px; }
+.footer-title { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: var(--text-main); margin-bottom: 20px; }
 .footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
 .footer-links a { color: var(--text-muted); text-decoration: none; transition: color 0.3s ease; }
 .footer-links a:hover { color: var(--theme-color); }
-.footer-bottom {
-  border-top: 1px solid var(--glass-border);
-  padding-top: 30px;
-  text-align: center;
-  font-size: 12px;
-  letter-spacing: 1px;
+.footer-bottom { border-top: 1px solid var(--glass-border); padding-top: 30px; text-align: center; font-size: 12px; letter-spacing: 1px; }
+.footer-legal { font-size: 11px; margin-bottom: 12px; opacity: 0.6; letter-spacing: 0.5px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
+/* =========================================================
+   MOBİL UYUM
+   ========================================================= */
+@media (hover: none) {
+  .reel-arrows { display: none; }
+  .reel-hint { display: block; }
+  .reel-track { cursor: auto; }
 }
 
-/* ─── MOBİL UYUM ─── */
-@media (max-width: 1024px) {
-  .demo-results-grid { grid-template-columns: 1fr; }
-}
 @media (max-width: 900px) {
-  .nav-container { flex-direction: column; align-items: flex-start; }
-  .nav-right-links { width: 100%; justify-content: flex-start; }
   .footer-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
   .footer-desc { max-width: 100%; margin: 0 auto 20px; }
   .contact-banner { flex-direction: column; text-align: center; }
-  
-  .side-nav-tags {
-    right: 10px;
-    top: auto;
-    bottom: 85px;
-    transform: none;
-    flex-direction: row;
-    overflow-x: auto;
-    max-width: calc(100vw - 20px);
-    padding: 6px 10px;
-    background: rgba(0, 0, 0, 0.85);
-    border-radius: 30px;
-  }
-  .side-tag-link {
-    padding: 6px 12px;
-    font-size: 10px;
-  }
+  .reel-head { align-items: flex-start; }
 }
+
+@media (max-width: 768px) {
+  body { padding-bottom: calc(var(--mobile-bar) + env(safe-area-inset-bottom)); }
+
+  .nav-container { display: block; padding: 15px 0; }
+
+  /* Linkler en alta sabit, kaydırılabilir bar */
+  .nav-right-links {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999;
+    display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 8px;
+    padding: 12px 15px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(10, 10, 12, 0.95);
+    backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    scrollbar-width: none; -ms-overflow-style: none;
+  }
+  .nav-right-links::-webkit-scrollbar { display: none; }
+  .nav-link { font-size: 12px; padding: 8px 14px; background: rgba(255, 255, 255, 0.08); border-radius: 8px; color: #fff; }
+
+  .floating-demo { bottom: calc(var(--mobile-bar) + 16px + env(safe-area-inset-bottom)); right: 16px; padding: 12px 20px; font-size: 11px; }
+
+  .brand-header { padding-top: 80px; }
+  .panel-title { font-size: 21px; }
+  .reel-card { flex-basis: 80vw; }
+
+  .player-modal { padding: 10px; }
+  .player-title { font-size: 16px; }
+  .player-shell { width: min(100%, calc((100dvh - 190px) * 16 / 9)); }
+  .ctrl-volume { display: none; }
+  .player-controls { padding: 20px 10px 6px; }
+  .ctrl-btn { width: 34px; height: 34px; }
+  .player-step { padding: 9px 12px; font-size: 11px; }
+}
+
 @media (max-width: 480px) {
   .packages-grid { grid-template-columns: 1fr; }
-  .floating-demo { bottom: 20px; right: 20px; padding: 12px 20px; font-size: 11px; }
-  .brand-logo-main { font-size: 45px; letter-spacing: 6px; }
-  .logo-subtext { font-size: 11px; letter-spacing: 12px; }
-  .photo-wrapper img { width: 95px; height: 120px; }
+  .brand-logo-main { font-size: 45px; letter-spacing: 6px; margin-right: -6px; }
+  .logo-subtext { font-size: 11px; letter-spacing: 12px; margin-right: -12px; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .review-card { padding: 26px 22px 22px; }
 }
 
-/* =========================================================
-   SABİT GEZİNTİ MENÜSÜ (DESKTOP & MOBİL OPTİMİZASYONU)
-   ========================================================= */
-
-/* Masaüstü Varsayılan Sabit Menü */
-.nav-sticky-bar {
-  position: fixed;
-  top: 20px;
-  right: 20px;
-  display: flex;
-  gap: 12px;
-  z-index: 9999;
+/* Yatay tutulan telefonlar */
+@media (max-height: 500px) and (orientation: landscape) {
+  .player-top { margin-bottom: 6px; }
+  .player-nav { margin-top: 6px; }
+  .player-shell { width: min(100%, calc((100dvh - 120px) * 16 / 9)); }
 }
 
-.nav-sticky-btn {
-  background: rgba(20, 20, 25, 0.85);
-  color: #ffffff;
-  padding: 10px 20px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
 }
-
-.nav-sticky-btn:hover {
-  background: #ffffff;
-  color: #000000;
-  transform: translateY(-2px);
-}
-
-/* MOBİL ÖZEL OPTİMİZASYON (768px ve Altı) */
-@media (max-width: 768px) {
-  /* Sayfa altı sabit menü içerikleri kapatmasın diye en alta boşluk veriyoruz */
-  body {
-    padding-bottom: 75px !important;
-  }
-
-  /* Mobil Menüyü En Alta Sabitleme */
-  .nav-sticky-bar {
-    top: auto !important;
-    bottom: 0 !important;
-    left: 0 !important;
-    right: 0 !important;
-    width: 100% !important;
-    padding: 12px 16px calc(12px + env(safe-area-inset-bottom)) !important;
-    background: rgba(10, 10, 12, 0.96) !important;
-    backdrop-filter: blur(15px) !important;
-    -webkit-backdrop-filter: blur(15px) !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
-    border-radius: 0 !important;
-    justify-content: space-around !important;
-    align-items: center !important;
-    box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.6) !important;
-  }
-
-  .nav-sticky-btn {
-    flex: 1;
-    text-align: center;
-    padding: 11px 8px !important;
-    font-size: 13px !important;
-    margin: 0 4px;
-    border-radius: 8px !important;
-    background: rgba(255, 255, 255, 0.08) !important;
-  }
-
-  .nav-sticky-btn:active {
-    background: rgba(255, 255, 255, 0.25) !important;
-  }
-
-  /* Logoyu ve Başlığı Üstte Serbest Bırakma */
-  .header-logo-container {
-    position: relative;
-    z-index: 10;
-    margin-top: 10px;
-  }
-}
-
-/* =========================================================
-   PAKET SONUÇLARI VE VİDEO BOYUTLANDIRMA (SİTE İÇİ OYNATMA)
-   ========================================================= */
-
-.package-video-card {
-  width: 100%;
-  margin-bottom: 20px;
-}
-
-/* Video kapsayıcı - Yatay (16:9) veya Dikey (9:16) desteği */
-.video-container {
-  position: relative;
-  width: 100%;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #000;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-  /* Varsayılan yatay video oranı */
-  aspect-ratio: 16 / 9;
-}
-
-/* Eğer paket videoları Dikey (YouTube Shorts / 9:16) ise bu sınıfı ekleyin */
-.video-container.vertical {
-  aspect-ratio: 9 / 16;
-  max-width: 360px;
-  margin: 0 auto;
-}
-
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100% !important;
-  height: 100% !important;
-  border: none;
-  /* YouTube harici yönlendirmeleri engelleyip iframe içi tıklamayı sağlama */
-  pointer-events: auto !important;
-}
-
-@media (max-width: 768px) {
-  /* 1. Sayfa sonundaki içerikler alt barın altında kalmasın diye boşluk */
-  body {
-    padding-bottom: 70px !important;
-  }
-
-  /* 2. Geri butonu üstte kalsın, esneklik (flex) çakışmasını engelle */
-  .nav-container {
-    display: block !important; 
-    padding: 15px;
-    text-align: left;
-  }
-  
-  .back-btn {
-    position: relative;
-    z-index: 10;
-  }
-
-  /* 3. Linkleri üstten koparıp EN ALTA sabitle */
-  .nav-right-links {
-    position: fixed !important;
-    top: auto !important;     /* Üstteki hizalamayı tamamen iptal eder */
-    bottom: 0 !important;     /* En alta yapıştırır */
-    left: 0;
-    right: 0;
-    width: 100%;
-    z-index: 9999;
-    
-    /* Alt bar tasarımı ve cam efekti */
-    background: rgba(10, 10, 12, 0.95);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    
-    /* 6 linki yan yana dizip sağa/sola kaydırılabilir (scroll) yapıyoruz */
-    display: flex !important;
-    flex-wrap: nowrap !important;
-    overflow-x: auto;
-    padding: 12px 15px calc(12px + env(safe-area-inset-bottom));
-    gap: 10px;
-    
-    /* Çirkin scroll çubuğunu gizler, sadece dokunmatik kaydırma çalışır */
-    scrollbar-width: none; 
-    -ms-overflow-style: none;
-  }
-
-  .nav-right-links::-webkit-scrollbar {
-    display: none;
-  }
-
-  /* 4. Alt bar içindeki butonların boyutları */
-  .nav-link {
-    font-size: 13px !important;
-    padding: 8px 14px !important;
-    white-space: nowrap !important; /* Metnin alt satıra düşmesini engeller */
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: 8px;
-    color: #fff;
-    text-align: center;
-  }
-}
-
-/* =========================================================
-   PAKET SONUÇLARI - MOBİLDE ALT ALTA BÜYÜK GÖRÜNÜM
-   ========================================================= */
-
-.paket-sonuclari-dikey {
-  display: flex;
-  flex-direction: column; /* Mobilde kartları alt alta dizer */
-  gap: 30px;              /* Kartlar arasındaki yukarı-aşağı boşluk */
-  width: 100%;
-}
-
-/* Videonun ve Kartın Büyüklüğünü Garantileyen Yapı */
-.paket-sonuclari-dikey .video-card {
-  width: 100%;
-  margin: 0; 
-}
-
-/* Masaüstünde (PC) Yan Yana Görünmeye Devam Etsin İsterseniz: */
-@media (min-width: 769px) {
-  .paket-sonuclari-dikey {
-    flex-direction: row; /* Masaüstünde yan yana 3'lü dizer */
-    justify-content: space-between;
-  }
-  
-  .paket-sonuclari-dikey .video-card {
-    flex: 1; /* Üç kartın da eşit genişlikte olmasını sağlar */
-    max-width: 32%;
-  }
-}
-
-/* Ortaya Çıkan Paket Sonuçları İçin Kaydırmasız Kapsayıcı */
-.paket-sonuclari-grid {
-  display: flex;
-  flex-direction: column; /* Mobilde alt alta dizer */
-  gap: 20px;
-  width: 100%;
-}
-
-/* Kendi gönderdiğiniz video-card özellikleri (referans) bu kartlara uygulanır.
-   Sadece mobilde tam genişlik kaplamasını sağladık. */
-.paket-sonuclari-grid .video-card {
-  width: 100%;
-  flex: none; /* Sabit 320px kuralını ezmek için */
-}
-
-/* PC/Tablet Ekranlar İçin (Yan yana sıralama istenirse) */
-@media (min-width: 768px) {
-  .paket-sonuclari-grid {
-    flex-direction: row;
-    flex-wrap: wrap; /* Sığmazsa alt satıra iner, asla scroll çıkarmaz */
-    justify-content: space-between;
-  }
-  
-  .paket-sonuclari-grid .video-card {
-    width: calc(33.333% - 15px); /* 3 kart yan yana */
-  }
-}
-  
 </style>
 </head>
 <body>
@@ -1020,7 +550,7 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
     <div class="nav-right-links">
       <a href="calisma-sureci" class="nav-link">Çalışma Süreci</a>
       <a href="calisma-kosullari" class="nav-link">Çalışma Koşulları</a>
-      <a href="odeme ve iade politikasi" class="nav-link">Ödeme &amp; İade</a>
+      <a href="odeme%20ve%20iade%20politikasi" class="nav-link">Ödeme &amp; İade</a>
       <a href="kvkk" class="nav-link">KVKK</a>
       <a href="gizlilik" class="nav-link">Gizlilik</a>
       <a href="iletisim" class="nav-link">İletişim</a>
@@ -1034,406 +564,256 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
     <div class="logo-wrapper">
       <div class="brand-logo-main">NOV</div>
       <div class="logo-subtext">PRODUCTION</div>
+      <p class="brand-tagline">Yapay Zeka Destekli Müzik Klipleri</p>
     </div>
   </div>
 </header>
 
-<main class="container">
-
-<!-- DEMO VİTRİNİ -->
-<section id="demo-section" class="panel-section" style="border-top:none; padding-top:0;">
-  <div class="container">
-    <div class="demo-card-container">
-      
-      <div class="demo-header">
-        <h2 class="panel-title" style="text-align: center;">Fotoğraftan Klibe Dönüşüm Serüveni</h2>
-        <p class="panel-subtitle" style="text-align: center; max-width: 600px; margin: 10px auto 0;">
-          Bize sadece iki açılı fotoğrafınızı gönderin, sizi profesyonel bir müzik klibinin başrolü yapalım. Paketlerin ürettiği canlı sonuçları aşağıdan yan yana inceleyebilirsiniz.
-        </p>
+<!-- =========================================================
+     KLİP VİTRİNİ
+     Yeni video eklemek için sayfanın en altındaki VIDEOS listesine
+     bir satır eklemeniz yeterli.
+     ========================================================= -->
+<section id="klipler" class="reel-section" aria-label="Klip vitrini">
+  <div class="container reel-head">
+    <div>
+      <span class="eyebrow">Klip Vitrini</span>
+      <h2 class="panel-title">Yapay Zeka ile Hayat Bulan Klipler</h2>
+      <p class="panel-subtitle">Kaydırarak inceleyin, dokunarak izleyin. Tüm klipler NOV Production kurgusudur.</p>
+    </div>
+    <div class="reel-tools">
+      <div class="reel-arrows">
+        <button type="button" class="reel-arrow" id="reelPrev" aria-label="Önceki kliplere kaydır">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="reel-arrow" id="reelNext" aria-label="Sonraki kliplere kaydır">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
       </div>
+    </div>
+  </div>
 
-      <div class="demo-body">
-        <!-- Girdi Fotoğrafları -->
-        <div class="demo-input-area">
-          <h3 class="demo-step-title">Gönderilen Fotoğraflar</h3>
-          <div class="photo-grid">
-            <div class="photo-wrapper">
-              <img src="on-yuz.png" alt="Ön Profil" />
-              <span>Ön Yüz</span>
-            </div>
-            <div class="photo-wrapper">
-              <img src="sag-yuz.png" alt="Sağ Profil" />
-              <span>Sağ Yüz</span>
-            </div>
+  <div class="reel-track" id="reelTrack"><!-- Kartlar JavaScript ile oluşturulur --></div>
+
+  <div class="container">
+    <div class="reel-progress" aria-hidden="true"><span id="reelBar"></span></div>
+    <p class="reel-hint">← Kaydırarak diğer klipleri görün →</p>
+  </div>
+</section>
+
+<!-- =========================================================
+     MÜŞTERİ YORUMLARI
+     Fotoğraf eklemek için ilgili <img src=""> içine dosya yolunu yazın.
+     Fotoğraf yoksa otomatik olarak baş harfler görünür.
+     ========================================================= -->
+<section id="yorumlar" class="reviews-section">
+  <div class="container">
+    <div class="reviews-head">
+      <span class="eyebrow">Müşteri Yorumları</span>
+      <h2 class="panel-title">Bizimle Çalışanlar Ne Diyor?</h2>
+      <p class="panel-subtitle">Müzik sektöründen isimler ve müşterilerimizin NOV Production deneyimleri.</p>
+    </div>
+
+    <div class="reviews-grid">
+
+      <!-- YORUM 1 — EROL AYKAN -->
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+        <p class="review-text">“Aranjman tarafında ritme ve geçişlere çok dikkat ederim. NOV ekibi kurguyu müziğin vuruşlarına milimetrik oturttu, dudak senkronu o kadar doğal ki izleyenler yapay zeka olduğuna inanmadı. Diamond paketin hakkını fazlasıyla verdiler.”</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <span class="avatar-initials">EA</span>
+            <!-- FOTOĞRAF: src="" içine yolu yazın. Örn: src="erol-aykan.jpg" -->
+            <img src="" alt="Erol Aykan" loading="lazy" onerror="this.remove()">
+          </div>
+          <div>
+            <h3 class="review-name">Erol Aykan<span class="review-verified" title="Doğrulanmış müşteri"><svg viewBox="0 0 24 24"><path d="M12 1l3 2.2 3.7-.2 1.2 3.5 3 2.2-1.1 3.5 1.1 3.5-3 2.2-1.2 3.5-3.7-.2L12 23l-3-2.2-3.7.2-1.2-3.5-3-2.2L2.2 12 1.1 8.5l3-2.2L5.3 3l3.7.2L12 1zm-1.2 14.6l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4 3.6 3.6z"/></svg></span></h3>
+            <span class="review-role">Mesam Aranjörü</span>
           </div>
         </div>
+      </article>
 
-<!-- 3 Paket Çıktısı (Kaydırmasız, Örnekler Tasarımıyla Birebir Aynı) -->
-<div class="demo-output-area" style="margin-top: 40px;">
-  <h3 class="category-title theme-diamond-title" style="margin-bottom: 25px;">✦ Ortaya Çıkan Paket Sonuçları</h3>
-  
-  <!-- "portfolio-scroll" YERİNE "paket-sonuclari-grid" KULLANIYORUZ (Kaydırma Yok) -->
-  <div class="paket-sonuclari-grid">
-    
-    <!-- EKO PAKET (SILVER TEMA) -->
-    <div class="video-card theme-silver">
-      <div class="video-wrapper-horizontal">
-        <iframe src="https://www.youtube.com/embed/UZhPFS91LSA?playsinline=1&rel=0&modestbranding=1&enablejsapi=1&vq=hd1080" title="Eko Paket Sonucu" allowfullscreen loading="lazy"></iframe>
-      </div>
-      <div class="video-info">
-        <span class="video-tag" style="color: var(--silver-color);">Eko Paket</span>
-        <h3 class="video-title">Eko Paket Sonucu</h3>
-      </div>
+      <!-- YORUM 2 — ORÇİN KORKUT -->
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+        <p class="review-text">“Yeni eserlerimiz için hızlı ve kaliteli klip ihtiyacımız vardı. Sadece iki fotoğrafla başlayan süreç, birkaç gün içinde yayına hazır bir klibe dönüştü. İletişim her aşamada açık, net ve profesyoneldi.”</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <span class="avatar-initials">OK</span>
+            <!-- FOTOĞRAF: src="" içine yolu yazın. Örn: src="orcin-korkut.jpg" -->
+            <img src="" alt="Orçin Korkut" loading="lazy" onerror="this.remove()">
+          </div>
+          <div>
+            <h3 class="review-name">Orçin Korkut<span class="review-verified" title="Doğrulanmış müşteri"><svg viewBox="0 0 24 24"><path d="M12 1l3 2.2 3.7-.2 1.2 3.5 3 2.2-1.1 3.5 1.1 3.5-3 2.2-1.2 3.5-3.7-.2L12 23l-3-2.2-3.7.2-1.2-3.5-3-2.2L2.2 12 1.1 8.5l3-2.2L5.3 3l3.7.2L12 1zm-1.2 14.6l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4 3.6 3.6z"/></svg></span></h3>
+            <span class="review-role">Eser / Şarkı Yapımcısı</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- YORUM 3 — ONUR DEMİR -->
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+        <p class="review-text">“Sözlerin anlattığı hikâyeyi görüntüye bu kadar iyi taşıyan bir ekiple ilk kez çalıştım. Revizyon taleplerimizi sabırla dinlediler ve sonuç beklediğimizin çok üzerinde çıktı. Sonraki şarkılarımda da tercihim NOV olacak.”</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <span class="avatar-initials">OD</span>
+            <!-- FOTOĞRAF: src="" içine yolu yazın. Örn: src="onur-demir.jpg" -->
+            <img src="" alt="Onur Demir" loading="lazy" onerror="this.remove()">
+          </div>
+          <div>
+            <h3 class="review-name">Onur Demir<span class="review-verified" title="Doğrulanmış müşteri"><svg viewBox="0 0 24 24"><path d="M12 1l3 2.2 3.7-.2 1.2 3.5 3 2.2-1.1 3.5 1.1 3.5-3 2.2-1.2 3.5-3.7-.2L12 23l-3-2.2-3.7.2-1.2-3.5-3-2.2L2.2 12 1.1 8.5l3-2.2L5.3 3l3.7.2L12 1zm-1.2 14.6l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4 3.6 3.6z"/></svg></span></h3>
+            <span class="review-role">Şarkı Sözü ve Müzik Üreticisi</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- =====================================================
+           YENİ MÜŞTERİ YORUMU ŞABLONU (fotoğrafsız, kullanıcı ikonlu)
+           Gerçek bir müşteri yorumu geldiğinde aşağıdaki bloğu
+           kopyalayıp yorum işaretlerini kaldırın, ismi ve metni yazın.
+           =====================================================
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+        <p class="review-text">“Müşterinin yorumu buraya.”</p>
+        <div class="review-author">
+          <div class="review-avatar avatar-user">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.2-8 5v1.5c0 .8.7 1.5 1.5 1.5h13c.8 0 1.5-.7 1.5-1.5V19c0-2.8-3.6-5-8-5z"/></svg>
+          </div>
+          <div>
+            <h3 class="review-name">Ad Soyad</h3>
+            <span class="review-role">Müzik Klibi · Gold Paket</span>
+          </div>
+        </div>
+      </article>
+      ===================================================== -->
+
     </div>
-
-    <!-- GOLD PAKET (GOLD TEMA) -->
-    <div class="video-card theme-gold">
-      <div class="video-wrapper-horizontal">
-        <iframe src="https://www.youtube.com/embed/N69AdsyyQXs?playsinline=1&rel=0&modestbranding=1&enablejsapi=1&vq=hd1080" title="Gold Paket Sonucu" allowfullscreen loading="lazy"></iframe>
-      </div>
-      <div class="video-info">
-        <span class="video-tag" style="color: var(--gold-color);">Gold Paket</span>
-        <h3 class="video-title">Gold Paket Sonucu</h3>
-      </div>
-    </div>
-
-    <!-- DIAMOND PAKET (DIAMOND TEMA) -->
-    <div class="video-card theme-diamond">
-      <div class="video-wrapper-horizontal">
-        <iframe src="https://www.youtube.com/embed/qLma_L4TyqQ?playsinline=1&rel=0&modestbranding=1&enablejsapi=1&vq=hd1080" title="Diamond Paket Sonucu" allowfullscreen loading="lazy"></iframe>
-      </div>
-      <div class="video-info">
-        <span class="video-tag" style="color: var(--diamond-color);">Diamond Paket</span>
-        <h3 class="video-title">Diamond Paket Sonucu</h3>
-      </div>
-    </div>
-
   </div>
-</div>
-        
 </section>
-  
+
+<main class="container">
+
   <!-- MÜZİK KLİBİ PAKETLERİ -->
   <div class="section-title-wrapper" id="paketler-muzik">
     <h2 class="section-title">Müzik Klibi Paketleri</h2>
   </div>
 
   <div class="packages-grid">
-    
- 
-<!-- MÜZİK KLİBİ - DİAMOND -->
-<div class="card theme-diamond">
-  <div class="card-badge">Diamond</div>
-  <h3 class="card-title">Diamond Paket</h3>
-  <div class="card-price-box">
-    <span class="old-price">Normal Fiyatı: 34.999 TL</span>
-    <div class="current-price">29.999 <span class="price-unit">TL</span></div>
-  </div>
-  <ul class="card-features">
-    <li>Müzik Klibi (4 Dakikaya Kadar Geçerli)</li>
-    <li>Yüksek bütçeli yapay zeka aracı kullanımı</li>
-    <li>4K/8K Çözünürlük</li>
-    <li>Tam Verimli Yüz Koruma ve Tanıma Oranı</li>
-    <li>Kusursuz Dudak Senkronizasyonu</li>
-    <li>İsteğe bağlı 9:16 Reels/Shorts veya Sinematik format</li>
-    <li>En üst düzey renk kalibrasyonu ve net render</li>
-  </ul>
-  <div class="btn-group">
-    <a href="https://wa.me/905331400419?text=Merhaba,%20Diamond%20M%C3%BCzik%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" class="btn btn-primary">Sahip Ol</a>
-    <a href="#ornekler" class="btn btn-outline">Örnek Videolara Bak</a>
-  </div>
-</div>
 
-<!-- MÜZİK KLİBİ - GOLD -->
-<div class="card theme-gold">
-  <div class="card-badge">Gold</div>
-  <h3 class="card-title">Gold Paket</h3>
-  <div class="card-price-box">
-    <span class="old-price">Normal Fiyatı: 29.999 TL</span>
-    <div class="current-price">24.999 <span class="price-unit">TL</span></div>
-  </div>
-  <ul class="card-features">
-    <li>Müzik Klibi (3 Dakikaya Kadar Geçerli)</li>
-    <li>Orta seviye yapay zeka aracı ile işleme</li>
-    <li>Maksimum 1080p HD Çözünürlük</li>
-    <li>Temel Yüz Koruma Oranı</li>
-    <li>Kusursuz Dudak Senkronizasyonu</li>
-    <li>Profesyonel kurgu geçişleri</li>
-  </ul>
-  <div class="btn-group">
-    <a href="https://wa.me/905331400419?text=Merhaba,%20Gold%20M%C3%BCzik%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" class="btn btn-primary">Sahip Ol</a>
-    <a href="#ornekler" class="btn btn-outline">Örnek Videolara Bak</a>
-  </div>
-</div>
+    <!-- MÜZİK KLİBİ - DİAMOND -->
+    <div class="card theme-diamond">
+      <div class="card-badge">Diamond</div>
+      <h3 class="card-title">Diamond Paket</h3>
+      <div class="card-price-box">
+        <span class="old-price">Normal Fiyatı: 34.999 TL</span>
+        <div class="current-price">29.999 <span class="price-unit">TL</span></div>
+      </div>
+      <ul class="card-features">
+        <li>Müzik Klibi (4 Dakikaya Kadar Geçerli)</li>
+        <li>Yüksek bütçeli yapay zeka aracı kullanımı</li>
+        <li>4K/8K Çözünürlük</li>
+        <li>Tam Verimli Yüz Koruma ve Tanıma Oranı</li>
+        <li>Kusursuz Dudak Senkronizasyonu</li>
+        <li>İsteğe bağlı 9:16 Reels/Shorts veya Sinematik format</li>
+        <li>En üst düzey renk kalibrasyonu ve net render</li>
+      </ul>
+      <div class="btn-group">
+        <a href="https://wa.me/905331400419?text=Merhaba,%20Diamond%20M%C3%BCzik%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary">Sahip Ol</a>
+        <a href="#klipler" class="btn btn-outline">Örnek Videolara Bak</a>
+      </div>
+    </div>
 
-<!-- MÜZİK KLİBİ - EKO -->
-<div class="card theme-silver">
-  <div class="card-badge">Eko</div>
-  <h3 class="card-title">Eko Paket</h3>
-  <div class="card-price-box">
-    <span class="old-price">Normal Fiyatı: 24.999 TL</span>
-    <div class="current-price">19.999 <span class="price-unit">TL</span></div>
-  </div>
-  <ul class="card-features">
-    <li>Tek Klip (Sadece 3 Dakikaya Kadar Geçerli)</li>
-    <li>Düşük bütçeli yapay zeka modeli</li>
-    <li>Maksimum 720p Çözünürlük</li>
-    <li>Basit Yüz Koruma Oranı</li>
-    <li>Verimli Dudak Senkronizasyonu</li>
-    <li>Temel kurgu ve kesim işlemleri</li>
-  </ul>
-  <div class="btn-group">
-    <a href="https://wa.me/905331400419?text=Merhaba,%20Eko%20M%C3%BCzik%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" class="btn btn-primary">Sahip Ol</a>
-    <a href="#ornekler" class="btn btn-outline">Örnek Videolara Bak</a>
-  </div>
-</div>
+    <!-- MÜZİK KLİBİ - GOLD -->
+    <div class="card theme-gold">
+      <div class="card-badge">Gold</div>
+      <h3 class="card-title">Gold Paket</h3>
+      <div class="card-price-box">
+        <span class="old-price">Normal Fiyatı: 29.999 TL</span>
+        <div class="current-price">24.999 <span class="price-unit">TL</span></div>
+      </div>
+      <ul class="card-features">
+        <li>Müzik Klibi (3 Dakikaya Kadar Geçerli)</li>
+        <li>Orta seviye yapay zeka aracı ile işleme</li>
+        <li>Maksimum 1080p HD Çözünürlük</li>
+        <li>Temel Yüz Koruma Oranı</li>
+        <li>Kusursuz Dudak Senkronizasyonu</li>
+        <li>Profesyonel kurgu geçişleri</li>
+      </ul>
+      <div class="btn-group">
+        <a href="https://wa.me/905331400419?text=Merhaba,%20Gold%20M%C3%BCzik%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary">Sahip Ol</a>
+        <a href="#klipler" class="btn btn-outline">Örnek Videolara Bak</a>
+      </div>
+    </div>
+
+    <!-- MÜZİK KLİBİ - EKO -->
+    <div class="card theme-silver">
+      <div class="card-badge">Eko</div>
+      <h3 class="card-title">Eko Paket</h3>
+      <div class="card-price-box">
+        <span class="old-price">Normal Fiyatı: 24.999 TL</span>
+        <div class="current-price">19.999 <span class="price-unit">TL</span></div>
+      </div>
+      <ul class="card-features">
+        <li>Tek Klip (Sadece 3 Dakikaya Kadar Geçerli)</li>
+        <li>Düşük bütçeli yapay zeka modeli</li>
+        <li>Maksimum 720p Çözünürlük</li>
+        <li>Basit Yüz Koruma Oranı</li>
+        <li>Verimli Dudak Senkronizasyonu</li>
+        <li>Temel kurgu ve kesim işlemleri</li>
+      </ul>
+      <div class="btn-group">
+        <a href="https://wa.me/905331400419?text=Merhaba,%20Eko%20M%C3%BCzik%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary">Sahip Ol</a>
+        <a href="#klipler" class="btn btn-outline">Örnek Videolara Bak</a>
+      </div>
+    </div>
 
   </div>
   <p class="extra-note">* Müzik kliplerinde belirtilen süreleri aşan kurgular için ekstra dakika başı ücret 1000 TL olarak ücretlendirilir.</p>
 
-  <!-- DÜĞÜN KLİBİ PAKETLERİ -->
-  <div class="section-title-wrapper" id="paketler-dugun">
-    <h2 class="section-title">Düğün Klibi Paketleri</h2>
-  </div>
-
-  <div class="packages-grid" style="justify-content: center;">
-    
-    <!-- DÜĞÜN KLİBİ - DİAMOND -->
-    <div class="card theme-diamond">
-      <div class="card-badge">Diamond</div>
-      <h3 class="card-title">Diamond Düğün Paketi</h3>
-      <div class="card-price-box">
-        <span class="old-price">Normal Fiyatı: 10.999 TL</span>
-        <div class="current-price">8.999 <span class="price-unit">TL</span></div>
-      </div>
-      <ul class="card-features">
-        <li>Tek Klip Özel Düğün Hikayesi</li>
-        <li>Yapay Zeka Destekli Kusursuz Videolar</li>
-        <li>Büyüleyici sinematik renk ve filtre işlemeleri</li>
-        <li>Rüya gibi yapay zeka geçiş efektleri ile süsleme</li>
-        <li>Sosyal medyaya özel format destekleri</li>
-        <li>En mutlu gününüz için pürüzsüz görsel şölen</li>
-      </ul>
-      <div class="btn-group">
-        <a href="https://wa.me/905331400419?text=Merhaba,%20Diamond%20D%C3%BC%C4%9F%C3%BCn%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" class="btn btn-primary">Sahip Ol</a>
-        <a href="#ornekler" class="btn btn-outline">Örnek Videolara Bak</a>
-      </div>
+  <!-- MÜŞTERİ TEMSİLCİSİ PANELİ -->
+  <div class="contact-banner">
+    <div class="contact-banner-text">
+      <h4>Hayalinizdeki Kurguya Bugün Başlayın</h4>
+      <p>Müşteri temsilcimiz ile direkt görüşerek vizyonunuzu kusursuz bir projeye dönüştürün. Türkiye'nin her yerine hizmet vermekteyiz.</p>
     </div>
-
-    <!-- DÜĞÜN KLİBİ - EKO -->
-    <div class="card theme-silver">
-      <div class="card-badge">Eko</div>
-      <h3 class="card-title">Eko Düğün Paketi</h3>
-      <div class="card-price-box">
-        <span class="old-price">Normal Fiyatı: 7.999 TL</span>
-        <div class="current-price">5.999 <span class="price-unit">TL</span></div>
-      </div>
-      <ul class="card-features">
-        <li>Doğal Düğün Klibi Kurgusu</li>
-        <li>Yapay Zeka İşlemi Yoktur</li>
-        <li>Tamamen ham videolarınızın profesyonelce editlenmesi</li>
-        <li>Akıcı sahneler ve temiz kesimler</li>
-        <li>Müziğe uygun temel ritmik kurgu</li>
-        <li>Sade ve şık hatıralar arayanlar için ideal</li>
-      </ul>
-      <div class="btn-group">
-        <a href="https://wa.me/905331400419?text=Merhaba,%20Eko%20D%C3%BC%C4%9F%C3%BCn%20Klibi%20paketine%20sahip%20olmak%20istiyorum." target="_blank" class="btn btn-primary">Sahip Ol</a>
-        <a href="#ornekler" class="btn btn-outline">Örnek Videolara Bak</a>
-      </div>
+    <div>
+      <a href="https://wa.me/905331400419?text=Merhaba,%20video%20kurgu%20paketleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary">Müşteri Temsilcisine Ulaşın</a>
     </div>
-
   </div>
 
 </main>
 
-<!-- ÖRNEK VİDEOLAR (FİYATLARIN HEMEN ARDINDAN GELEN BÖLÜM) -->
-<section id="ornekler" class="panel-section" style="border-top:none; margin-top:20px; padding-top:40px;">
-  <div class="container">
-    <div class="panel-header">
-      <h2 class="panel-title">Örnek Çalışmalar</h2>
-      <p class="panel-subtitle">Diamond, Gold ve Eko Paket Yapay Zeka Destekli Müzik Klip Referanslarımız</p>
-    </div>
-
-    <!-- DIAMOND ÖRNEKLERİ -->
-    <div class="example-category-wrapper">
-      <h3 class="category-title theme-diamond-title">✦ Diamond Örnekleri</h3>
-      <div class="portfolio-scroll">
-        
-        <div class="video-card theme-diamond">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/Q6wI5M4kv48?rel=0&modestbranding=1&vq=hd1080" title="Adını Sevdim Ben - Diamond Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--diamond-color);">Diamond Paket</span>
-            <h3 class="video-title">Adını Sevdim Ben</h3>
-          </div>
-        </div>
-
-        <div class="video-card theme-diamond">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/W8EFFHrg5aQ?rel=0&modestbranding=1&vq=hd1080" title="Beni Allah Korudu - Diamond Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--diamond-color);">Diamond Paket</span>
-            <h3 class="video-title">Beni Allah Korudu</h3>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- GOLD ÖRNEKLERİ -->
-    <div class="example-category-wrapper" style="margin-top: 40px;">
-      <h3 class="category-title theme-gold-title">✦ Gold Örnekleri</h3>
-      <div class="portfolio-scroll">
-
-        <div class="video-card theme-gold">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/Lae4fQ1Lyfs?rel=0&modestbranding=1&vq=hd1080" title="Gözü Sürmelim - Gold Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--gold-color);">Gold Paket</span>
-            <h3 class="video-title">Gözü Sürmelim</h3>
-          </div>
-        </div>
-
-        <div class="video-card theme-gold">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/GsepM8svVXM?rel=0&modestbranding=1&vq=hd1080" title="Çaylavyu - Gold Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--gold-color);">Gold Paket</span>
-            <h3 class="video-title">Çaylavyu</h3>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- EKO ÖRNEKLERİ -->
-    <div class="example-category-wrapper" style="margin-top: 40px;">
-      <h3 class="category-title theme-silver-title">✦ Eko Örnekleri</h3>
-      <div class="portfolio-scroll">
-
-        <div class="video-card theme-silver">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/Xw5P1DQVJp8?rel=0&modestbranding=1&vq=hd1080" title="Delicesine - Eko Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--silver-color);">Eko Paket</span>
-            <h3 class="video-title">Delicesine</h3>
-          </div>
-        </div>
-        
-        <div class="video-card theme-silver">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/eSZUgJw9aTk?rel=0&modestbranding=1&vq=hd1080" title="Yarim Olsaydın - Eko Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--silver-color);">Eko Paket</span>
-            <h3 class="video-title">Yarim Olsaydın</h3>
-          </div>
-        </div>
-
-        <div class="video-card theme-silver">
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/zD9-nCUTTbI?rel=0&modestbranding=1&vq=hd1080" title="Uğurlar Olsun - Eko Müzik Klibi" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <span class="video-tag" style="color: var(--silver-color);">Eko Paket</span>
-            <h3 class="video-title">Uğurlar Olsun</h3>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- MÜŞTERİ MEMNUNİYETİ -->
-<section id="memnuniyet" class="panel-section">
-  <div class="container">
-    <div class="panel-header">
-      <h2 class="panel-title">Müşteri Memnuniyeti</h2>
-      <p class="panel-subtitle">Kurgu ve Edit Hizmetlerimizi Deneyimleyen Müşterilerimizin Yorumları</p>
-    </div>
-
-    <div class="testimonials-scroll">
-      
-      <div class="vertical-video-card">
-        <div class="video-wrapper-vertical">
-          <iframe src="https://www.youtube.com/embed/sNPLD8D2cOI?rel=0&modestbranding=1&vq=hd1080" title="Müşteri Memnuniyeti" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <div class="video-info">
-          <span class="video-tag">Müzik Klibi (Diamond)</span>
-          <h3 class="video-title">Erol Bey Yorumu</h3>
-        </div>
-      </div>
-
-      <div class="vertical-video-card">
-        <div class="video-wrapper-vertical">
-         <iframe src="https://www.youtube.com/embed/qmtCvDvR5mo?rel=0&modestbranding=1&vq=hd1080" title="Müşteri Memnuniyeti" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <div class="video-info">
-          <span class="video-tag">Animasyon Filmi (Kısa)</span>
-          <h3 class="video-title">İbrahim Bey Yorumu</h3>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Müşteriye Ulaş Paneli -->
-    <div class="contact-banner">
-      <div class="contact-banner-text">
-        <h4>Hayalinizdeki Kurguya Bugün Başlayın</h4>
-        <p>Müşteri temsilcimiz ile direkt görüşerek vizyonunuzu kusursuz bir projeye dönüştürün. Türkiye'nin her yerine hizmet vermekteyiz.</p>
-      </div>
-      <div>
-
-        <a href="https://wa.me/905331400419?text=Merhaba,%20video%20kurgu%20paketleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="btn btn-primary">Müşteri Temsilcisine Ulaşın</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- SABİT BİLGİ AL BUTONU -->
-<a href="https://wa.me/905331400419?text=Merhaba,%20paketleriniz%20hakk%C4%B1nda%20detayl%C4%B1%20bilgi%20almak%20istiyorum." target="_blank" class="floating-demo">Bilgi Al</a>
+<a href="https://wa.me/905331400419?text=Merhaba,%20paketleriniz%20hakk%C4%B1nda%20detayl%C4%B1%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="floating-demo">Bilgi Al</a>
 
 <!-- FOOTER -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      
       <div>
         <a href="#" class="footer-logo">NOV</a>
         <p class="footer-desc">Türkiye genelinde yapay zeka destekli müzik klipleri ve kusursuz sinematik düğün hikayeleri üretiyoruz. Modern teknolojiyi sanatla buluşturan edit merkezi.</p>
         <span class="footer-umbrella">Bir YAMAN MEDYA Kuruluşudur</span>
       </div>
-      
       <div>
         <h4 class="footer-title">Kurgu Paketleri</h4>
         <ul class="footer-links">
           <li><a href="#paketler-muzik">Diamond Müzik Klibi</a></li>
           <li><a href="#paketler-muzik">Gold &amp; Eko Müzik Klibi</a></li>
-          <li><a href="#paketler-dugun">Diamond Düğün Hikayesi</a></li>
-          <li><a href="#paketler-dugun">Eko Düğün Kurgusu</a></li>
         </ul>
       </div>
-      
       <div>
         <h4 class="footer-title">İletişim &amp; Destek</h4>
         <ul class="footer-links">
           <li>Hizmet Bölgesi: Türkiye</li>
           <li><a href="tel:+905331400419">+90 (533) 140 04 19</a></li>
-          <li><a href="https://wa.me/905331400419" style="color: var(--theme-color); font-weight: 600;">WhatsApp Proje Destek →</a></li>
+          <li><a href="https://wa.me/905331400419" target="_blank" rel="noopener" style="color: var(--theme-color); font-weight: 600;">WhatsApp Proje Destek →</a></li>
         </ul>
       </div>
-
     </div>
-    
- <div class="footer-bottom">
-      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 12px; opacity: 0.6; letter-spacing: 0.5px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
         <span><strong>Resmi Ünvan:</strong> Yaman Medya Ajansı</span>
         <span style="color: var(--glass-border);">|</span>
         <span><strong>Vergi Dairesi:</strong> Sakarya/Akyazı V.D.</span>
@@ -1444,6 +824,419 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
     </div>
   </div>
 </footer>
+
+<!-- =========================================================
+     ÖZEL OYNATICI (MODAL)
+     ========================================================= -->
+<div class="player-modal" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="playerTitle" aria-hidden="true">
+  <div class="player-backdrop" data-close></div>
+  <div class="player-shell" id="playerShell">
+    <div class="player-top">
+      <div class="player-info">
+        <span class="player-tag" id="playerTag">Diamond Paket</span><span class="player-count" id="playerCount">01 / 07</span>
+        <h3 class="player-title" id="playerTitle">—</h3>
+      </div>
+      <button type="button" class="player-close" data-close aria-label="Oynatıcıyı kapat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="player-frame is-loading" id="playerFrame">
+      <div class="player-stage" id="playerStage"><div id="ytPlayer"></div></div>
+      <div class="player-hit" id="playerHit"></div>
+      <div class="player-loader"></div>
+      <button type="button" class="player-bigplay" id="playerBig" aria-label="Oynat">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <div class="player-error">
+        <span>Bu video şu anda oynatılamıyor.</span>
+        <a id="playerYtLink" href="#" target="_blank" rel="noopener">YouTube'da izle →</a>
+      </div>
+
+      <div class="player-controls" id="playerControls">
+        <input type="range" class="ctrl-range" id="ctrlSeek" min="0" max="1000" value="0" step="1" aria-label="Video konumu">
+        <div class="ctrl-row">
+          <button type="button" class="ctrl-btn" id="ctrlPlay" aria-label="Oynat / Duraklat">
+            <svg viewBox="0 0 24 24" id="icoPlay"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <button type="button" class="ctrl-btn" id="ctrlMute" aria-label="Sesi aç / kapat">
+            <svg viewBox="0 0 24 24" id="icoVol"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+          </button>
+          <input type="range" class="ctrl-range ctrl-volume" id="ctrlVol" min="0" max="100" value="100" aria-label="Ses seviyesi">
+          <span class="ctrl-time"><span id="tCur">0:00</span> / <span id="tDur">0:00</span></span>
+          <span class="ctrl-spacer"></span>
+          <button type="button" class="ctrl-btn" id="ctrlFs" aria-label="Tam ekran">
+            <svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="player-nav">
+      <button type="button" class="player-step prev" id="stepPrev">
+        <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+        <span><small>Önceki</small><span id="prevName">—</span></span>
+      </button>
+      <button type="button" class="player-step next" id="stepNext">
+        <span><small>Sıradaki</small><span id="nextName">—</span></span>
+        <svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   VİDEO LİSTESİ — Yeni klip eklemek için buraya satır ekleyin.
+   id  : YouTube video kimliği (youtube.com/watch?v=BURASI)
+   title: Şarkı adı
+   pkg : 'diamond' | 'gold' | 'eko'
+   ========================================================= */
+const VIDEOS = [
+  { id: 'Q6wI5M4kv48', title: 'Adını Sevdim Ben',   pkg: 'diamond' },
+  { id: 'W8EFFHrg5aQ', title: 'Beni Allah Korudu',  pkg: 'diamond' },
+  { id: 'Lae4fQ1Lyfs', title: 'Gözü Sürmelim',      pkg: 'gold' },
+  { id: 'GsepM8svVXM', title: 'Çaylavyu',           pkg: 'gold' },
+  { id: 'Xw5P1DQVJp8', title: 'Delicesine',         pkg: 'eko' },
+  { id: 'eSZUgJw9aTk', title: 'Yarim Olsaydın',     pkg: 'eko' },
+  { id: 'zD9-nCUTTbI', title: 'Uğurlar Olsun',      pkg: 'eko' }
+];
+
+const PKG = {
+  diamond: { label: 'Diamond', color: '#ffffff' },
+  gold:    { label: 'Gold',    color: '#fbd341' },
+  eko:     { label: 'Eko',     color: '#d1d5db' }
+};
+
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+  const pad = (n) => String(n).padStart(2, '0');
+  const fmt = (s) => { s = Math.max(0, Math.floor(s || 0)); const m = Math.floor(s / 60); return m + ':' + pad(s % 60); };
+
+  /* ───────────── VİTRİN ───────────── */
+  const track = $('reelTrack'), bar = $('reelBar'), btnL = $('reelPrev'), btnR = $('reelNext');
+
+  track.innerHTML = VIDEOS.map((v, i) => {
+    const p = PKG[v.pkg];
+    return `<button type="button" class="reel-card" data-i="${i}" data-pkg="${v.pkg}" style="--accent:${p.color}" aria-label="${esc(v.title)} klibini oynat">
+      <span class="reel-thumb">
+        <img src="https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg" alt="${esc(v.title)} müzik klibi" loading="lazy" draggable="false"
+             onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'}">
+        <span class="reel-shade"></span>
+        <span class="reel-badge">${p.label}</span>
+        <span class="reel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="reel-num">${pad(i + 1)}</span>
+      </span>
+      <span class="reel-meta">
+        <span class="reel-title">${esc(v.title)}</span>
+        <span class="reel-sub">NOV Production · ${p.label} Paket</span>
+      </span>
+    </button>`;
+  }).join('');
+
+  const visible = () => VIDEOS;
+
+  function updateReelUI() {
+    const max = track.scrollWidth - track.clientWidth;
+    const p = max > 0 ? track.scrollLeft / max : 0;
+    bar.style.width = (max > 0 ? Math.max(8, p * 100) : 100) + '%';
+    btnL.disabled = track.scrollLeft <= 4;
+    btnR.disabled = track.scrollLeft >= max - 4;
+  }
+
+  const step = () => Math.max(track.clientWidth * 0.8, 280);
+  btnL.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+  btnR.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  track.addEventListener('scroll', updateReelUI, { passive: true });
+  window.addEventListener('resize', updateReelUI);
+
+  // Fare ile sürükleyerek kaydırma (masaüstü)
+  let down = false, moved = false, sx = 0, sl = 0;
+  track.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    down = true; moved = false; sx = e.clientX; sl = track.scrollLeft;
+  });
+  window.addEventListener('pointermove', e => {
+    if (!down) return;
+    const dx = e.clientX - sx;
+    if (!moved && Math.abs(dx) > 6) { moved = true; track.classList.add('dragging'); }
+    if (moved) track.scrollLeft = sl - dx;
+  });
+  window.addEventListener('pointerup', () => {
+    if (!down) return;
+    down = false;
+    track.classList.remove('dragging');
+    setTimeout(() => { moved = false; }, 0);
+  });
+
+  // Yatay tekerlek / touchpad desteği zaten tarayıcıda; dikey tekerleği yataya çevirme yok (sayfa kaydırmasını bozmamak için)
+
+  track.addEventListener('click', e => {
+    const card = e.target.closest('.reel-card');
+    if (!card || moved) return;
+    const v = VIDEOS[+card.dataset.i];
+    openPlayer(visible().indexOf(v));
+  });
+
+  updateReelUI();
+
+  /* ───────────── OYNATICI ───────────── */
+  const modal = $('playerModal'), shell = $('playerShell'), frame = $('playerFrame'), stage = $('playerStage');
+  const seek = $('ctrlSeek'), vol = $('ctrlVol'), tCur = $('tCur'), tDur = $('tDur');
+  const icoPlay = $('icoPlay'), icoVol = $('icoVol'), fsBtn = $('ctrlFs');
+  const ICON = {
+    play:  '<path d="M8 5v14l11-7z"/>',
+    pause: '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>',
+    vol:   '<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/>',
+    mute:  '<path d="M16.5 12A4.5 4.5 0 0 0 14 8v2.2l2.5 2.5V12zM19 12c0 .9-.2 1.8-.5 2.6l1.5 1.5A9 9 0 0 0 14 3.2v2.1A7 7 0 0 1 19 12zM4.3 3L3 4.3 7.7 9H3v6h4l5 5v-6.7l4.3 4.3c-.7.5-1.4.9-2.3 1.2v2.1c1.4-.3 2.7-1 3.7-1.8L19.7 21 21 19.7 4.3 3zM12 4L9.9 6.1 12 8.2V4z"/>'
+  };
+
+  let list = [], idx = 0, player = null, ready = false, pendingId = null;
+  let fallback = false, apiPromise = null, tick = null, hideT = null, lastFocus = null, seeking = false, lastPtr = 'mouse';
+
+  if (!(document.fullscreenEnabled || document.webkitFullscreenEnabled)) fsBtn.hidden = true;
+
+  function loadAPI() {
+    if (apiPromise) return apiPromise;
+    apiPromise = new Promise((resolve, reject) => {
+      if (window.YT && window.YT.Player) return resolve();
+      const prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () { if (typeof prev === 'function') prev(); resolve(); };
+      const s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      s.async = true;
+      s.onerror = reject;
+      document.head.appendChild(s);
+      setTimeout(() => reject(new Error('timeout')), 9000);
+    });
+    return apiPromise;
+  }
+  // API'yi sayfa açıldıktan kısa süre sonra arka planda hazırla (ilk tıklamada hızlı açılsın)
+  window.addEventListener('load', () => setTimeout(() => loadAPI().catch(() => {}), 1200));
+
+  function setState(s) {
+    frame.classList.toggle('is-loading', s === 'loading');
+    frame.classList.toggle('is-playing', s === 'playing');
+    frame.classList.toggle('is-idle', s === 'idle');
+    icoPlay.innerHTML = s === 'playing' ? ICON.pause : ICON.play;
+    if (s !== 'playing') frame.classList.add('show-ui');
+    else poke();
+  }
+
+  function updateMeta() {
+    const v = list[idx], p = PKG[v.pkg];
+    shell.style.setProperty('--accent', p.color);
+    $('playerTag').textContent = p.label + ' Paket';
+    $('playerTitle').textContent = v.title;
+    $('playerCount').textContent = pad(idx + 1) + ' / ' + pad(list.length);
+    $('prevName').textContent = list[(idx - 1 + list.length) % list.length].title;
+    $('nextName').textContent = list[(idx + 1) % list.length].title;
+    $('playerYtLink').href = 'https://www.youtube.com/watch?v=' + v.id;
+    frame.classList.remove('has-error');
+    setSeekUI(0, 0);
+  }
+
+  function setSeekUI(cur, dur) {
+    const p = dur > 0 ? (cur / dur) * 100 : 0;
+    if (!seeking) seek.value = Math.round(p * 10);
+    seek.style.setProperty('--p', p + '%');
+    tCur.textContent = fmt(cur);
+    tDur.textContent = fmt(dur);
+  }
+
+  function startTick() {
+    stopTick();
+    tick = setInterval(() => {
+      if (!ready || seeking) return;
+      setSeekUI(player.getCurrentTime(), player.getDuration());
+    }, 250);
+  }
+  function stopTick() { clearInterval(tick); tick = null; }
+
+  function mountFallback(v) {
+    fallback = true;
+    frame.classList.add('is-fallback');
+    frame.classList.remove('is-loading', 'is-idle');
+    stage.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id +
+      '?autoplay=1&playsinline=1&rel=0&modestbranding=1" title="' + esc(v.title) +
+      '" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+  }
+
+  function play(v) {
+    if (fallback) return mountFallback(v);
+    setState('loading');
+    if (ready) { player.loadVideoById(v.id); return; }
+    pendingId = v.id;
+    loadAPI().then(() => {
+      if (player) return;
+      player = new YT.Player('ytPlayer', {
+        host: 'https://www.youtube-nocookie.com',
+        videoId: pendingId,
+        playerVars: { autoplay: 1, controls: 0, rel: 0, playsinline: 1, modestbranding: 1, iv_load_policy: 3, disablekb: 1, fs: 0, enablejsapi: 1, origin: location.origin },
+        events: {
+          onReady: () => {
+            ready = true;
+            player.setVolume(+vol.value);
+            const cur = player.getVideoData && player.getVideoData().video_id;
+            if (pendingId && cur !== pendingId) player.loadVideoById(pendingId); else player.playVideo();
+            pendingId = null;
+          },
+          onStateChange: onState,
+          onError: () => { frame.classList.add('has-error'); setState('idle'); frame.classList.remove('is-idle'); }
+        }
+      });
+      const ifr = player.getIframe && player.getIframe();
+      if (ifr) ifr.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
+    }).catch(() => mountFallback(list[idx]));
+  }
+
+  function onState(e) {
+    const S = YT.PlayerState;
+    switch (e.data) {
+      case S.PLAYING:   setState('playing'); startTick(); break;
+      case S.BUFFERING: frame.classList.add('is-loading'); break;
+      case S.PAUSED:    setState('idle'); stopTick(); break;
+      case S.ENDED:     stopTick(); go(1); break;
+      default:          // UNSTARTED / CUED — mobilde otomatik oynatma engellenirse büyük oynat butonu görünür
+        setTimeout(() => { if (ready && player.getPlayerState() !== S.PLAYING && player.getPlayerState() !== S.BUFFERING) setState('idle'); }, 900);
+    }
+    syncVolIcon();
+  }
+
+  function togglePlay() {
+    if (!ready || fallback) return;
+    player.getPlayerState() === YT.PlayerState.PLAYING ? player.pauseVideo() : player.playVideo();
+  }
+
+  function syncVolIcon() {
+    if (!ready) return;
+    const m = player.isMuted() || player.getVolume() === 0;
+    icoVol.innerHTML = m ? ICON.mute : ICON.vol;
+    const p = m ? 0 : player.getVolume();
+    vol.style.setProperty('--p', p + '%');
+  }
+
+  function go(d) {
+    if (!list.length) return;
+    idx = (idx + d + list.length) % list.length;
+    updateMeta();
+    play(list[idx]);
+  }
+
+  function poke() {
+    frame.classList.add('show-ui');
+    clearTimeout(hideT);
+    if (frame.classList.contains('is-playing')) hideT = setTimeout(() => frame.classList.remove('show-ui'), 2600);
+  }
+
+  function openPlayer(i) {
+    list = visible();
+    if (!list.length) return;
+    idx = Math.max(0, i);
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('no-scroll');
+    updateMeta();
+    play(list[idx]);
+    setTimeout(() => modal.querySelector('.player-close').focus({ preventScroll: true }), 50);
+  }
+
+  function closePlayer() {
+    if (!modal.classList.contains('open')) return;
+    if (document.fullscreenElement || document.webkitFullscreenElement) exitFS();
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('no-scroll');
+    stopTick();
+    if (ready) player.stopVideo();
+    if (fallback) stage.innerHTML = '';
+    if (lastFocus) lastFocus.focus({ preventScroll: true });
+  }
+
+  function exitFS() { const d = document; (d.exitFullscreen || d.webkitExitFullscreen).call(d); }
+  function toggleFS() {
+    if (document.fullscreenElement || document.webkitFullscreenElement) return exitFS();
+    const r = (frame.requestFullscreen || frame.webkitRequestFullscreen);
+    if (!r) return;
+    Promise.resolve(r.call(frame)).then(() => {
+      if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {});
+    }).catch(() => {});
+  }
+
+  /* Olaylar */
+  modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closePlayer));
+  $('stepPrev').addEventListener('click', () => go(-1));
+  $('stepNext').addEventListener('click', () => go(1));
+  $('playerBig').addEventListener('click', () => { if (ready) player.playVideo(); });
+  $('ctrlPlay').addEventListener('click', togglePlay);
+  fsBtn.addEventListener('click', toggleFS);
+
+  const hit = $('playerHit');
+  hit.addEventListener('pointerdown', e => { lastPtr = e.pointerType; });
+  hit.addEventListener('click', () => {
+    // Dokunmatikte: kontroller gizliyse ilk dokunuş kontrolleri gösterir
+    if (lastPtr !== 'mouse' && frame.classList.contains('is-playing') && !frame.classList.contains('show-ui')) { poke(); return; }
+    togglePlay(); poke();
+  });
+  hit.addEventListener('dblclick', toggleFS);
+  frame.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') poke(); });
+  $('playerControls').addEventListener('pointerdown', poke);
+
+  seek.addEventListener('input', () => {
+    seeking = true;
+    if (!ready) return;
+    const dur = player.getDuration();
+    const t = dur * seek.value / 1000;
+    seek.style.setProperty('--p', (seek.value / 10) + '%');
+    tCur.textContent = fmt(t);
+  });
+  seek.addEventListener('change', () => {
+    if (ready) player.seekTo(player.getDuration() * seek.value / 1000, true);
+    seeking = false;
+  });
+
+  $('ctrlMute').addEventListener('click', () => {
+    if (!ready) return;
+    if (player.isMuted() || player.getVolume() === 0) { player.unMute(); if (player.getVolume() === 0) { player.setVolume(60); vol.value = 60; } }
+    else player.mute();
+    setTimeout(syncVolIcon, 60);
+  });
+  vol.addEventListener('input', () => {
+    if (!ready) return;
+    const v = +vol.value;
+    player.setVolume(v);
+    v === 0 ? player.mute() : player.unMute();
+    setTimeout(syncVolIcon, 30);
+  });
+
+  document.addEventListener('keydown', e => {
+    if (!modal.classList.contains('open')) return;
+    if (e.target.tagName === 'INPUT' && e.key !== 'Escape') return;
+    switch (e.key) {
+      case 'Escape': closePlayer(); break;
+      case ' ': case 'k': case 'K': e.preventDefault(); togglePlay(); poke(); break;
+      case 'ArrowRight': if (ready) { player.seekTo(player.getCurrentTime() + 5, true); poke(); } break;
+      case 'ArrowLeft':  if (ready) { player.seekTo(Math.max(0, player.getCurrentTime() - 5), true); poke(); } break;
+      case 'n': case 'N': go(1); break;
+      case 'p': case 'P': go(-1); break;
+      case 'm': case 'M': $('ctrlMute').click(); break;
+      case 'f': case 'F': toggleFS(); break;
+    }
+  });
+
+  // Mobilde aşağı kaydırarak kapatma
+  let ty = null;
+  shell.addEventListener('touchstart', e => { if (!e.target.closest('.player-controls')) ty = e.touches[0].clientY; }, { passive: true });
+  shell.addEventListener('touchend', e => {
+    if (ty === null) return;
+    const dy = e.changedTouches[0].clientY - ty; ty = null;
+    if (dy > 110 && !(document.fullscreenElement || document.webkitFullscreenElement)) closePlayer();
+  }, { passive: true });
+})();
+</script>
 
 </body>
 </html>
