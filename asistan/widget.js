@@ -266,38 +266,117 @@
     sesIkonu(); kaydet();
   };
   function sustur() {
+    okumaNo++;
     if (ses) { ses.pause(); ses = null; }
+    try { oynatici.pause(); } catch {}
     if (window.speechSynthesis) speechSynthesis.cancel();
     orb.classList.remove("konusuyor");
   }
   function selamCal() {
     if (sesKapali) return;
     sustur();
-    ses = new Audio(KOK + "ses/merhaba.mp3");
+    ses = new Audio(KOK + "ses/merhaba.wav");
     ses.onplay = () => orb.classList.add("konusuyor");
     ses.onended = ses.onerror = () => orb.classList.remove("konusuyor");
     ses.play().catch(() => {});
   }
+  // Asistan her zaman KADIN sesiyle konuşur (karşılama da Emel'in kadın sesi).
+  const ERKEK = /tolga|ahmet|cem\b|emre|kerem|mert|murat|\bmale\b|erkek/i;
+  const KADIN_SIRA = [/emel.*(natural|online)/i, /emel/i, /yelda/i, /filiz|seda|zeynep|aylin|ay[sş]e|elif/i, /google/i, /natural|online|neural/i];
   function trSesi() {
     const v = (window.speechSynthesis && speechSynthesis.getVoices()) || [];
-    const tr = v.filter((x) => /^tr/i.test(x.lang));
-    return tr.find((x) => /emel/i.test(x.name) && /natural|online/i.test(x.name)) || tr.find((x) => /natural|online|neural/i.test(x.name)) || tr.find((x) => /google/i.test(x.name)) || tr[0] || null;
+    const tr = v.filter((x) => /^tr/i.test(x.lang) && !ERKEK.test(x.name));
+    for (const r of KADIN_SIRA) { const s = tr.find((x) => r.test(x.name)); if (s) return s; }
+    return tr[0] || null; // yalnızca erkek ses varsa null → hiç okunmaz
   }
-  if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
-  function oku_(metin) {
-    if (sesKapali || !durum.sesli || !window.speechSynthesis) return;
-    const duz = temizle(metin).replace(/https?:\/\/\S+/g, "").replace(/[*#_`]/g, "").replace(/^\s*[-•]\s*/gm, "").replace(/\n+/g, ". ");
+  // Sesler tarayıcıda geç yüklenir; yüklenmeden okursa varsayılan (çoğu zaman erkek) sesi kullanıyordu.
+  function sesleriBekle() {
+    return new Promise((tamam) => {
+      if (!window.speechSynthesis || speechSynthesis.getVoices().length) return tamam();
+      const bitti = () => { speechSynthesis.removeEventListener("voiceschanged", bitti); tamam(); };
+      speechSynthesis.addEventListener("voiceschanged", bitti);
+      setTimeout(bitti, 2000);
+    });
+  }
+  sesleriBekle();
+  // Cevaplar sunucuda hep AYNI kadın sesiyle (Gemini TTS) üretilir; cihazın kendi sesine (çoğu zaman erkek) bırakılmaz.
+  // Telefonlarda ses ancak bir dokunuşla açılabilir: ilk dokunuşta oynatıcıyı sessizce başlatıyoruz.
+  const SESSIZ = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=";
+  const oynatici = new Audio();
+  let okumaNo = 0, sesAcildi = false;
+  function sesKilidiAc() {
+    if (sesAcildi) return;
+    sesAcildi = true;
+    try { oynatici.src = SESSIZ; oynatici.play().catch(() => {}); } catch {}
+    try { if (window.speechSynthesis) { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } } catch {}
+  }
+  // "NOV" büyük harfle yazılınca harf harf okunuyor; konuşurken kelime olarak söyletiyoruz.
+  const soylenis = (t) => t
+    .replace(/\bNOV\s+Production\b/gi, "Nov Prodakşın").replace(/\bNOV\b/gi, "Nov").replace(/\bProduction\b/g, "Prodakşın")
+    .replace(/novedit\.com\.tr/gi, "Nov edit nokta com nokta te re");
+  // İlk parça kısa (hemen başlasın), sonrakiler ~260 harflik gruplar
+  function parcala(duz) {
+    const cumleler = (duz.match(/[^.!?]+[.!?]*/g) || [duz]).map((p) => p.trim()).filter(Boolean);
+    const out = [];
+    for (const c of cumleler) {
+      const son = out[out.length - 1];
+      if (out.length > 1 && son.length + c.length < 260) out[out.length - 1] = son + " " + c;
+      else if (out.length === 1 && son.length < 40) out[0] = son + " " + c;
+      else out.push(c);
+    }
+    return out;
+  }
+  function bulutSesi(parca) {
+    return fetch(API.replace(/\/$/, "") + "/ses", {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ metin: parca }),
+    }).then((r) => (r.ok ? r.blob() : Promise.reject(r.status)));
+  }
+  function cal(blob, no) {
+    return new Promise((bitti) => {
+      if (no !== okumaNo) return bitti(false);
+      const url = URL.createObjectURL(blob);
+      const son = (ok) => { URL.revokeObjectURL(url); oynatici.onended = oynatici.onerror = null; bitti(ok); };
+      oynatici.onended = () => son(true);
+      oynatici.onerror = () => son(false);
+      oynatici.src = url;
+      oynatici.play().then(() => orb.classList.add("konusuyor")).catch(() => son(false));
+    });
+  }
+  // Sunucu sesi alınamazsa: tarayıcının yalnızca KADIN Türkçe sesi; kadın ses yoksa erkek sesle okumak yerine susar.
+  async function tarayiciylaOku(parcalar, no) {
+    if (!window.speechSynthesis) return;
+    await sesleriBekle();
     const v = trSesi();
+    if (!v || no !== okumaNo) return;
     speechSynthesis.cancel();
-    const parcalar = duz.match(/[^.!?]+[.!?]*/g) || [duz];
     parcalar.forEach((p, i) => {
-      const u = new SpeechSynthesisUtterance(p.trim());
-      u.lang = "tr-TR"; if (v) u.voice = v; u.rate = 1.08;
+      const u = new SpeechSynthesisUtterance(p);
+      u.lang = "tr-TR"; u.rate = 1.08; u.voice = v;
       if (i === 0) u.onstart = () => orb.classList.add("konusuyor");
       if (i === parcalar.length - 1) u.onend = u.onerror = () => orb.classList.remove("konusuyor");
       speechSynthesis.speak(u);
     });
   }
+  async function oku_(metin) {
+    if (sesKapali) return;
+    const duz = soylenis(temizle(metin)).replace(/https?:\/\/\S+/g, "").replace(/[*#_`]/g, "").replace(/^\s*[-•]\s*/gm, "").replace(/\n+/g, ". ").replace(/\.\s*\./g, ".");
+    if (!duz.trim()) return;
+    sustur();
+    const no = okumaNo;
+    const parcalar = parcala(duz);
+    // Hepsini aynı anda istiyoruz; sırayla çalıyoruz (ilk parça çalarken diğerleri hazırlanır)
+    const istekler = parcalar.map((p) => bulutSesi(p).catch(() => null));
+    for (let i = 0; i < parcalar.length; i++) {
+      const blob = await istekler[i];
+      if (no !== okumaNo) return;
+      if (!blob) { orb.classList.remove("konusuyor"); return tarayiciylaOku(parcalar.slice(i), no); }
+      if (!(await cal(blob, no)) && no === okumaNo) { orb.classList.remove("konusuyor"); return tarayiciylaOku(parcalar.slice(i + 1), no); }
+    }
+    if (no === okumaNo) orb.classList.remove("konusuyor");
+  }
+
+  kok.addEventListener("pointerdown", sesKilidiAc, true);
+  kok.addEventListener("keydown", sesKilidiAc, true);
 
   // ───────────── mikrofon ─────────────
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -397,12 +476,13 @@
   $("#yeni").onclick = () => { sustur(); durum.mesajlar = []; kaydet(); hepsiniCiz(); girdi.focus(); };
 
   // ───────────── aç / kapat ─────────────
+  let buSayfadaSelam = false;
   function ac(kullanici) {
     panel.classList.remove("kapali");
     baslat && baslat.classList.add("gizli");
     kok.querySelector(".balon")?.remove();
     durum.acik = true;
-    if (kullanici && !durum.selamlandi) { durum.selamlandi = true; if (!durum.mesajlar.length) selamCal(); }
+    if (kullanici && !buSayfadaSelam && !durum.mesajlar.length) { buSayfadaSelam = true; durum.selamlandi = true; selamCal(); }
     kaydet(); asagi();
     if (innerWidth > 600) setTimeout(() => girdi.focus(), 250);
     if (innerWidth <= 600 && !TAM) document.documentElement.style.overflow = "hidden";
