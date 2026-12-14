@@ -308,18 +308,24 @@
       const next = () => {
         if (token !== speakToken) return resolve();
         if (i >= parts.length) { setOrb('idle'); return resolve(); }
-        const { t: line, s: spoken } = parts[i++];
+        const { t: line, s: spoken, a: ozelSes } = parts[i++];
         showCaption(esc(line));
         if (muted) {
           setOrb('idle');
           return setTimeout(next, Math.max(1400, line.length * 55));
         }
-        if (SES[spoken]) {
+        if (ozelSes || SES[spoken]) {
           let finished = false;
           const done = () => { if (finished) return; finished = true; setTimeout(next, 90); };
           player.onplaying = () => { if (token === speakToken) setOrb('speaking'); };
-          player.onended = done; player.onerror = done;
-          player.src = 'ses/' + SES[spoken] + '.mp3';
+          let triedFallback = false;
+          player.onended = done;
+          // müşteriye özel selam açılamazsa genel "Hoş geldiniz" çalınır
+          player.onerror = () => {
+            if (ozelSes && !triedFallback && SES[spoken]) { triedFallback = true; player.src = 'ses/' + SES[spoken] + '.mp3'; player.play().catch(done); }
+            else done();
+          };
+          player.src = ozelSes || ('ses/' + SES[spoken] + '.mp3');
           player.play().catch(done);
           setTimeout(done, 9000);
           return;
@@ -493,7 +499,8 @@
 
   function greeting() {
     return [
-      { t: data.musteri ? `Hoş geldiniz, ${data.musteri}.` : 'Hoş geldiniz.', s: 'Hoş geldiniz.' },
+      { t: data.musteri ? `Hoş geldiniz, ${data.musteri}.` : 'Hoş geldiniz.', s: 'Hoş geldiniz.',
+        a: data.ses ? 'd/' + String(data.ses).replace(/[^a-zA-Z0-9_.-]/g, '') : null },
       data.dosyalar.length > 1 ? 'Dosyalarınız hazır.' : 'Dosyanız hazır.',
       canListen ? 'İndirmek için butona dokunun ya da bana “dosyamı indir” deyin.'
                 : 'İndirmek için butona dokunmanız yeterli.'
