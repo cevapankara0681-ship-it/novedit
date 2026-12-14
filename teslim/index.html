@@ -273,26 +273,64 @@
     setTimeout(() => { caption.innerHTML = html; caption.classList.remove('fade'); }, 180);
   };
 
+  /* Hazır kaydedilmiş doğal ses (Emel, yapay zeka sesi). Anahtar = söylenen cümle. */
+  const SES = {
+    'Hoş geldiniz.': 'hosgeldiniz',
+    'Dosyanız hazır.': 'dosyaniz-hazir',
+    'Dosyalarınız hazır.': 'dosyalariniz-hazir',
+    'İndirmek için butona dokunun ya da bana “dosyamı indir” deyin.': 'ipucu-sesli',
+    'İndirmek için butona dokunmanız yeterli.': 'ipucu-buton',
+    'Hemen indiriyorum.': 'indiriyorum',
+    'İndirme başladı, iyi seyirler!': 'basladi',
+    'Dosyanız zaten iniyor.': 'zaten',
+    'Anlayamadım. “Dosyamı indir” demeniz yeterli.': 'anlamadim',
+    'Sizi duyamadım, tekrar dener misiniz?': 'duyamadim',
+    'Mikrofon izni verilmedi. Butona dokunarak indirebilirsiniz.': 'mikrofon-izni',
+    'Videonuzu oynatıyorum.': 'oynat',
+    'Önizleme açılamadı, indirip izleyebilirsiniz.': 'onizleme-yok',
+    'Rica ederim, iyi seyirler.': 'rica',
+    'Aşağıda adım adım anlattım.': 'nerede',
+    'Ses açık.': 'ses-acik'
+  };
+  const player = new Audio();
+  player.preload = 'auto';
+
   let speakToken = 0;
   // Cümle cümle konuşur, altyazıyı eşler. Promise döner.
-  function say(text) {
+  // Parça: 'cümle' ya da { t: 'ekranda yazan', s: 'söylenen cümle' }
+  function say(input) {
     const token = ++speakToken;
-    const parts = text.match(/[^.!?]+[.!?]*/g).map(s => s.trim()).filter(Boolean);
+    const parts = (Array.isArray(input) ? input : [input]).map(p => typeof p === 'string' ? { t: p, s: p } : p);
     if (canSpeak) speechSynthesis.cancel();
+    player.pause();
     return new Promise(resolve => {
       let i = 0;
       const next = () => {
         if (token !== speakToken) return resolve();
         if (i >= parts.length) { setOrb('idle'); return resolve(); }
-        const line = parts[i++];
+        const { t: line, s: spoken } = parts[i++];
         showCaption(esc(line));
-        if (muted || !canSpeak) {
+        if (muted) {
+          setOrb('idle');
+          return setTimeout(next, Math.max(1400, line.length * 55));
+        }
+        if (SES[spoken]) {
+          let finished = false;
+          const done = () => { if (finished) return; finished = true; setTimeout(next, 90); };
+          player.onplaying = () => { if (token === speakToken) setOrb('speaking'); };
+          player.onended = done; player.onerror = done;
+          player.src = 'ses/' + SES[spoken] + '.mp3';
+          player.play().catch(done);
+          setTimeout(done, 9000);
+          return;
+        }
+        if (!canSpeak) {
           setOrb('idle');
           return setTimeout(next, Math.max(1400, line.length * 55));
         }
         const u = new SpeechSynthesisUtterance(line);
         u.lang = 'tr-TR'; if (voice) u.voice = voice;
-        u.rate = 0.98; u.pitch = 1;
+        u.rate = 1.1; u.pitch = 1;
         u.onstart = () => setOrb('speaking');
         let finished = false;
         const done = () => { if (finished) return; finished = true; setTimeout(next, 120); };
@@ -304,7 +342,7 @@
       next();
     });
   }
-  const stopSpeaking = () => { speakToken++; if (canSpeak) speechSynthesis.cancel(); setOrb('idle'); };
+  const stopSpeaking = () => { speakToken++; if (canSpeak) speechSynthesis.cancel(); player.pause(); setOrb('idle'); };
 
   /* ---------- indirme ---------- */
   function triggerDownload(f) {
@@ -328,10 +366,7 @@
     if (downloaded) return;
     downloaded = true;
     $('help').open = true;
-    const where = isIOS ? 'Dosyalar uygulamasındaki İndirilenler klasörüne'
-                : isAndroid ? 'telefonunuzun İndirilenler klasörüne'
-                : 'bilgisayarınızın İndirilenler klasörüne';
-    setTimeout(() => say(`İndirme başladı. Dosyanız ${where} kaydedilecek. Bizi tercih ettiğiniz için teşekkür ederiz. İyi seyirler.`), 400);
+    setTimeout(() => say('İndirme başladı, iyi seyirler!'), 400);
   }
 
   /* ---------- dinleme (STT) ---------- */
@@ -357,13 +392,13 @@
     rec.onerror = e => {
       if (e.error === 'not-allowed' || e.error === 'service-not-allowed') {
         handled = true;
-        say('Mikrofon izni verilmedi. Dosyanızı indirmek için beyaz İndir butonuna dokunabilirsiniz.');
+        say('Mikrofon izni verilmedi. Butona dokunarak indirebilirsiniz.');
       }
     };
     rec.onend = () => {
       listening = false; $('micBtn').classList.remove('on');
       if (orb.classList.contains('listening')) setOrb('idle');
-      if (!handled) say('Sizi duyamadım. Mikrofona tekrar dokunup, dosyamı indir diyebilirsiniz.');
+      if (!handled) say('Sizi duyamadım, tekrar dener misiniz?');
     };
     try { rec.start(); } catch (_) {}
   }
@@ -371,19 +406,19 @@
   function handleCommand(raw) {
     const t = raw.toLocaleLowerCase('tr-TR');
     if (/indir|yükle|kaydet|evet|başlat|gönder|download|tamam|olur/.test(t)) {
-      if (downloaded) { say('Dosyanız zaten iniyor. Tekrar indirmek isterseniz beyaz butona dokunabilirsiniz.'); return; }
+      if (downloaded) { say('Dosyanız zaten iniyor.'); return; }
       say('Hemen indiriyorum.').then(downloadAll);
     } else if (/izle|oynat|göster|aç/.test(t)) {
       const v = document.querySelector('.preview video');
-      if (v) { say('Videonuzu oynatıyorum.'); v.muted = false; v.play().catch(() => {}); }
-      else say('Önizleme bu cihazda açılamadı. İndirdikten sonra izleyebilirsiniz.');
+      if (v) { say('Videonuzu oynatıyorum.').then(() => { v.muted = false; v.play().catch(() => {}); }); }
+      else say('Önizleme açılamadı, indirip izleyebilirsiniz.');
     } else if (/teşekkür|sağ ol|sağol|eyvallah/.test(t)) {
-      say('Rica ederim. İyi seyirler dilerim.');
+      say('Rica ederim, iyi seyirler.');
     } else if (/nerede|bulamıyorum|nereye/.test(t)) {
       $('help').open = true;
-      say('Aşağıda adım adım yazdım. ' + helpSteps()[0]);
+      say('Aşağıda adım adım anlattım.');
     } else {
-      say('Sizi tam anlayamadım. Dosyamı indir demeniz yeterli.');
+      say('Anlayamadım. “Dosyamı indir” demeniz yeterli.');
     }
   }
 
@@ -457,13 +492,12 @@
   }
 
   function greeting() {
-    const name = data.musteri ? `${data.musteri}, ` : '';
-    const n = data.dosyalar.length;
-    const fileWord = n > 1 ? `${n} dosyanız` : 'Dosyanız';
-    const voicePart = canListen
-      ? ' Ya da aşağıdaki mikrofon butonuna dokunarak bana, dosyamı indir, diyebilirsiniz.'
-      : '';
-    return `Merhabalar ${name}hoş geldiniz. ${fileWord} hazır. Dilerseniz beyaz butona dokunarak dosyanızı indirebilirsiniz.${voicePart}`;
+    return [
+      { t: data.musteri ? `Hoş geldiniz, ${data.musteri}.` : 'Hoş geldiniz.', s: 'Hoş geldiniz.' },
+      data.dosyalar.length > 1 ? 'Dosyalarınız hazır.' : 'Dosyanız hazır.',
+      canListen ? 'İndirmek için butona dokunun ya da bana “dosyamı indir” deyin.'
+                : 'İndirmek için butona dokunmanız yeterli.'
+    ];
   }
 
   function fail(title, msg) {
@@ -493,9 +527,9 @@
   $('gateBtn').onclick = () => {
     $('gate').classList.add('out');
     $('app').classList.add('show');
-    // dokunuşla birlikte konuşmayı başlat (mobil tarayıcılar bunu şart koşar)
+    // dokunuşla aynı anda başlat: telefonlar sesi ancak bir dokunuşla açar
     if (canSpeak && !muted) { const warm = new SpeechSynthesisUtterance(''); speechSynthesis.speak(warm); }
-    setTimeout(() => say(greeting()), 650);
+    say(greeting());
   };
 
   load();
