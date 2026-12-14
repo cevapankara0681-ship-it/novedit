@@ -1,0 +1,12 @@
+{
+    "musteri":  "Test Müşteri",
+    "baslik":  "Deneme Videosu",
+    "tarih":  "2026-12-14",
+    "dosyalar":  [
+                     {
+                         "ad":  "NOV Test Videosu.mp4",
+                         "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/6sgjw6n32t-NOV-Test-Videosu.mp4",
+                         "boyut":  1590642
+                     }
+                 ]
+}
