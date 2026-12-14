@@ -1,0 +1,13 @@
+{
+    "musteri":  "Test Müşteri",
+    "baslik":  "Drive Testi",
+    "tarih":  "2026-12-14",
+    "dosyalar":  [
+                     {
+                         "ad":  "NOV Drive Testi.mp4",
+                         "url":  "https://drive.usercontent.google.com/download?id=1dh2YnBc1Cjv00U9qCOEkGHuY0Yh6L2bx\u0026export=download\u0026confirm=t",
+                         "boyut":  92116677
+                     }
+                 ],
+    "ses":  "zy8uvnxtps.mp3"
+}
