@@ -1,35 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://novedit.com.tr/</loc>
-    <lastmod>2026-06-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-22</lastmod>
   </url>
-  
   <url>
-    <loc>https://novedit.com.tr//portfoy.html</loc>
-    <lastmod>2026-06-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://novedit.com.tr/yapay-zeka-muzik-klibi</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
-
   <url>
-    <loc>https://novedit.com.tr//film-yapim</loc>
-    <lastmod>2026-06-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://novedit.com.tr/portfoy</loc>
+    <lastmod>2026-12-22</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/JPDNOX-xR94/hqdefault.jpg</video:thumbnail_loc><video:title>Orçin Korkut - Beyazlar Aşkına (Yapay Zeka Müzik Klibi)</video:title><video:description>Orçin Korkut – Beyazlar Aşkına için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/JPDNOX-xR94</video:player_loc><video:duration>252</video:duration><video:publication_date>2026-10-19T12:53:17-07:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/nYCvLRoPMak/hqdefault.jpg</video:thumbnail_loc><video:title>Orçin Korkut - Kanamaktan Ziyan Oldum (Yapay Zeka Müzik Klibi)</video:title><video:description>Orçin Korkut – Kanamaktan Ziyan Oldum için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/nYCvLRoPMak</video:player_loc><video:duration>195</video:duration><video:publication_date>2026-11-01T08:10:06-08:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/c9xC1KTcBco/hqdefault.jpg</video:thumbnail_loc><video:title>Orçin Korkut - Buğu (Yapay Zeka Müzik Klibi)</video:title><video:description>Orçin Korkut – Buğu için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/c9xC1KTcBco</video:player_loc><video:duration>202</video:duration><video:publication_date>2026-10-06T07:14:44-07:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/W8EFFHrg5aQ/hqdefault.jpg</video:thumbnail_loc><video:title>Onur Demir - Beni Allah Korudu (Yapay Zeka Müzik Klibi)</video:title><video:description>Onur Demir – Beni Allah Korudu için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/W8EFFHrg5aQ</video:player_loc><video:duration>151</video:duration><video:publication_date>2026-09-19T05:16:50-07:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/pI17yl2JihM/hqdefault.jpg</video:thumbnail_loc><video:title>Erol Aykan - Eşşekler Gibi Seviyorum (Yapay Zeka Müzik Klibi)</video:title><video:description>Erol Aykan – Eşşekler Gibi Seviyorum için NOV Production tarafından Gold paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/pI17yl2JihM</video:player_loc><video:duration>173</video:duration><video:publication_date>2026-12-01T04:23:00-08:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/VkFcF67uqHY/hqdefault.jpg</video:thumbnail_loc><video:title>Erol Aykan - Titanik (Yapay Zeka Müzik Klibi)</video:title><video:description>Erol Aykan – Titanik için NOV Production tarafından Gold paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/VkFcF67uqHY</video:player_loc><video:duration>241</video:duration><video:publication_date>2026-11-12T21:59:58-08:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/SIGY6xDQKfE/hqdefault.jpg</video:thumbnail_loc><video:title>Necati Tofur - Yanar Giderim (Yapay Zeka Müzik Klibi)</video:title><video:description>Necati Tofur – Yanar Giderim için NOV Production tarafından Gold paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/SIGY6xDQKfE</video:player_loc><video:duration>164</video:duration><video:publication_date>2026-10-08T14:38:26-07:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/vPNFZN63mvI/hqdefault.jpg</video:thumbnail_loc><video:title>Ömür Özdoğan - Hep Yanlış Adreslerde Aradım (Yapay Zeka Müzik Klibi)</video:title><video:description>Ömür Özdoğan – Hep Yanlış Adreslerde Aradım için NOV Production tarafından Eko paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/vPNFZN63mvI</video:player_loc><video:duration>188</video:duration><video:publication_date>2026-11-21T06:27:32-08:00</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/e_Snxd6Ygh4/hqdefault.jpg</video:thumbnail_loc><video:title>Gökhan Aksoy - Unutacağım (Yapay Zeka Müzik Klibi)</video:title><video:description>Gökhan Aksoy – Unutacağım için NOV Production tarafından Eko paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/e_Snxd6Ygh4</video:player_loc><video:duration>256</video:duration><video:publication_date>2026-10-27T13:51:41-07:00</video:publication_date></video:video>
   </url>
-
   <url>
-    <loc>https://novedit.com.tr//bilgilendirme</loc>
-    <lastmod>2026-06-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://novedit.com.tr/yuz-koruma</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
-
+  <url>
+    <loc>https://novedit.com.tr/hakkimizda</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/bilgilendirme</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/film-yapim</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/muzik-yapim</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/calisma-sureci</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/iletisim</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/calismalar/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/calisma-kosullari</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/odeme-ve-iade-politikasi</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/kvkk</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/gizlilik</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
 </urlset>

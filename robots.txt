@@ -1,8 +1,5 @@
+# NOV Production - arama motorları ve yapay zeka botları siteyi tarayabilir
 User-agent: *
 Allow: /
-Disallow: /site1.html
-Disallow: /site2.html
-Disallow: /site3.html
-Disallow: /site4.html
 
-Sitemap: https://www.novedit.com.tr/sitemap.xml
+Sitemap: https://novedit.com.tr/sitemap.xml
