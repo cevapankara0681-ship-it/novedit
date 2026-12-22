@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
 <!-- 🚀 SEO: VURUCU BAŞLIK VE AÇIKLAMA -->
-<title>Yapay Zeka ile Şarkı ve Dublaj Yaptırma | NOV Production</title>
+<title>Yapay Zeka ile Şarkı Yaptırma ve Dublaj | NOV Production &amp; POV</title>
 <meta property="og:image" content="https://novedit.com.tr/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -15,12 +15,28 @@
  "@graph": [
   {
    "@type": "Service",
-   "name": "Yapay Zeka Müzik ve Dublaj",
-   "serviceType": "Müzik prodüksiyonu",
+   "name": "Yapay Zeka Dublaj ve Seslendirme",
+   "serviceType": "Dublaj",
    "url": "https://novedit.com.tr/muzik-yapim",
-   "description": "Kendi sesinizle veya sıfırdan yapay zeka destekli şarkı: söz, beste, miks ve mastering dahil 5.999 TL'den başlayan fiyatlar. Profesyonel dublaj hizmeti.",
+   "description": "Film, reklam, YouTube videosu ve kurumsal tanıtımlar için yapay zeka destekli profesyonel dublaj ve seslendirme.",
    "provider": {
     "@id": "https://novedit.com.tr/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Türkiye"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Yapay Zeka ile Kişiye Özel Şarkı",
+   "serviceType": "Müzik prodüksiyonu",
+   "url": "https://povedit.com.tr/",
+   "description": "NOV Production'ın kardeş markası POV'un kişiye özel yapay zeka şarkı hizmeti.",
+   "provider": {
+    "@type": "Organization",
+    "name": "POV",
+    "url": "https://povedit.com.tr/"
    },
    "areaServed": {
     "@type": "Country",
@@ -29,17 +45,24 @@
    "offers": [
     {
      "@type": "Offer",
-     "name": "Sıfırdan Özel Müzik",
-     "price": "5999",
+     "name": "Mini Şarkı",
+     "price": "9999",
      "priceCurrency": "TRY",
-     "url": "https://novedit.com.tr/muzik-yapim"
+     "url": "https://povedit.com.tr/paketler"
     },
     {
      "@type": "Offer",
-     "name": "Kendi Sesinle Müzik",
-     "price": "8999",
+     "name": "Özel Şarkı",
+     "price": "13999",
      "priceCurrency": "TRY",
-     "url": "https://novedit.com.tr/muzik-yapim"
+     "url": "https://povedit.com.tr/paketler"
+    },
+    {
+     "@type": "Offer",
+     "name": "Kendi Sesinle Şarkı",
+     "price": "16999",
+     "priceCurrency": "TRY",
+     "url": "https://povedit.com.tr/paketler"
     }
    ]
   },
@@ -168,7 +191,7 @@
  ]
 }
 </script>
-<meta name="description" content="Kendi sesinizle veya sıfırdan yapay zeka destekli şarkı: söz, beste, miks ve mastering dahil 5.999 TL'den başlayan fiyatlar. Profesyonel dublaj hizmeti.">
+<meta name="description" content="Yapay zeka ile kişiye özel şarkı artık kardeş markamız POV'da: gerçek örnekleri dinleyin, paketleri görün. Profesyonel yapay zeka dublaj ve seslendirme NOV'da.">
 <meta name="keywords" content="yapay zeka müzik, kendi sesinle şarkı yap, ai şarkı, şarkı sözü yazımı, profesyonel dublaj, ai dublaj, ses klonlama, yaman medya">
 <meta name="author" content="NOV PRODUCTION">
 <meta name="robots" content="index, follow">
@@ -177,8 +200,8 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Yapay Zeka ile Şarkı ve Dublaj Yaptırma | NOV Production">
-<meta property="og:description" content="Kendi sesinizle veya sıfırdan yapay zeka destekli şarkı: söz, beste, miks ve mastering dahil 5.999 TL'den başlayan fiyatlar. Profesyonel dublaj hizmeti.">
+<meta property="og:title" content="Yapay Zeka ile Şarkı Yaptırma ve Dublaj | NOV Production &amp; POV">
+<meta property="og:description" content="Yapay zeka ile kişiye özel şarkı artık kardeş markamız POV'da: gerçek örnekleri dinleyin, paketleri görün. Profesyonel yapay zeka dublaj ve seslendirme NOV'da.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -225,31 +248,40 @@ body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.6
 .cinema-intro h1 { font-family: 'Syncopate', sans-serif; font-size: 30px; font-weight: 900; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 15px; }
 .cinema-intro p { font-size: 14px; color: var(--text-muted); max-width: 750px; margin: 0 auto; line-height: 1.8; }
 
-/* ─── MÜZİK PORTFÖYÜ (SADELEŞTİRİLMİŞ SLIDER) ─── */
-.music-showcase { position: relative; width: 100%; padding-bottom: 60px; border-bottom: 1px solid var(--glass-border); }
-.slider-container { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; padding: 0 5%; gap: 30px; }
-.slider-container::-webkit-scrollbar { display: none; } 
-
-.music-card { flex: 0 0 100%; max-width: 600px; scroll-snap-align: center; margin: 0 auto; background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5); display: flex; flex-direction: column; }
-.music-cover { height: 250px; background: #111; display: flex; align-items: center; justify-content: center; position: relative; background-size: cover; background-position: center; border-bottom: 1px solid var(--glass-border); }
-.music-cover::before { content: '🎵'; font-size: 50px; opacity: 0.2; }
-.music-info { padding: 30px; flex-grow: 1; }
-.music-title { font-family: 'Syncopate', sans-serif; font-size: 18px; font-weight: 800; letter-spacing: 1px; color: var(--theme-color); text-transform: uppercase; margin-bottom: 5px; }
-.music-type { font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; display: block; }
-.music-desc { font-size: 13px; color: #ccc; line-height: 1.6; margin-bottom: 25px; }
-
-/* NATIVE AUDIO PLAYER STİLİ */
-audio { width: 100%; outline: none; border-radius: 30px; }
-audio::-webkit-media-controls-panel { background-color: rgba(255, 255, 255, 0.9); }
-
-.slider-hint { text-align: center; font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px; margin-top: 30px; display: flex; align-items: center; justify-content: center; gap: 15px; }
-.slider-hint span { display: inline-block; width: 40px; height: 1px; background: var(--glass-border); }
+/* ─── POV TANITIMI ─── */
+:root { --pov: linear-gradient(90deg, #a855f7, #6366f1, #22d3ee); }
+.pov-show { padding: 10px 0 70px; border-bottom: 1px solid var(--glass-border); }
+.pov-panel { border: 1px solid rgba(168,85,247,.35); border-radius: 22px; padding: 50px 45px; background: radial-gradient(90% 120% at 0% 0%, rgba(168,85,247,.20), transparent 55%), radial-gradient(90% 120% at 100% 100%, rgba(34,211,238,.13), transparent 55%), rgba(10,8,20,.85); }
+.pov-head { text-align: center; margin-bottom: 38px; }
+.pov-k { font-size: 11px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #a5b4fc; }
+.pov-head h2 { font-family: 'Syncopate', sans-serif; font-size: clamp(19px, 3vw, 30px); font-weight: 900; line-height: 1.4; text-transform: uppercase; margin: 14px 0 12px; }
+.pov-grad { font-family: inherit; background: var(--pov); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.pov-head p { font-size: 14px; color: #b8bad6; max-width: 640px; margin: 0 auto; line-height: 1.8; }
+.pov-songs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.pov-song { background: rgba(255,255,255,.04); border: 1px solid var(--glass-border); border-radius: 16px; padding: 24px 20px; }
+.pov-song h3 { font-size: 16px; font-weight: 800; margin: 16px 0 3px; }
+.pov-song span { display: block; font-size: 12px; color: #a5b4fc; margin-bottom: 16px; }
+.pov-song audio { width: 100%; height: 40px; border-radius: 30px; outline: none; }
+.pov-eq { display: flex; align-items: flex-end; gap: 4px; height: 34px; }
+.pov-eq i { width: 5px; border-radius: 3px; background: linear-gradient(180deg, #22d3ee, #a855f7); height: 40%; }
+.pov-eq i:nth-child(2) { height: 85%; } .pov-eq i:nth-child(3) { height: 55%; } .pov-eq i:nth-child(4) { height: 100%; } .pov-eq i:nth-child(5) { height: 65%; } .pov-eq i:nth-child(6) { height: 30%; }
+.pov-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 36px; }
+.pov-btn { display: inline-block; padding: 14px 30px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: 1px; text-decoration: none; color: #fff; background: linear-gradient(90deg, #9333ea, #4f46e5, #2563eb); transition: transform .3s; }
+.pov-btn:hover { transform: translateY(-2px); }
+.pov-btn.ghost { background: none; border: 1px solid rgba(168,85,247,.55); }
+.pov-price { text-decoration: none; color: inherit; border-color: rgba(168,85,247,.3); }
+.pov-price:hover { border-color: rgba(168,85,247,.85); }
+.pov-price .plan-features li::before { color: #a78bfa; }
+.pov-price .pov-go { margin-top: 18px; font-size: 13px; font-weight: 800; color: #c4b5fd; }
+.pov-sub { text-align: center; font-size: 14px; color: var(--text-muted); max-width: 640px; margin: -30px auto 45px; line-height: 1.8; }
+@media (max-width: 900px) { .pov-songs { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 768px) { .pov-panel { padding: 36px 20px; } }
 
 /* ─── PAKETLER VE FİYATLANDIRMA ─── */
 .pricing-section { padding: 80px 0; }
 .section-title { text-align: center; font-family: 'Syncopate', sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 2px; margin-bottom: 50px; text-transform: uppercase; }
 
-.pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-bottom: 50px; }
+.pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 30px; margin-bottom: 50px; }
 .price-card { background: var(--glass-bg); border: 1px solid var(--glass-border); padding: 50px 40px; border-radius: 12px; position: relative; transition: transform 0.3s ease; display: flex; flex-direction: column; justify-content: center; text-align: center; }
 .price-card:hover { transform: translateY(-5px); border-color: var(--theme-color); }
 .price-card.premium { border-color: rgba(212, 175, 55, 0.4); box-shadow: 0 10px 40px rgba(212, 175, 55, 0.05); }
@@ -379,88 +411,88 @@ audio::-webkit-media-controls-panel { background-color: rgba(255, 255, 255, 0.9)
 <!-- GİRİŞ -->
 <section class="cinema-intro">
   <div class="container">
-    <h1>KENDİ MÜZİĞİNİZİ YARATIN</h1>
-    <p>Sesinizi bir başyapıta dönüştürün. İster kendi ses dosyanızı gönderin, ister size özel yazdığımız sözlerle yapay zekanın gücünü kullanarak sıfırdan hit şarkılar üretelim. Ayrıca profesyonel projeleriniz için kusursuz dublaj hizmetleri.</p>
+    <h1>YAPAY ZEKA MÜZİK VE DUBLAJ</h1>
+    <p>Şarkı üretimini artık bu işe özel kurduğumuz kardeş markamız <strong>POV</strong> yapıyor. Film, reklam ve videolarınız için dublaj ve seslendirme ise NOV'da devam ediyor.</p>
   </div>
 </section>
 
-<!-- MÜZİK PORTFÖYÜ (SES DOSYALARI İÇİN ÖZEL ALAN) -->
-<section id="portfoy" class="music-showcase">
-  <div class="slider-container" id="sliderContainer">
-    
-    <!-- ÖRNEK MÜZİK KARTI 1 -->
-    <article class="music-card">
-      <!-- Görsel Arka Plan Eklenebilir: style="background-image: url('cover1.jpg');" -->
-      <div class="music-cover"></div>
-      <div class="music-info">
-        <h2 class="music-title">GECEYE SİTEM</h2>
-        <span class="music-type">Rap / Vokal Klonlama Örneği</span>
-        <p class="music-desc">Müşterimizin gönderdiği 1 dakikalık ses kaydı, yapay zeka ile profesyonel bir stüdyo vokalistine dönüştürüldü. Altyapı ve miksaj tamamen bize aittir.</p>
-        
-        <!-- Ses Dosyanızı (mp3, wav) buraya ekleyeceksiniz -->
-        <audio controls controlsList="nodownload">
-          <!-- <source src="sizin-ses-dosyaniz.mp3" type="audio/mpeg"> -->
-          Tarayıcınız ses oynatıcısını desteklemiyor.
-        </audio>
+<!-- POV TANITIMI: şarkılar povedit.com.tr'den çalar -->
+<section id="portfoy" class="pov-show">
+  <div class="container">
+    <div class="pov-panel">
+      <div class="pov-head">
+        <span class="pov-k">Kardeş markamız · POV STUDIO</span>
+        <h2>Şarkın yoksa <span class="pov-grad">POV yapar.</span></h2>
+        <p>Hikayeni anlat; sözünü, vokalini ve altyapısını POV hazırlasın. Klip de istersen şarkın NOV'da sahneye taşınır. Önce POV'dan çıkan şarkıları dinle:</p>
       </div>
-    </article>
-
-    <!-- ÖRNEK MÜZİK KARTI 2 -->
-    <article class="music-card">
-      <div class="music-cover"></div>
-      <div class="music-info">
-        <h2 class="music-title">SONSUZ YOLCULUK</h2>
-        <span class="music-type">Pop / Özgün Yapım Örneği</span>
-        <p class="music-desc">Müşterimizin sadece anlattığı bir hikaye üzerinden sözleri tarafımızca yazıldı ve kendi sesleri kullanılmadan yapay zeka aracılığıyla tamamen sıfırdan üretildi.</p>
-        
-        <!-- Ses Dosyanızı (mp3, wav) buraya ekleyeceksiniz -->
-        <audio controls controlsList="nodownload">
-          <!-- <source src="sizin-ses-dosyaniz-2.mp3" type="audio/mpeg"> -->
-          Tarayıcınız ses oynatıcısını desteklemiyor.
-        </audio>
+      <div class="pov-songs">
+        <article class="pov-song">
+          <div class="pov-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Eşşekler Gibi Seviyorum</h3>
+          <span>Erol Aykan · Yenilenmiş</span>
+          <audio controls preload="none" controlsList="nodownload" aria-label="Eşşekler Gibi Seviyorum – örnek şarkı" src="https://povedit.com.tr/assets/muzik/esekler-gibi-seviyorum.mp3"></audio>
+        </article>
+        <article class="pov-song">
+          <div class="pov-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Kal Al Kal</h3>
+          <span>POV Studio</span>
+          <audio controls preload="none" controlsList="nodownload" aria-label="Kal Al Kal – örnek şarkı" src="https://povedit.com.tr/assets/muzik/kal-al-kal.mp3"></audio>
+        </article>
+        <article class="pov-song">
+          <div class="pov-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Bak Dostum</h3>
+          <span>POV Studio</span>
+          <audio controls preload="none" controlsList="nodownload" aria-label="Bak Dostum – örnek şarkı" src="https://povedit.com.tr/assets/muzik/bak-dostum.mp3"></audio>
+        </article>
       </div>
-    </article>
-
-  </div>
-  
-  <div class="slider-hint">
-    <span></span> DİĞER ÖRNEKLER İÇİN KAYDIRIN <span></span>
+      <div class="pov-cta">
+        <a class="pov-btn" href="https://povedit.com.tr/siparis?utm_source=novedit&amp;utm_medium=referral&amp;utm_campaign=muzik-sayfasi" target="_blank" rel="noopener">Şarkını Sipariş Et →</a>
+        <a class="pov-btn ghost" href="https://povedit.com.tr/ornekler?utm_source=novedit&amp;utm_medium=referral&amp;utm_campaign=muzik-sayfasi" target="_blank" rel="noopener">Tüm Örnekleri Dinle</a>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- PAKETLER VE FİYATLANDIRMA -->
 <section id="paketler" class="pricing-section">
   <div class="container">
-    <h2 class="section-title">MÜZİK ÜRETİM PAKETLERİ</h2>
-    
-    <div class="pricing-grid">
-      <!-- Özgün Üretim Paketi (Sessiz) -->
-      <div class="price-card">
-        <h3 class="plan-name">Sıfırdan Özel Müzik</h3>
-        <div class="plan-price">5.999 ₺ <span>/ Parça Başına</span></div>
-        <ul class="plan-features">
-          <li>Sizin belirlediğiniz konuya göre söz yazımı</li>
-          <li>Sizin sesiniz <strong>kullanılmadan</strong> üretim</li>
-          <li>Kusursuz Yapay Zeka (AI) Vokalisti</li>
-          <li>İstenilen müzik türünde altyapı (Beat)</li>
-          <li>Stüdyo Kalitesinde Miksaj ve Mastering</li>
-          <li>Müzik Platformlarına Uygun Teslimat</li>
-        </ul>
-      </div>
+    <h2 class="section-title">POV ŞARKI PAKETLERİ</h2>
+    <p class="pov-sub">Şarkı siparişleri POV üzerinden alınır. Güncel fiyat ve paket ayrıntıları povedit.com.tr'dedir.</p>
 
-      <!-- Kendi Sesiyle Müzik Paketi -->
-      <div class="price-card premium">
-        <h3 class="plan-name">Kendi Sesinle Müzik</h3>
-        <div class="plan-price">8.999 ₺ <span>/ Parça Başına</span></div>
+    <div class="pricing-grid">
+      <a class="price-card pov-price" href="https://povedit.com.tr/paketler?utm_source=novedit&amp;utm_medium=referral&amp;utm_campaign=muzik-sayfasi" target="_blank" rel="noopener">
+        <h3 class="plan-name">Mini Şarkı</h3>
+        <div class="plan-price">9.999 ₺</div>
         <ul class="plan-features">
-          <li>Sizin belirlediğiniz konuya göre söz yazımı</li>
-          <li><strong>Kendi ses dosyanızın kullanılması</strong></li>
-          <li>Sesin yapay zeka ile mükemmel şarkıcıya dönüşümü</li>
-          <li>İstenilen müzik türünde altyapı (Beat)</li>
-          <li>Stüdyo Kalitesinde Miksaj ve Mastering</li>
-          <li>Tamamen size ait, benzersiz vokal dokusu</li>
+          <li>Yaklaşık 1 dakikalık kısa şarkı</li>
+          <li>Hikayene özel söz yazımı</li>
+          <li>Yapay zeka vokal (kadın / erkek)</li>
+          <li>Teslim: genellikle 1–2 iş günü</li>
         </ul>
-      </div>
+        <span class="pov-go">POV'da incele →</span>
+      </a>
+      <a class="price-card pov-price" href="https://povedit.com.tr/paketler?utm_source=novedit&amp;utm_medium=referral&amp;utm_campaign=muzik-sayfasi" target="_blank" rel="noopener">
+        <h3 class="plan-name">Özel Şarkı</h3>
+        <div class="plan-price">13.999 ₺</div>
+        <ul class="plan-features">
+          <li>3–4 dakikalık tam şarkı</li>
+          <li>Profesyonel söz yazımı (nakaratlı)</li>
+          <li>Yapay zeka vokal (kadın / erkek)</li>
+          <li>Teslim: genellikle 2–4 iş günü</li>
+        </ul>
+        <span class="pov-go">POV'da incele →</span>
+      </a>
+      <a class="price-card pov-price" href="https://povedit.com.tr/paketler?utm_source=novedit&amp;utm_medium=referral&amp;utm_campaign=muzik-sayfasi" target="_blank" rel="noopener">
+        <h3 class="plan-name">Kendi Sesinle</h3>
+        <div class="plan-price">16.999 ₺</div>
+        <ul class="plan-features">
+          <li>Özel Şarkı paketindeki her şey</li>
+          <li>Kendi ses kaydından vokal</li>
+          <li>Şarkı söylemeyi bilmen gerekmez</li>
+          <li>Teslim: genellikle 4–6 iş günü</li>
+        </ul>
+        <span class="pov-go">POV'da incele →</span>
+      </a>
     </div>
 
     <!-- DUBLAJ BANNER -->
@@ -477,12 +509,12 @@ audio::-webkit-media-controls-panel { background-color: rgba(255, 255, 255, 0.9)
 <section id="bilgi" class="info-section">
   <div class="container info-grid">
     <div class="info-box">
-      <h4>Nasıl Çalışır? (Kendi Sesinizle)</h4>
-      <p>Kendi sesinizle müzik yapmak için şarkı söylemeyi bilmenize gerek yok! Bize sadece birkaç dakikalık net bir konuşma veya mırıldanma ses kaydınızı iletiyorsunuz. Yapay zeka altyapımız, sesinizin tınısını klonlayarak onu kusursuz bir ritim ve melodi ile stüdyo vokalistine dönüştürüyor.</p>
+      <h4>Kendi Sesinizle Şarkı (POV)</h4>
+      <p>Kendi sesinizle müzik yapmak için şarkı söylemeyi bilmenize gerek yok! POV'a sadece birkaç dakikalık net bir konuşma veya mırıldanma ses kaydınızı iletiyorsunuz. Ses tınınızdan yola çıkılarak şarkı sizin sesinizle söyletiliyor.</p>
     </div>
     <div class="info-box">
-      <h4>Söz Yazımı & Altyapı</h4>
-      <p>Aklınızda bir hikaye var ama söze dökemiyor musunuz? Uzman ekibimiz, anlattığınız hikayeyi veya duyguyu alarak profesyonel şarkı sözlerine dönüştürür. Ardından istediğiniz müzik türünde (Pop, Rap, Rock, Sinematik vb.) özgün altyapılar oluşturularak vokal ile harmanlanır.</p>
+      <h4>Söz Yazımı &amp; Altyapı (POV)</h4>
+      <p>Aklınızda bir hikaye var ama söze dökemiyor musunuz? POV ekibi, anlattığınız hikayeyi veya duyguyu alarak profesyonel şarkı sözlerine dönüştürür. Ardından istediğiniz müzik türünde (Pop, Rap, Rock, Sinematik vb.) özgün altyapılar oluşturularak vokal ile harmanlanır.</p>
     </div>
     <div class="info-box">
       <h4>Dublaj ve Dil Uyarlaması</h4>
@@ -492,7 +524,7 @@ audio::-webkit-media-controls-panel { background-color: rgba(255, 255, 255, 0.9)
 </section>
 
 <!-- ORTAK FOOTER -->
-<div class="pov-band-wrap"><a class="pov-band" href="https://povedit.com.tr/?utm_source=novedit&utm_medium=referral" target="_blank" rel="noopener"><div><span class="pb-k">Kişiye özel şarkı · POV</span><h3>Sadece şarkı mı istiyorsun? <span>POV'a geç.</span></h3><p>Klipsiz, sadece şarkı arıyorsan kardeş markamız POV; hikayeni dinleyip yapay zeka ile sana özel şarkıyı stüdyo kalitesinde üretiyor.</p></div><span class="pb-btn">POV'a geç →</span></a></div>
+
 
 <footer class="site-footer">
   <div class="container">
@@ -509,7 +541,7 @@ audio::-webkit-media-controls-panel { background-color: rgba(255, 255, 255, 0.9)
         <h4 class="footer-title">Hızlı Erişim</h4>
         <ul class="footer-links">
           <li><a href="film-yapim">Yapay Zeka Film Yapımı</a></li>
-          <li><a href="#paketler">Müzik Üretim Paketleri</a></li>
+          <li><a href="#paketler">POV Şarkı Paketleri</a></li>
           <li><a href="portfoy#paketler-muzik">Müzik Klibi Hizmetleri</a></li>
           <li><a href="portfoy#paketler-muzik">Klip Paketleri</a></li>
         </ul>
@@ -540,7 +572,7 @@ audio::-webkit-media-controls-panel { background-color: rgba(255, 255, 255, 0.9)
 </footer>
 
 <!-- SABİT BİLGİ AL BUTONU -->
-<a href="https://wa.me/905331400419?text=Merhaba,%20m%C3%BCzik%20ve%20ses%20%C3%BCretim%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="floating-demo">Bilgi Al</a>
+<a href="https://wa.me/905331400419?text=Merhaba,%20dublaj%20hizmetiniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="floating-demo">Bilgi Al</a>
 
 <script src="/asistan/widget.js" defer></script>
 </body>

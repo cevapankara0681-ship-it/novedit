@@ -17,7 +17,7 @@
 
 ## Diğer hizmetler
 - Yapay zeka film: 1 saat 49.999, 2 saat 59.999. Standart teslim 15 iş günü
-- Yapay zeka müzik: sıfırdan 5.999, kendi sesinle 8.999
+- Yapay zeka şarkı: kardeş marka POV yapar (https://povedit.com.tr): Mini Şarkı 9.999, Özel Şarkı 13.999, Kendi Sesinle 16.999
 
 ## Çalışma şekli
 - Ödeme üretimden önce alınır. Senaryo ve sahne görselleri müşteri onayına sunulur.
