@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://novedit.com.tr/</loc>
     <lastmod>2026-12-22</lastmod>
@@ -10,16 +10,7 @@
   </url>
   <url>
     <loc>https://novedit.com.tr/portfoy</loc>
-    <lastmod>2026-12-22</lastmod>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/JPDNOX-xR94/hqdefault.jpg</video:thumbnail_loc><video:title>Orçin Korkut - Beyazlar Aşkına (Yapay Zeka Müzik Klibi)</video:title><video:description>Orçin Korkut – Beyazlar Aşkına için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/JPDNOX-xR94</video:player_loc><video:duration>252</video:duration><video:publication_date>2026-10-19T12:53:17-07:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/nYCvLRoPMak/hqdefault.jpg</video:thumbnail_loc><video:title>Orçin Korkut - Kanamaktan Ziyan Oldum (Yapay Zeka Müzik Klibi)</video:title><video:description>Orçin Korkut – Kanamaktan Ziyan Oldum için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/nYCvLRoPMak</video:player_loc><video:duration>195</video:duration><video:publication_date>2026-11-01T08:10:06-08:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/c9xC1KTcBco/hqdefault.jpg</video:thumbnail_loc><video:title>Orçin Korkut - Buğu (Yapay Zeka Müzik Klibi)</video:title><video:description>Orçin Korkut – Buğu için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/c9xC1KTcBco</video:player_loc><video:duration>202</video:duration><video:publication_date>2026-10-06T07:14:44-07:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/W8EFFHrg5aQ/hqdefault.jpg</video:thumbnail_loc><video:title>Onur Demir - Beni Allah Korudu (Yapay Zeka Müzik Klibi)</video:title><video:description>Onur Demir – Beni Allah Korudu için NOV Production tarafından Diamond paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/W8EFFHrg5aQ</video:player_loc><video:duration>151</video:duration><video:publication_date>2026-09-19T05:16:50-07:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/pI17yl2JihM/hqdefault.jpg</video:thumbnail_loc><video:title>Erol Aykan - Eşşekler Gibi Seviyorum (Yapay Zeka Müzik Klibi)</video:title><video:description>Erol Aykan – Eşşekler Gibi Seviyorum için NOV Production tarafından Gold paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/pI17yl2JihM</video:player_loc><video:duration>173</video:duration><video:publication_date>2026-12-01T04:23:00-08:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/VkFcF67uqHY/hqdefault.jpg</video:thumbnail_loc><video:title>Erol Aykan - Titanik (Yapay Zeka Müzik Klibi)</video:title><video:description>Erol Aykan – Titanik için NOV Production tarafından Gold paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/VkFcF67uqHY</video:player_loc><video:duration>241</video:duration><video:publication_date>2026-11-12T21:59:58-08:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/SIGY6xDQKfE/hqdefault.jpg</video:thumbnail_loc><video:title>Necati Tofur - Yanar Giderim (Yapay Zeka Müzik Klibi)</video:title><video:description>Necati Tofur – Yanar Giderim için NOV Production tarafından Gold paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/SIGY6xDQKfE</video:player_loc><video:duration>164</video:duration><video:publication_date>2026-10-08T14:38:26-07:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/vPNFZN63mvI/hqdefault.jpg</video:thumbnail_loc><video:title>Ömür Özdoğan - Hep Yanlış Adreslerde Aradım (Yapay Zeka Müzik Klibi)</video:title><video:description>Ömür Özdoğan – Hep Yanlış Adreslerde Aradım için NOV Production tarafından Eko paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/vPNFZN63mvI</video:player_loc><video:duration>188</video:duration><video:publication_date>2026-11-21T06:27:32-08:00</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/e_Snxd6Ygh4/hqdefault.jpg</video:thumbnail_loc><video:title>Gökhan Aksoy - Unutacağım (Yapay Zeka Müzik Klibi)</video:title><video:description>Gökhan Aksoy – Unutacağım için NOV Production tarafından Eko paketle hazırlanan yapay zeka destekli müzik klibi.</video:description><video:player_loc>https://www.youtube.com/embed/e_Snxd6Ygh4</video:player_loc><video:duration>256</video:duration><video:publication_date>2026-10-27T13:51:41-07:00</video:publication_date></video:video>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://novedit.com.tr/yuz-koruma</loc>
@@ -68,5 +59,173 @@
   <url>
     <loc>https://novedit.com.tr/gizlilik</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klipler</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/orcin-korkut-beyazlar-askina</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-kapak.jpg</video:thumbnail_loc><video:title>Orçin Korkut – Beyazlar Aşkına (Müzik Klibi)</video:title><video:description>Sonbahar yapraklarından sahilde dansa, üniformalı bir adamın özleminden hastane odasındaki teklife uzanan bir aşk hikâyesi.</video:description><video:player_loc>https://www.youtube.com/embed/JPDNOX-xR94</video:player_loc><video:duration>252</video:duration><video:publication_date>2026-10-19T12:53:17-07:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/orcin-korkut-kanamaktan-ziyan-oldum</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-kapak.jpg</video:thumbnail_loc><video:title>Orçin Korkut – Kanamaktan Ziyan Oldum (Müzik Klibi)</video:title><video:description>Turkuaz ışıklı bir konser ile gece şehrinde tek başına yapılan araba yolculuğunu iç içe geçiren bir rock klibi.</video:description><video:player_loc>https://www.youtube.com/embed/nYCvLRoPMak</video:player_loc><video:duration>195</video:duration><video:publication_date>2026-11-01T08:10:06-08:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/orcin-korkut-bugu</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-kapak.jpg</video:thumbnail_loc><video:title>Orçin Korkut – Buğu (Müzik Klibi)</video:title><video:description>Soğuk mavi bir evde tek başına kalan adam ile sıcak ışıklı mutfak anıları: özlemi renkle anlatan bir klip.</video:description><video:player_loc>https://www.youtube.com/embed/c9xC1KTcBco</video:player_loc><video:duration>202</video:duration><video:publication_date>2026-10-06T07:14:44-07:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/onur-demir-beni-allah-korudu</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-kapak.jpg</video:thumbnail_loc><video:title>Onur Demir – Beni Allah Korudu (Müzik Klibi)</video:title><video:description>Beyaz takım elbiseli şarkıcı, bağlama, darbuka ve alev rengi dumanlar arasında dans eden bir dansçı: enerjisi yüksek bir eğlence klibi.</video:description><video:player_loc>https://www.youtube.com/embed/W8EFFHrg5aQ</video:player_loc><video:duration>151</video:duration><video:publication_date>2026-09-19T05:16:50-07:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/erol-aykan-essekler-gibi-seviyorum</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-kapak.jpg</video:thumbnail_loc><video:title>Erol Aykan – Eşşekler Gibi Seviyorum (Müzik Klibi)</video:title><video:description>Kırmızı gömlekli bir yarışmacı, şaşkın jüri ve ayakta alkışlayan seyirciler: mizahı ciddiye alan bir klip.</video:description><video:player_loc>https://www.youtube.com/embed/pI17yl2JihM</video:player_loc><video:duration>173</video:duration><video:publication_date>2026-12-01T04:23:00-08:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/erol-aykan-titanik</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-kapak.jpg</video:thumbnail_loc><video:title>Erol Aykan – Titanik Gibi Battı Aşkımız (Müzik Klibi)</video:title><video:description>Ay ışığında ilerleyen gemi, buzlu sular, balo salonunda dans eden bir çift: 1910’ların dünyasını kuran bir dönem klibi.</video:description><video:player_loc>https://www.youtube.com/embed/VkFcF67uqHY</video:player_loc><video:duration>241</video:duration><video:publication_date>2026-11-12T21:59:58-08:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/necati-tofur-yanar-giderim</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-kapak.jpg</video:thumbnail_loc><video:title>Necati Tofur – Yanar Giderim (Müzik Klibi)</video:title><video:description>Stüdyo mikrofonu başındaki güçlü yakın planlar ile gece şehrinde tek başına yürüyen takım elbiseli bir adamın hikâyesi.</video:description><video:player_loc>https://www.youtube.com/embed/SIGY6xDQKfE</video:player_loc><video:duration>164</video:duration><video:publication_date>2026-10-08T14:38:26-07:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/omur-ozdogan-yanlis-adres</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-kapak.jpg</video:thumbnail_loc><video:title>Ömür Özdoğan – Yanlış Adres (Müzik Klibi)</video:title><video:description>Gün batımı, deniz kıyısı ve tek başına yürüyen bir adam: tek ışık ve tek renkle kurulmuş sakin bir klip.</video:description><video:player_loc>https://www.youtube.com/embed/vPNFZN63mvI</video:player_loc><video:duration>188</video:duration><video:publication_date>2026-11-21T06:27:32-08:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/gokhan-aksoy-unutacagim</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-kapak.jpg</video:thumbnail_loc><video:title>Gökhan Aksoy – Unutacağım (Müzik Klibi)</video:title><video:description>Evden çıkıp üstü açık siyah arabasıyla sahil yoluna düşen bir adam: gün batımında başlayıp gece biten bir yol hikâyesi.</video:description><video:player_loc>https://www.youtube.com/embed/e_Snxd6Ygh4</video:player_loc><video:duration>256</video:duration><video:publication_date>2026-10-27T13:51:41-07:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip/yunus-can-akil-tek-gamzelim</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-kapak.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://novedit.com.tr/assets/klip/yunus-can-akil-tek-gamzelim-kapak.jpg</video:thumbnail_loc><video:title>Yunus Can Akıl – Tek Gamzelim (Müzik Klibi)</video:title><video:description>İstanbul sokaklarından gül bahçesine, sahilden loş odalara uzanan romantik bir hikâye klibi.</video:description><video:player_loc>https://www.youtube.com/embed/PJkKH0oLLNg</video:player_loc><video:duration>232</video:duration><video:publication_date>2026-12-08T06:45:24-08:00</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/muzik-klibi-fiyatlari</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/muzik-klibi-fikirleri</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-kanamaktan-ziyan-oldum-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-bugu-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-essekler-gibi-seviyorum-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/omur-ozdogan-yanlis-adres-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/necati-tofur-yanar-giderim-1.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/klip-senaryosu-nasil-yazilir</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/gokhan-aksoy-unutacagim-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/youtube-klip-yayinlama</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-1.webp</image:loc></image:image>
   </url>
 </urlset>

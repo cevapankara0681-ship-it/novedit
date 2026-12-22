@@ -38,3 +38,20 @@
 - [Klipler ve paketler](https://novedit.com.tr/portfoy)
 - [Müzik klibi nasıl yapılır](https://novedit.com.tr/bilgilendirme): kapsamlı rehber
 - [Çalışma koşulları](https://novedit.com.tr/calisma-kosullari), [ödeme ve iade](https://novedit.com.tr/odeme-ve-iade-politikasi), [KVKK](https://novedit.com.tr/kvkk)
+- [Klip galerisi](https://novedit.com.tr/klipler): 10 klipten sahneler ve hikâyeler
+- [Müzik klibi fiyatları](https://novedit.com.tr/muzik-klibi-fiyatlari): Şarkı süresine göre hesap örnekleri ve bütçeyi etkileyen kararlar.
+- [Müzik klibi fikirleri](https://novedit.com.tr/muzik-klibi-fikirleri): Şarkı türüne göre 8 klip konsepti, gerçek kliplerden sahnelerle.
+- [Klip senaryosu nasıl yazılır?](https://novedit.com.tr/klip-senaryosu-nasil-yazilir): Kopyalayıp doldurabileceğiniz hazır senaryo şablonu ve örnek.
+- [Yapay zeka klibini YouTube’da yayınlama](https://novedit.com.tr/youtube-klip-yayinlama): Yapay zeka beyanı, dosya ayarları, kapak ve açıklama kontrol listesi.
+
+## Klip sayfaları
+- [Orçin Korkut – Beyazlar Aşkına](https://novedit.com.tr/klip/orcin-korkut-beyazlar-askina): Sonbahar yapraklarından sahilde dansa, üniformalı bir adamın özleminden hastane odasındaki teklife uzanan bir aşk hikâyesi.
+- [Orçin Korkut – Kanamaktan Ziyan Oldum](https://novedit.com.tr/klip/orcin-korkut-kanamaktan-ziyan-oldum): Turkuaz ışıklı bir konser ile gece şehrinde tek başına yapılan araba yolculuğunu iç içe geçiren bir rock klibi.
+- [Orçin Korkut – Buğu](https://novedit.com.tr/klip/orcin-korkut-bugu): Soğuk mavi bir evde tek başına kalan adam ile sıcak ışıklı mutfak anıları: özlemi renkle anlatan bir klip.
+- [Onur Demir – Beni Allah Korudu](https://novedit.com.tr/klip/onur-demir-beni-allah-korudu): Beyaz takım elbiseli şarkıcı, bağlama, darbuka ve alev rengi dumanlar arasında dans eden bir dansçı: enerjisi yüksek bir eğlence klibi.
+- [Erol Aykan – Eşşekler Gibi Seviyorum](https://novedit.com.tr/klip/erol-aykan-essekler-gibi-seviyorum): Kırmızı gömlekli bir yarışmacı, şaşkın jüri ve ayakta alkışlayan seyirciler: mizahı ciddiye alan bir klip.
+- [Erol Aykan – Titanik Gibi Battı Aşkımız](https://novedit.com.tr/klip/erol-aykan-titanik): Ay ışığında ilerleyen gemi, buzlu sular, balo salonunda dans eden bir çift: 1910’ların dünyasını kuran bir dönem klibi.
+- [Necati Tofur – Yanar Giderim](https://novedit.com.tr/klip/necati-tofur-yanar-giderim): Stüdyo mikrofonu başındaki güçlü yakın planlar ile gece şehrinde tek başına yürüyen takım elbiseli bir adamın hikâyesi.
+- [Ömür Özdoğan – Yanlış Adres](https://novedit.com.tr/klip/omur-ozdogan-yanlis-adres): Gün batımı, deniz kıyısı ve tek başına yürüyen bir adam: tek ışık ve tek renkle kurulmuş sakin bir klip.
+- [Gökhan Aksoy – Unutacağım](https://novedit.com.tr/klip/gokhan-aksoy-unutacagim): Evden çıkıp üstü açık siyah arabasıyla sahil yoluna düşen bir adam: gün batımında başlayıp gece biten bir yol hikâyesi.
+- [Yunus Can Akıl – Tek Gamzelim](https://novedit.com.tr/klip/yunus-can-akil-tek-gamzelim): İstanbul sokaklarından gül bahçesine, sahilden loş odalara uzanan romantik bir hikâye klibi.

@@ -421,7 +421,8 @@ Yapay zeka müzik klibi, şarkıcının fotoğraflarından üretilen sahnelerin 
 İyi bir sonucu üç şey belirler: yüzün sahneden sahneye aynı kalması (
 ), dudakların sözlerle eşleşmesi ve görüntülerin şarkının ritmine göre kurgulanması.
 ## Gerçek müşterilerimizin klipleri
-Aşağıdaki kliplerin tamamı sanatçıların ya da yapımcılarının YouTube kanallarında yayında. Tıklayıp doğrudan yayınlandığı yerde izleyebilirsiniz.
+Aşağıdaki kliplerin tamamı sanatçıların ya da yapımcılarının YouTube kanallarında yayında. Tıklayıp klibi izleyebilir, sahnelerini ve künyesini görebilirsiniz. Tüm görseller
+klip galerisinde
 Orçin Korkut – Kanamaktan Ziyan OldumDiamond Paket
 Orçin Korkut – BuğuDiamond Paket
 Erol Aykan – TitanikGold Paket
@@ -504,6 +505,8 @@ Evet. Süreç baştan sona online yürür; materyaller WhatsApp veya dijital ort
 Şarkınızı ve birkaç fotoğrafınızı gönderin; size uygun paketi ve teslim tarihini birlikte belirleyelim.
 Paketleri Gör
 Türkiye genelinde yapay zeka destekli müzik klibi, film prodüksiyonu ve müzik üretimi.
+Klip Galerisi
+Müzik Klibi Fiyatları
 © 2026 NOV PRODUCTION. Tüm Hakları Yaman Medya Tarafından Saklıdır.
 
 === SAYFA: https://novedit.com.tr/yuz-koruma ===
@@ -931,6 +934,17 @@ En-Boy Oranı (Aspect Ratio)Görüntünün genişlik/yükseklik oranı: 16:9 yat
 FPS (Kare Hızı)Saniyede gösterilen kare sayısı; sinema hissi için genellikle 24 fps kullanılır.
 Yüz KorumaYapay zeka üretiminde karakterin yüz hatlarının kişiye sadık ve sahneler arasında tutarlı kalması.
 B-RollAna sahnelerin arasına giren, atmosferi destekleyen yardımcı görüntüler.
+## Diğer Rehberlerimiz
+Müzik klibi fiyatları
+: Şarkı süresine göre hesap örnekleri ve bütçeyi etkileyen kararlar.
+Müzik klibi fikirleri
+: Şarkı türüne göre 8 klip konsepti, gerçek kliplerden sahnelerle.
+Klip senaryosu nasıl yazılır?
+: Kopyalayıp doldurabileceğiniz hazır senaryo şablonu ve örnek.
+Yapay zeka klibini YouTube’da yayınlama
+: Yapay zeka beyanı, dosya ayarları, kapak ve açıklama kontrol listesi.
+Klip galerisi
+: kliplerimizden sahneler ve hikâyeleri.
 11
 Yapay zeka ile müzik klibi yaptırmak için ne göndermem gerekiyor?
 Şarkınızın ses dosyası ve yüzünüzün net göründüğü iki açılı fotoğraf (ön ve yan profil) yeterlidir. Klibin konusu veya istediğiniz atmosfer hakkında kısa bir not süreci hızlandırır.
@@ -951,6 +965,328 @@ Klipleri ve Paketleri Gör
 Türkiye genelinde yapay zeka destekli film prodüksiyonu, müzik üretimi ve müzik klipleri üretiyoruz. Modern teknolojiyi sanatla buluşturan edit merkezi.
 Müzik Klibi Paketleri
 
+=== SAYFA: https://novedit.com.tr/muzik-klibi-fiyatlari ===
+Fiyat Rehberi
+## Müzik Klibi
+Fiyatları 2026
+Klip bütçenizi teklif beklemeden hesaplayın. Aşağıdaki rakamlar NOV Production’ın herkese açık paket fiyatlarıdır.
+Hesap Örnekleri
+## Müzik klibi kaça yapılır?
+NOV Production’da yapay zeka destekli müzik klibi 19.999 TL ile 29.999 TL arasındadır. Eko paket 19.999 TL, Gold paket 24.999 TL, Diamond paket 29.999 TL’dir. Paket süresini aşan her ek dakika 1.000 TL’dir.
+Geleneksel çekimde fiyat; ekip, mekân, ekipman, oyuncu ve çekim günü sayısına göre projeden projeye değişir. Bu yüzden tek bir piyasa rakamı vermiyoruz; çekim düşünüyorsanız en az iki üç ekipten kalem kalem yazılı teklif almanızı öneririz.
+## Şarkı süresine göre hesap örnekleri
+Şarkı süresiEkoGoldDiamond
+3 dakika
+4 dakika
+20.999 TL
+25.999 TL
+5 dakika
+21.999 TL
+26.999 TL
+30.999 TL
+Eko ve Gold 3 dakikaya, Diamond 4 dakikaya kadar süreyi kapsar. Süreniz tam dakikaya denk gelmiyorsa kesin tutarı başlamadan önce yazılı olarak netleştiririz.
+## Hangi paket size uygun?
+## Eko
+720p ve basit yüz koruma. İlk klibini deneyenler ve sosyal medya paylaşımı için.
+## Gold
+1080p Full HD, temel yüz koruma ve profesyonel geçişler. YouTube’da yayınlanacak klipler için.
+## Diamond
+4K / 8K, tam verimli yüz koruma, üst düzey renk ve kurgu. Yüzün önde olduğu resmî klipler için.
+Her paketten gerçek bir örnek izleyin:
+Gökhan Aksoy – UnutacağımYol hikâyesi klibi
+Erol Aykan – Titanik Gibi Battı AşkımızDönem filmi atmosferli klip
+Orçin Korkut – Beyazlar AşkınaAsker hikâyesi, romantik klip
+## Bütçeyi ne artırır, ne düşürür?
+Süre: Paket sınırını aşan her dakika ek ücrettir. Uzun bir giriş ya da çıkış bölümünü kısaltmak bütçeyi düşürebilir.
+Yüzün önemi: Yakın plan ağırlıklı bir klipte yüz koruma seviyesi belirleyicidir. Manzara ve hikâye ağırlıklı kliplerde daha küçük bir paket yeterli olabilir.
+Yayın yeri: Yalnızca telefonda izlenecek bir paylaşım ile televizyonda ya da büyük ekranda gösterilecek klip aynı çözünürlüğe ihtiyaç duymaz.
+Onaydan sonra değişiklik: Onayladığınız senaryoyu üretim başladıktan sonra değiştirmek yeni çalışma sayılabilir. Fikrinizi baştan netleştirmek en kolay tasarruftur.
+## Teklif alırken sorulacak 6 soru
+## Fiyata tam olarak neler dahil?
+Süre, çözünürlük, kurgu ve renk düzenleme yazılı olmalı.
+## Ek ücret hangi durumda çıkar?
+Ek dakika ve onay sonrası değişiklik koşullarını sorun.
+## Sahneleri üretimden önce görecek miyim?
+Onay aşaması yoksa sonucu ancak iş bitince görürsünüz.
+## Yayındaki gerçek işleriniz hangileri?
+Sanatçının kendi kanalında yayınlanmış klipler en güvenilir örnektir.
+## Teslim süresi ne kadar?
+Bizde genellikle 3–7 iş günüdür; onay hızınız da süreyi etkiler.
+## Şirketin resmî kaydı var mı?
+Unvan ve vergi numarasını isteyin. Bizimkiler
+hakkımızda sayfasında
+açıkça yazar.
+En ucuz müzik klibi paketi ne kadar?
+En uygun paketimiz 19.999 TL’lik Eko pakettir. 3 dakikaya kadar, 720p çözünürlükte ve basit yüz korumalı bir klip içerir.
+Klip yaptırmadan önce deneme yapılabilir mi?
+Evet. 1.000 TL karşılığında kendi şarkınız ve fotoğraflarınızla 15 saniyelik demo hazırlanır. Ücretsiz demo yalnızca duyurulan kampanya dönemlerinde geçerlidir.
+Ödeme ne zaman yapılır?
+Hizmet bedeli üretim başlamadan önce alınır. Ayrıntılar
+sayfasındadır.
+Şarkının kendisini de yaptırabilir miyim?
+Evet. Kişiye özel şarkıları kardeş markamız
+hazırlar; klip ayrı olarak NOV Production’da yapılır.
+## Okumaya devam edin
+Müzik klibi nasıl yapılır? (kapsamlı rehber)
+
+=== SAYFA: https://novedit.com.tr/muzik-klibi-fikirleri ===
+İlham Rehberi
+Fikirleri
+Her fikri yayındaki gerçek bir klibimizden sahneyle gösteriyoruz. Şarkınıza en yakın olanı seçin, gerisini birlikte kuralım.
+Fikirlere Bak
+## Klip fikri nasıl bulunur?
+En kısa yol, şarkının tek cümlelik özetini çıkarmaktır: “Kim, kime, ne söylüyor?” Cevap bir ayrılıksa anı ve bugün karşıtlığı, bir eğlenceyse sahne ve kalabalık, bir benzetmeyse o benzetmenin dünyası işe yarar.
+## 1. Zamanla sınanan aşk hikâyesi
+Ayrılık sahnelerini siyah beyaz, kavuşma sahnelerini sıcak renkte kurmak hikâyeyi yazı olmadan anlatır. Türkü, arabesk ve duygusal pop için güçlü bir seçimdir. Örnek:
+Gece sahilde ışık zincirleri altındaki masada kahve içip gülüşen çift
+Hastane yatağında gözleri dolan kadına uzatılan kırmızı yüzük kutusu
+## 2. Konser ve performans
+Sis, tek renk ışık ve kalabalık… Rock ve yüksek tempolu şarkılarda şarkıcıyı sahnede göstermek enerjiyi taşır. Araya gece yolculuğu gibi ikinci bir mekân eklemek tekrarı önler. Örnek:
+Kanamaktan Ziyan Oldum
+Turkuaz sahne ışığında mikrofon başında şarkı söyleyen siyah ceketli vokal
+Konser kalabalığında gözlerini kapatıp şarkıyı dinleyen kadın
+## 3. Boş ev ve anılar
+Bugünü soğuk mavi, geçmişi gün ışığıyla göstermek özlem şarkılarına çok yakışır. Az mekân kullandığı için bütünlüğü de kolay korunur. Örnek:
+Buğu
+Dantel perdeli pencere önünde alın alına duran çift
+Sis içinde duran kadının üzerine bindirilmiş erkek gözleri
+## 4. Dönem filmi
+Eski bir liman, balo salonu ya da tarihî bir şehir… Gerçekte kurması çok pahalı olan dünyalar yapay zeka klibinin en büyük avantajıdır. Örnek:
+Titanik Gibi Battı Aşkımız
+Eski bir limanda gemiye el sallayan ve ağlayan yaşlı çift
+Tiyatro salonunda orkestra önünde ağlayarak şarkı söyleyen kadın solist
+## 5. Komedi ve televizyon programı
+Muzip bir şarkıyı yarışma programı gibi tanıdık bir kalıba yerleştirmek, izleyiciyi hemen içine alır. Tepki veren yüzler şakayı büyütür. Örnek:
+Eşşekler Gibi Seviyorum
+Erol Aykan – Eşşekler Gibi Seviyorum klip kapağı: güneş gözlüklü eşek ve kırmızı kalpler
+Ayakta alkışlayan seyirciler önünde gülen jüri üyesi
+## 6. Gazino ve oryantal eğlence
+Büyük salon, canlı enstrümanlar ve dans; oyun havası ve düğün şarkılarının doğal dünyasıdır. Örnek:
+Beni Allah Korudu
+Kalabalık önünde kollarını açmış beyaz takım elbiseli şarkıcı
+Loş restoranda kameraya bakan beyaz takım elbiseli şarkıcının yakın planı
+## 7. Yol hikâyesi
+Yola çıkmak, durmak ve varmak… Yolculuk, unutma ve yeni başlangıç şarkıları için hazır bir senaryodur. Örnek:
+Unutacağım
+Üstü açık arabada saçları savrulan gülümseyen kadın
+Yıldızlı gecede karanlık denizin önünde şarkı söyleyen adam
+## 8. Tek karakter, tek ışık
+Doğada yürüyen ya da mikrofon başında duran tek bir kişi, sözü güçlü şarkılara yeter. Bütçe dostudur ve dikkati yoruma toplar. Örnekler:
+Yanlış Adres
+Yanar Giderim
+Gün batımında deniz kıyısında uzaklara bakan sakallı erkek karakter
+Siyah fonda stüdyo mikrofonu başında şarkı söyleyen erkek vokal
+## Şarkınıza göre hızlı seçim
+Şarkının duygusuUygun konseptRenk önerisi
+Ayrılık, özlem
+Boş ev ve anılar, yol hikâyesi
+Mavi bugün, sıcak geçmiş
+Aşk, kavuşma
+Zamanla sınanan aşk hikâyesi
+Gün batımı, amber
+Öfke, isyan
+Konser ve gece şehri
+Turkuaz, siyah
+Eğlence, oyun havası
+Gazino, komedi
+Altın, kırmızı
+Destansı benzetme
+Dönem filmi
+Siyah beyaz, koyu mavi
+Kendi klip fikrim yoksa ne olur?
+Sorun değil. Şarkınızı dinleyip sözlerine ve duygusuna göre senaryoyu biz yazarız; üretime geçmeden önce onayınıza sunarız.
+Birden fazla konsept aynı klipte olabilir mi?
+Olabilir, ama iki dünyayı geçmemenizi öneririz. Örneğin sahne performansı ile bir aşk hikâyesi birlikte iyi çalışır; dört ayrı konsept klibi dağıtır.
+Beğendiğim bir klibin aynısı yapılabilir mi?
+Tarzını, ışığını ve temposunu örnek alabiliriz. Başka bir klibin sahnelerini birebir kopyalamak yerine şarkınıza özgü bir hikâye kurarız.
+
+=== SAYFA: https://novedit.com.tr/klip-senaryosu-nasil-yazilir ===
+Senaryo Rehberi
+## Klip Senaryosu
+Nasıl Yazılır?
+Senarist olmanız gerekmiyor. Beş soruya cevap verin, şablonu doldurun, şarkınızın klibi kâğıt üzerinde ortaya çıksın.
+Hazır Şablon
+Örneğe Bak
+## Klip senaryosu nedir?
+Klip senaryosu, şarkının hangi bölümünde ekranda ne görüneceğini anlatan kısa plandır. Film senaryosu gibi diyalog içermez; mekân, karakter, eylem ve ışığı şarkının bölümleriyle eşleştirir. Bir sayfa çoğu şarkı için yeterlidir.
+## 5 adımda klip senaryosu
+## Şarkıyı tek cümleye indirin
+“Terk edilen bir adam, eski evine son kez dönüyor.” gibi. Bu cümleye uymayan her sahneyi sonradan eleyeceksiniz.
+## Karakterleri sınırlayın
+Çoğu klip için bir ya da iki karakter yeter. Her karakterin yaşını, kıyafetini ve şarkıcı olup olmadığını yazın.
+## İki ya da üç mekân seçin
+Az mekân, klibi daha bütün gösterir. Mekânları zıt seçin: kapalı ve açık, geçmiş ve bugün.
+## Şarkıyı bölümlere ayırın
+Giriş, kıta, nakarat, köprü ve final. Nakarata en güçlü görüntüyü, finale cevabı koyun.
+## Işığı ve rengi yazın
+Her zaman ya da mekân için tek bir renk belirleyin. İzleyici nerede olduğunu renkten anlar.
+## Hazır klip senaryosu şablonu
+Aşağıdaki metni kopyalayıp doldurun ve bize WhatsApp’tan gönderin. Boş bıraktığınız yerleri birlikte tamamlarız.
+Kopyalayın ve doldurun
+Şarkının adı ve süresi: …
+Tek cümlelik hikâye: …
+Ana karakter (yaş, kıyafet): …
+İkinci karakter (varsa): …
+Mekânlar (en fazla üç): …
+Giriş bölümünde görünen: …
+Kıtada görünen: …
+Nakaratta görünen: …
+Final sahnesi: …
+Renk ve ışık: …
+Mutlaka olsun dediğim nesne ya da an: …
+Kesinlikle istemediğim şey: …
+Beğendiğim örnek klip: …
+## Örnek: bir yol hikâyesi nasıl planlanır?
+Bu tablo, yayındaki
+klibinin görünen akışını şablona göre özetliyor.
+BölümEkranda ne var?Işık
+Karakter evden çıkıyor, arabasını hazırlıyor
+Gün batımı
+Gelişme
+Sahil yolu, kahve molası, araya giren anılar
+Altın rengi
+Dönüş
+Yol devam ederken hava kararıyor
+Koyu, soğuk
+Final
+Ay ışığında karanlık deniz
+Gece
+Gün batımında dalgaların önünde sarılan çift
+## En sık yapılan hatalar
+## Yapın
+Şarkının tek bir ana duygusunu seçin
+Nakarat için akılda kalan bir görüntü bulun
+Sizin için anlamı olan bir nesne ekleyin
+Değişikliği senaryo onayından önce söyleyin
+## Yapmayın
+Sözlerin her satırını birebir göstermeye çalışmayın
+Üç dakikaya on farklı mekân sığdırmayın
+“Güzel olsun” deyip ayrıntı vermeden bırakmayın
+Başka bir klibin sahnelerini aynen istemeyin
+Senaryoyu ben mi yazmalıyım?
+Zorunlu değil. Yalnızca şarkınızı ve birkaç cümlelik isteğinizi göndermeniz yeterli. Senaryoyu biz yazarız ve üretime başlamadan önce onayınıza sunarız.
+Senaryo onaylandıktan sonra değişiklik yapılabilir mi?
+Onaylanan aşamaya ait sonradan gelen istekler yeni çalışma ya da revizyon sayılabilir. Bu yüzden değişikliklerinizi onaydan önce iletmenizi öneririz. Ayrıntılar
+çalışma koşullarında
+Bir klip senaryosu ne kadar uzun olmalı?
+Üç dört dakikalık bir şarkı için genellikle bir sayfa yeterlidir. Önemli olan uzunluk değil, her bölümde ne görüneceğinin belli olmasıdır.
+## Senaryonuzu Gönderin
+Şablonu doldurun ya da yalnızca şarkınızı gönderin; hikâyeyi birlikte kuralım.
+
+=== SAYFA: https://novedit.com.tr/youtube-klip-yayinlama ===
+Yayın Rehberi
+## Klibinizi YouTube’da
+Yayınlayın
+Klibiniz hazır. Yükleme günü hiçbir şeyi atlamamak için bu kontrol listesini kullanın.
+Yapay Zeka Beyanı
+Açıklama Şablonu
+## Yapay zeka ile yapılan klip YouTube’a yüklenir mi?
+Evet, yüklenir. YouTube yapay zeka kullanımını yasaklamıyor; gerçekçi görünen yapay zeka içeriğinin yükleme sırasında açıklanmasını istiyor. Şarkının ve görüntülerin hakları sizde ya da izinli olmalıdır.
+## Yapay zeka beyanı ne zaman gerekir?
+YouTube Yardım sayfasına göre (Aralık 2026) içerik şu durumlardan birine giriyorsa açıklama gerekir:
+Gerçek bir kişiyi, söylemediği ya da yapmadığı bir şeyi yapmış gibi gösteriyorsa
+Gerçek bir olayın ya da yerin görüntüsünü değiştiriyorsa
+Hiç yaşanmamış ama gerçekçi görünen bir sahne oluşturuyorsa
+Videonun ana odağı olan müzik yapay zeka ile üretildiyse
+Fotoğraftan üretilen gerçekçi bir müzik klibi bu tanıma girer. Yükleme sırasında YouTube Studio’daki “Yapay zeka kullanımı” ayarından bildirin. Güncel kural için
+YouTube’un resmî sayfasına
+bakın.
+## Yüklemeden önce haklar
+Söz ve beste: Eser başkasına aitse yazılı izin alın. Cover şarkılar için de bu geçerlidir.
+Ses kaydı: Aranje, kayıt ve miks yapanlarla kullanım konusunda anlaştığınızdan emin olun.
+Fotoğraflar: Klipte görünen kişilerin onayı olmalı. Başkasının yüzünü izinsiz kullanmayın.
+Dijital dağıtım: Şarkınız bir dağıtıcı üzerinden yayındaysa klibi yüklemeden önce hak talebi ayarlarını dağıtıcınıza sorun.
+Bu bölüm genel bilgidir, hukuki danışmanlık değildir. Anlaşmazlık ihtimali olan eserlerde bir uzmana danışın.
+## Dosya ayarları
+AyarYouTube’un önerisi
+Dosya türü
+MP4
+Görüntü kodlaması
+H.264
+Ses
+AAC-LC, 48 kHz, stereo
+Kare hızı
+Video hangi hızda hazırlandıysa o
+En boy oranı
+Klip için 16:9, Shorts için 9:16
+Kaynak:
+YouTube önerilen yükleme ayarları
+. Klibi WhatsApp’tan normal video olarak göndermek kaliteyi düşürür; size teslim edilen özgün dosyayı yükleyin.
+## Tıklanan bir kapak görseli
+1280 × 720 piksel, 16:9 oranında hazırlayın. Tek yüz ya da tek nesne seçin, şarkı adını büyük yazın ve telefonda küçülmüş haline mutlaka bakın.
+Onur Demir – Beni Allah Korudu klip kapağı: sahnede beyaz takım elbiseli şarkıcı
+Titanik Gibi Battı Aşkımız klip kapağı: ay ışığında gemi ve ağlayan erkek karakter
+## Başlık ve açıklama şablonu
+Başlık
+Sanatçı Adı – Şarkı Adı (Official Video)
+Açıklama
+Sanatçı Adı – “Şarkı Adı” yayında.
+Söz: …
+Müzik: …
+Aranje: …
+Mix – Mastering: …
+Klip: NOV Production – novedit.com.tr
+Bu klipte yapay zekadan yararlanılmıştır.
+Sosyal medya: …
+Künyeyi eksiksiz yazmak, emeği geçenlere saygının yanında şarkınızın doğru isimlerle aranıp bulunmasına da yardımcı olur.
+## Yayın günü kontrol listesi
+## Önce liste dışı yükleyin
+Görüntü ve sesi hem telefonda hem bilgisayarda kontrol edin.
+## Yapay zeka beyanını işaretleyin
+Ayarı kaydetmeden önce son kez bakın.
+## Dikey kesit hazırlayın
+Nakarattan kısa bir 9:16 bölüm, tam klibe izleyici taşır.
+## İlk yorumu siz yazın
+Şarkının hikâyesini anlatın ve bir soru sorun.
+Yapay zeka ile yapıldığını belirtmek zorunda mıyım?
+Gerçekçi görünen bir klipte evet; YouTube bunu yükleme sırasında açıklamanızı istiyor. Bir müşterimiz de
+klibinin açıklamasında yapay zekadan destek alındığını yazdı.
+NOV Production klibi benim kanalıma yükler mi?
+Klip size yayına hazır dosya olarak teslim edilir ve kendi kanalınızdan siz yayınlarsınız. Hesap şifrenizi kimseyle paylaşmayın.
+Klibi hem yatay hem dikey isteyebilir miyim?
+Klipler yatay (16:9) ya da dikey (9:16) formatta teslim edilir. İkisine birden ihtiyacınız varsa başlamadan önce söyleyin, kapsamı birlikte netleştirelim.
+
+=== SAYFA: https://novedit.com.tr/klipler ===
+## Klipler ve
+Sahneler
+10 klip, 34 görsel. Tarzlara bakın, beğendiğiniz sahneyi bize gösterin.
+Klipleri Gör
+Sahnelere Bak
+## Yayındaki klipler
+Her klibin kendi sayfasında videoyu, sahneleri, hikâyeyi ve künyeyi bulabilirsiniz. Kliplerin tamamı YouTube'da yayında.
+Orçin Korkut – Kanamaktan Ziyan OldumRock performansı ve gece yolculuğu
+Orçin Korkut – BuğuAnı ve yalnızlık klibi
+Onur Demir – Beni Allah KoruduOryantal ve gazino klibi
+Erol Aykan – Eşşekler Gibi SeviyorumEğlenceli yarışma programı klibi
+Necati Tofur – Yanar GiderimŞehir ve stüdyo klibi
+Ömür Özdoğan – Yanlış AdresDoğada geçen duygusal klip
+Yunus Can Akıl – Tek GamzelimRomantik hikâye klibi
+## Yapay zeka ile üretilmiş sahneler
+Bu görseller kliplerin içinden ve kapaklarından alındı. Büyütmek için görsele dokunun.
+Altın rengi ışıkta yüz yüze bakışan çift
+Işıklı gece mekânında gülümseyen siyah gömlekli erkek karakterin yakın planı
+Bulanık şehir ışıkları önünde duygulu bakışlı erkek karakterin yakın planı
+Gün ışığı alan eski mutfakta gülümseyen çift ve ocakta çaydanlık
+Yetenek yarışması sahnesinde koyu saçlı kadın jüri üyesi
+Sıcak yan ışıkta şarkı söyleyen erkek vokalin yakın planı
+Turuncu gün batımı ışığında erkek karakterin yakın planı
+Elini çenesine dayamış gülümseyen kadın karakter
+Stüdyoda gülümseyen sarı saçlı kadın jüri üyesi
+Yıldızlı gecede gökyüzünü işaret eden dönem kıyafetli çift
+Yıldızlı gece fonunda gülümseyen takım elbiseli erkek karakter
+Zeytin ağaçları arasında şarkı söyleyen erkek karakter
+Yeşil ve turuncu ışıkta gülümseyen kadının yakın planı
+Koyu fonda gözleri kapalı, kıvırcık saçlı kadın portresi
+Yanlış Adres klip kapağı: bankta başını eğmiş oturan kot ceketli adam
+## Klibinizi planlayın
+##
+Şarkı süresine göre hesap örnekleri ve bütçeyi etkileyen kararlar.
+Şarkı türüne göre 8 klip konsepti, gerçek kliplerden sahnelerle.
+Kopyalayıp doldurabileceğiniz hazır senaryo şablonu ve örnek.
+Yapay zeka beyanı, dosya ayarları, kapak ve açıklama kontrol listesi.
+## Aklınızdaki Klibi Anlatın
+Beğendiğiniz sahnenin bağlantısını ve şarkınızı gönderin; size uygun paketi birlikte belirleyelim.
+
 === SAYFA: https://novedit.com.tr/portfoy ===
 ## Yapay Zeka Destekli Müzik Klipleri
 Klip Vitrini
@@ -969,6 +1305,7 @@ Necati Tofur - Yanar Giderim
 NOV Production · Eko Paket
 Gökhan Aksoy - Unutacağım
 ← Kaydırarak diğer klipleri görün →
+Klip galerisi: sahneler ve hikâyeler →
 Müşteri Yorumları
 ## Bizimle Çalışanlar Ne Diyor?
 Müzik sektöründen isimler ve müşterilerimizin NOV Production deneyimleri.
