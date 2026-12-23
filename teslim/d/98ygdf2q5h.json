@@ -1,0 +1,23 @@
+{
+    "musteri":  "Celil Bey",
+    "baslik":  "EyvAllah Yazılı",
+    "tarih":  "2026-12-23",
+    "dosyalar":  [
+                     {
+                         "ad":  "EyvAllah - Yazılı (final).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/98ygdf2q5h/0",
+                         "boyut":  2888127682,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/98ygdf2q5h-EyvAllah---Yazili-final-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/98ygdf2q5h-EyvAllah---Yazili-final-.mp4.p2",
+                                              "boyut":  895833282
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "98ygdf2q5h.mp3"
+}
