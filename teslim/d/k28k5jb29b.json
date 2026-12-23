@@ -1,13 +1,23 @@
 {
-    "musteri":  "Celil Bey",
-    "baslik":  "EyvAllah",
-    "tarih":  "2026-12-23",
-    "dosyalar":  [
-                     {
-                         "ad":  "EyvAllah - Final.mp4",
-                         "url":  "https://drive.usercontent.google.com/download?id=18oLItoMLtSxL5yndbCRKUVFV3SbaCMKl\u0026export=download\u0026confirm=t",
-                         "boyut":  2890112454
-                     }
-                 ],
-    "ses":  "k28k5jb29b.mp3"
+  "musteri": "Celil Bey",
+  "baslik": "EyvAllah",
+  "tarih": "2026-12-23",
+  "dosyalar": [
+    {
+      "ad": "EyvAllah - Final.mp4",
+      "url": "https://nov-indir.yamanmedya00.workers.dev/k28k5jb29b/0",
+      "boyut": 2890112454,
+      "parcalar": [
+        {
+          "url": "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/k28k5jb29b-EyvAllah---Final.mp4.p1",
+          "boyut": 1992294400
+        },
+        {
+          "url": "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/k28k5jb29b-EyvAllah---Final.mp4.p2",
+          "boyut": 897818054
+        }
+      ]
+    }
+  ],
+  "ses": "k28k5jb29b.mp3"
 }
