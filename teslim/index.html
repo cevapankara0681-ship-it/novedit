@@ -8,6 +8,8 @@
 <title>NOV Production · Dosyanız Hazır</title>
 <meta property="og:title" content="NOV Production · Dosyanız hazır">
 <meta property="og:description" content="Videonuzu tek dokunuşla indirin.">
+<!-- Drive, istek başka siteden geldiğini görürse virüs uyarısı ekranı açar; kaynak bilgisi gönderilmezse dosya doğrudan iner -->
+<meta name="referrer" content="no-referrer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
@@ -355,7 +357,8 @@
     const a = document.createElement('a');
     a.href = f.url;
     a.download = f.ad || '';      // aynı alan adındaysa dosya adını korur
-    a.rel = 'noopener';
+    a.rel = 'noopener noreferrer';
+    a.referrerPolicy = 'no-referrer';
     document.body.appendChild(a); a.click(); a.remove();
   }
   function markDone(btn) {
