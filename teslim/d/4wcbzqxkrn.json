@@ -1,0 +1,23 @@
+{
+    "musteri":  "Şükrü Bey",
+    "baslik":  "Mühür Gibi (vol final)",
+    "tarih":  "2026-12-24",
+    "dosyalar":  [
+                     {
+                         "ad":  "Şükrü Karataç - Mühür Gibi.mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/4wcbzqxkrn/0",
+                         "boyut":  3054326884,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/4wcbzqxkrn-Sukru-Karatac---Muhur-Gibi.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/4wcbzqxkrn-Sukru-Karatac---Muhur-Gibi.mp4.p2",
+                                              "boyut":  1062032484
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "4wcbzqxkrn.mp3"
+}
