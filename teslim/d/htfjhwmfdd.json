@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Mervelerdeyiz (Yazısız)",
+    "tarih":  "2026-12-26",
+    "dosyalar":  [
+                     {
+                         "ad":  "Mervelerdeyiz (Yazısız).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/htfjhwmfdd/0",
+                         "boyut":  2676090972,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/htfjhwmfdd-Mervelerdeyiz-Yazisiz-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/htfjhwmfdd-Mervelerdeyiz-Yazisiz-.mp4.p2",
+                                              "boyut":  683796572
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "htfjhwmfdd.mp3"
+}
