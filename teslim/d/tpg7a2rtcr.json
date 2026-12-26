@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Mervelerdeyiz (yazılı)",
+    "tarih":  "2026-12-26",
+    "dosyalar":  [
+                     {
+                         "ad":  "Mervelerdeyiz (Yazılı).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/tpg7a2rtcr/0",
+                         "boyut":  2670896912,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/tpg7a2rtcr-Mervelerdeyiz-Yazili-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/tpg7a2rtcr-Mervelerdeyiz-Yazili-.mp4.p2",
+                                              "boyut":  678602512
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "tpg7a2rtcr.mp3"
+}
