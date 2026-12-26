@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Mervelerdeyiz",
+    "tarih":  "2026-12-26",
+    "dosyalar":  [
+                     {
+                         "ad":  "Mervelerdeyiz - Orçin Korkut (final).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/y6cfym6zyj/0",
+                         "boyut":  2673950521,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/y6cfym6zyj-Mervelerdeyiz---Orcin-Korkut-final-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/y6cfym6zyj-Mervelerdeyiz---Orcin-Korkut-final-.mp4.p2",
+                                              "boyut":  681656121
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "y6cfym6zyj.mp3"
+}
