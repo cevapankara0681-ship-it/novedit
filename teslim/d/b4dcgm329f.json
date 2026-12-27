@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Özledim",
+    "tarih":  "2026-12-27",
+    "dosyalar":  [
+                     {
+                         "ad":  "Özledim - Orçin Korkut Vol 10.mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/b4dcgm329f/0",
+                         "boyut":  2787840105,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/b4dcgm329f-Ozledim---Orcin-Korkut-Vol-10.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/b4dcgm329f-Ozledim---Orcin-Korkut-Vol-10.mp4.p2",
+                                              "boyut":  795545705
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "b4dcgm329f.mp3"
+}
