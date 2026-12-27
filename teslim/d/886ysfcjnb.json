@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Gonca-i Hamram",
+    "tarih":  "2026-12-27",
+    "dosyalar":  [
+                     {
+                         "ad":  "Gonca-i Hamram (düzenleme).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/886ysfcjnb/0",
+                         "boyut":  3071899811,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/886ysfcjnb-Gonca-i-Hamram-duzenleme-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/886ysfcjnb-Gonca-i-Hamram-duzenleme-.mp4.p2",
+                                              "boyut":  1079605411
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "886ysfcjnb.mp3"
+}
