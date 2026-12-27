@@ -46,7 +46,7 @@ Kusursuz AI Dublaj Çözümleri
 Stüdyo Kalitesinde Mastering
 🎙️
 ## Yapay Zeka Müzik Klibi
-Seedance 2.5 Yüksek Model
+Üst Düzey Görüntü Kalitesi
 Kare Kare Kontrol Edilen Dudak Senkronu
 Sahne Sahne Onaylanan Yüz Koruma
 Sosyal Medya Reels Uyumluluğu
@@ -76,6 +76,13 @@ Yapay zeka üretimi, kurgu ve renk çalışması ekibimiz tarafından yapılır;
 04
 ## Onay & Teslim
 Önizlemeyi incelersiniz, son dokunuşlar yapılır ve projeniz yüksek kalitede teslim edilir.
+Kamera Arkası
+## Bir Klip Nasıl Doğuyor?
+Sahnelerin hikâyesini okuyun →
+Kamp ateşiDostluk ve özlem klibi
+Ormandaki ahşap evTek kişilik, karanlık atmosferli klip
+Garda bekleyişHasret ve kavuşma klibi
+Anılar arasında bir adamBölümlü aşk hikâyesi klibi
 Ekibimiz
 ## Projenizin Arkasındaki Ekip
 Her işte farklı uzmanlıklar bir arada çalışır. Sizinle tek bir temsilci ilgilenir, arka planda ekibimiz üretir.
@@ -90,7 +97,7 @@ Yüz koruma, dudak senkronu ve sahne üretimini yapay zeka modelleriyle hazırla
 Müşteri temsilcimiz her gün 09:00 – 24:00 arası yanıt veriyor.
 Portföyden
 ## Yayındaki Kliplerimizden
-Tüm klipleri izle →
+Tüm klipleri gör →
 Orçin Korkut – Beyazlar AşkınaDiamond Paket
 Ömür Özdoğan – Hep Yanlış Adreslerde AradımEko Paket
 Onur Demir – Beni Allah KoruduDiamond Paket
@@ -471,7 +478,9 @@ Ayrıntılar için
 çalışma süreci
 sayfasına veya kapsamlı
 müzik klibi nasıl yapılır
-rehberine bakabilirsiniz.
+rehberine bakabilirsiniz. Sahnelerin ardındaki kararları ise
+kamera arkası
+sayfasında anlattık.
 ## Geleneksel çekim mi, yapay zeka klibi mi?
 KonuGeleneksel çekimYapay zeka klibi
 Hazırlık
@@ -698,6 +707,8 @@ Profil görünümünün daha tutarlı oluşturulmasına,
 Saç ve yüz detaylarının korunmasına,
 Sahneler arasındaki karakter devamlılığının artırılmasına
 yardımcı olabilir. Bu nedenle proje başlamadan önce mümkün olduğunca kaliteli ve farklı açılardan fotoğraf gönderilmesini öneriyoruz.
+Bu aşamaların gerçek projelerde nasıl göründüğünü
+sayfasında örnek sahnelerle görebilirsiniz.
 
 === SAYFA: https://novedit.com.tr/calisma-kosullari ===
 ## Hizmet ve Çalışma Koşulları
@@ -711,7 +722,7 @@ Video kurgu ve edit hizmetleri,
 Görsel sahne üretimi,
 Senaryo ve sahne planlaması,
 Müzik ve görüntülerin profesyonel şekilde birleştirilmesi
-gibi hizmetler sunulmaktadır. Müzik klibi çalışmalarımızda, projenin niteliğine göre Seedance 2.5 ve Seedance 2.0'ın NOV Production'ın çalışma sistemine ve ihtiyaçlarına göre eğitilmiş/özelleştirilmiş sürümlerinden yararlanılabilmektedir.
+gibi hizmetler sunulmaktadır. Müzik klibi çalışmalarımızda, projenin niteliğine göre, NOV Production'ın çalışma sistemine ve ihtiyaçlarına göre eğitilmiş/özelleştirilmiş yapay zekâ modellerinden yararlanılabilmektedir.
 ## 2. 15 Saniyelik Demo
 Müşterilerimizin hizmeti ve çalışma kalitesini daha iyi değerlendirebilmesi amacıyla kampanyaya veya proje koşullarına bağlı olarak demo imkânı sunulabilir.
 15 saniyelik ücretli demo hizmetinin bedeli 1.000 TL'dir.
@@ -1278,6 +1289,9 @@ Zeytin ağaçları arasında şarkı söyleyen erkek karakter
 Yeşil ve turuncu ışıkta gülümseyen kadının yakın planı
 Koyu fonda gözleri kapalı, kıvırcık saçlı kadın portresi
 Yanlış Adres klip kapağı: bankta başını eğmiş oturan kot ceketli adam
+## Kamera arkası
+Üzerinde çalıştığımız kliplerden sahneler ve o sahnelerin arkasındaki kararlar.
+Kamera arkası sayfasını açın
 ## Klibinizi planlayın
 ##
 Şarkı süresine göre hesap örnekleri ve bütçeyi etkileyen kararlar.
@@ -1286,6 +1300,99 @@ Kopyalayıp doldurabileceğiniz hazır senaryo şablonu ve örnek.
 Yapay zeka beyanı, dosya ayarları, kapak ve açıklama kontrol listesi.
 ## Aklınızdaki Klibi Anlatın
 Beğendiğiniz sahnenin bağlantısını ve şarkınızı gönderin; size uygun paketi birlikte belirleyelim.
+
+=== SAYFA: https://novedit.com.tr/kamera-arkasi ===
+## Bir Klip
+Nasıl Doğuyor?
+Kamera yok, set yok; ama her sahnenin arkasında bir karar var. Son projelerimizden sahneler ve hikâyeleri.
+Projeleri Gör
+Hikâyenizi Anlatın
+Bu sayfada4 proje
+Görsel16 sahne
+Çekim setiKullanılmadı
+İlk adımŞarkıyı dinlemek
+## Bir klip nasıl doğuyor?
+Son dönemde üzerinde çalıştığımız dört klipten sahneler seçtik ve her birinde neyi, neden yaptığımızı anlattık. Bu sayfadaki görsellerin tamamı yapay zeka ile üretildi.
+Projeleri isim vermeden paylaşıyoruz. Sanatçıların yüzlerini, şarkı adlarını ve hikâyelerin sonunu göstermiyoruz; sürpriz onlara ait.
+## Kamp ateşi
+Dostluk ve özlem klibi
+Konu özlem, ama sahnede yalnızlık değil dostluk var: gece, göl kenarında yakılan bir ateş ve az konuşan üç arkadaş. Evde geçen bölümler soğuk ve mavi, ateş başı sıcak ve turuncu. İzleyici nerede olduğunu renkten anlıyor.
+İlk alev: hikâyenin sıcak rengi burada doğuyor
+Beklenen bir telefon, tek kelime etmeden anlatılıyor
+Şarkıdaki klarnet, ekranda bir karaktere dönüştü
+Vazgeçişi anlatan küçük bir hareket
+Şarkının içindeki uzun klarnet bölümü bizim için bir hediye oldu. Boş bir ara geçiş gibi bırakmak yerine klarneti ormanda çalan bir müzisyen karakteri tasarladık.
+Sizin klibiniz için
+Şarkınızda öne çıkan bir enstrüman varsa söyleyin. Bazen klibin en akılda kalan karakteri o enstrümandan çıkar.
+## Ormandaki ahşap ev
+Tek kişilik, karanlık atmosferli klip
+Bu klipte tek bir oyuncu ve tek bir ev var. Ev, sözlerdeki yıkılmışlığın kendisi. Önce bir kiriş çatlıyor, sonra bir cam; büyük an ise şarkının o anı hak ettiği söze saklanıyor.
+Bütün klibin mekânı: ormandaki ahşap ev
+Gerilim önce küçük bir çatlakla başlıyor
+Evin geçmişini anlatan ayrıntılar
+Evden sonra gelen sessizlik
+En çok uğraştığımız konu ölçüydü. Yıkımı abartırsanız film efektine döner, az gösterirseniz duygu geçmez. Bu yüzden sahneleri ayrıntılara böldük: tahta, testi, pencere, toz.
+Tek kişi ve tek mekân, zayıf bir fikir değildir. Doğru yerde büyüyen tek bir olay, on farklı mekândan daha güçlü olabilir.
+## Garda bekleyiş
+Hasret ve kavuşma klibi
+İki ayrı şehirde bekleyen iki kişi. Hikâyenin ilk yarısı yağmurlu, koyu ve sakin; şarkı yükseldiğinde ışık altın sarısına dönüyor. Değişimi izleyiciye sözle değil, havayla anlattık.
+Bekleyiş: boş gar, ıslak peron, tek bir bank
+Aynı bekleyişin diğer yarısı
+Hikâyeyi baştan sona taşıyan nesne
+Soğuk maviden altın sarısına geçiş
+İki dünyayı birbirine bağlayan şey bir nergis. Önce avuçta tek bir çiçek olarak görünüyor, sonra bütün bir tarla oluyor.
+Sözlerinizde geçen bir çiçek, bir eşya ya da bir yer varsa mutlaka belirtin. Tekrar eden tek bir nesne, sahneleri birbirine bağlar.
+## Anılar arasında bir adam
+Bölümlü aşk hikâyesi klibi
+Bir adamın hayatından geçen farklı aşklar, farklı yıllar. Karışmaması için her anıya kendi mekânını, mevsimini ve rengini verdik: deniz kenarında kahve, sonbahar parkı, boş bir balo salonu.
+Mutluluk, yüz göstermeden de anlatılır
+Mevsim değişiyor, eller yavaşça ayrılıyor
+Koca bir salonda yalnızca iki kişi
+Kalabalık şehirde tek başına
+Karakter sayısı arttıkça iş zorlaşır. Her sahnede kimin olduğu, ne giydiği ve saçının nasıl göründüğü daha senaryo aşamasında yazılır; böylece karakterlerin birbirine karışma riski baştan azalır.
+Kalabalık bir hikâye düşünüyorsanız her karakteri tek cümleyle tarif edin: yaşı, saçı, kıyafeti ve hikâyedeki yeri.
+## Her klipte uyduğumuz altı kural
+## Önce şarkı
+Senaryodan önce şarkıyı baştan sona dinleriz. Nerede yükseliyor, nerede susuyor, hangi söz öne çıkıyor? Sahnelerin yeri buna göre belirlenir.
+## Tek cümlelik hikâye
+Klip tek cümleyle anlatılamıyorsa senaryo hazır değildir. Bu cümleye uymayan sahne, güzel olsa da klibe girmez.
+## Rengin bir görevi var
+Geçmiş ile bugün, ev ile dışarısı, umut ile özlem farklı ışıklarla ayrılır. İzleyici yazı okumadan nerede olduğunu anlar.
+## Yüz ve kıyafet sabit
+Karakterlerin yüzü, saçı ve kıyafeti sahne sahne takip edilir. Fotoğrafların önemi buradan gelir:
+## Dudaklar sözle eşleşir
+Şarkı söylenen sahneleri asıl kayıtla karşılaştırırız. Sözsüz bölümlerde ise karakteri zorla söyletmeyiz; hikâyeyi oynatırız.
+## Son söz kurguda
+Üretilen sahneler tek tek izlenir. Geçişler, ritim ve renk son aşamada editörümüzün elinden geçer.
+## Siz ne yapıyorsunuz?
+## Şarkınızı gönderin
+Elinizdeki en temiz kayıt yeterli. Sözleri de yazarsanız senaryo daha isabetli olur.
+## Fotoğraflarınızı ekleyin
+Önden, sağdan ve soldan net fotoğraflar. Klipte başka biri de olacaksa onun da fotoğrafları gerekir.
+## Hikâyenizi anlatın
+Uzun bir metin şart değil. Bir anı, bir yer ya da tek bir nesne bile senaryonun başlangıcı olabilir.
+## Onaylayın
+Senaryoyu ve sahne görsellerini görür, değişiklik isteklerinizi üretim başlamadan söylersiniz.
+Aşamaların ve kuralların tamamı
+sayfasında; paketler ve fiyatlar
+müzik klibi fiyatları
+sayfasında.
+Yapay zeka klipte her şeyi bilgisayar mı yapıyor?
+Hayır. Hikâye, karakterler, ışık, sahne sırası ve hangi görüntünün kullanılacağı insan kararıdır. Yapay zeka bu kararları görüntüye çevirmemize yardım eder; seçimi, kontrolü ve kurguyu ekibimiz yapar.
+Bu sahneler gerçek bir sette mi çekildi?
+Hayır, bu sayfadaki görsellerin tamamı yapay zeka ile üretildi. Set, mekân ve oyuncu kullanılmadı.
+Kliplerin sanatçıları neden yazmıyor?
+Bu projeleri isim vermeden anlatıyoruz. Müşterimizin yüzünü, şarkısını ve hikâyenin sonunu onun yerine biz açıklamak istemeyiz. Yayındaki kliplerimizi isimleriyle
+Senaryom yoksa ne olur?
+Sorun değil. Şarkınızı ve size ne hissettirdiğini anlatmanız yeterli; senaryoyu biz yazar, onayınıza sunarız. Kendiniz denemek isterseniz
+hazır senaryo şablonumuz
+var.
+Kendi hikâyemi anlatırsam değiştirir misiniz?
+Hikâyenizin yapısını koruruz. Şarkıya daha iyi oturması için önerdiğimiz eklemeleri ayrıca belirtir, onayınızı alırız.
+Yapay zeka müzik klibi yaptırmak
+Yayındaki kliplerimiz
+## Sizin Şarkınızın Hikâyesi Ne?
+Şarkınızı gönderin, aklınızdakini birkaç cümleyle anlatın; senaryoyu birlikte kuralım.
 
 === SAYFA: https://novedit.com.tr/portfoy ===
 ## Yapay Zeka Destekli Müzik Klipleri

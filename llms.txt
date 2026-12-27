@@ -38,6 +38,7 @@
 - [Klipler ve paketler](https://novedit.com.tr/portfoy)
 - [Müzik klibi nasıl yapılır](https://novedit.com.tr/bilgilendirme): kapsamlı rehber
 - [Çalışma koşulları](https://novedit.com.tr/calisma-kosullari), [ödeme ve iade](https://novedit.com.tr/odeme-ve-iade-politikasi), [KVKK](https://novedit.com.tr/kvkk)
+- [Kamera arkası](https://novedit.com.tr/kamera-arkasi): Dört projeden sahneler; hikâye, ışık ve karakter kararlarının nedenleri
 - [Klip galerisi](https://novedit.com.tr/klipler): 10 klipten sahneler ve hikâyeler
 - [Müzik klibi fiyatları](https://novedit.com.tr/muzik-klibi-fiyatlari): Şarkı süresine göre hesap örnekleri ve bütçeyi etkileyen kararlar.
 - [Müzik klibi fikirleri](https://novedit.com.tr/muzik-klibi-fikirleri): Şarkı türüne göre 8 klip konsepti, gerçek kliplerden sahnelerle.

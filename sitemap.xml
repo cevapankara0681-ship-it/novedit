@@ -2,7 +2,7 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://novedit.com.tr/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://novedit.com.tr/yapay-zeka-muzik-klibi</loc>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://novedit.com.tr/klipler</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-1.webp</image:loc></image:image>
     <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-2.webp</image:loc></image:image>
     <image:image><image:loc>https://novedit.com.tr/assets/klip/orcin-korkut-beyazlar-askina-3.webp</image:loc></image:image>
@@ -227,5 +227,25 @@
     <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://novedit.com.tr/assets/klip/onur-demir-beni-allah-korudu-1.webp</image:loc></image:image>
     <image:image><image:loc>https://novedit.com.tr/assets/klip/erol-aykan-titanik-1.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://novedit.com.tr/kamera-arkasi</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/kamp-atesi-ilk-kivilcim.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/elde-tutulan-telefon.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/klarnet-calan-adam.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/suya-birakilan-yaprak.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/ormanda-ahsap-ev.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/catlayan-ahsap-kiris.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/raftaki-toprak-testiler.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/sisli-gece-ormani.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/bos-tren-gari.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/elde-kol-saati.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/avucta-nergis.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/nergis-tarlasinda-kavusma.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/kafede-tutusan-eller.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/sonbaharda-el-ele.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/balo-salonunda-dans.webp</image:loc></image:image>
+    <image:image><image:loc>https://novedit.com.tr/assets/kamera/yagmurlu-tas-sokak.webp</image:loc></image:image>
   </url>
 </urlset>
