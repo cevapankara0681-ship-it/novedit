@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Özledim (yazılı)",
+    "tarih":  "2026-12-29",
+    "dosyalar":  [
+                     {
+                         "ad":  "Özledim (yazılı).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/zqxwpdg7k8/0",
+                         "boyut":  3051437007,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/zqxwpdg7k8-Ozledim-yazili-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/zqxwpdg7k8-Ozledim-yazili-.mp4.p2",
+                                              "boyut":  1059142607
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "zqxwpdg7k8.mp3"
+}
