@@ -1,0 +1,23 @@
+{
+    "musteri":  "Orçin Bey",
+    "baslik":  "Özledim (yazısız)",
+    "tarih":  "2026-12-29",
+    "dosyalar":  [
+                     {
+                         "ad":  "Özledim - Orçin Korkut (Revize 2).mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/bss6jt8gnt/0",
+                         "boyut":  3051209216,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/bss6jt8gnt-Ozledim---Orcin-Korkut-Revize-2-.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/bss6jt8gnt-Ozledim---Orcin-Korkut-Revize-2-.mp4.p2",
+                                              "boyut":  1058914816
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "bss6jt8gnt.mp3"
+}
