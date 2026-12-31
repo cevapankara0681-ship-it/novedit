@@ -1,0 +1,23 @@
+{
+    "musteri":  "Celil Bey",
+    "baslik":  "Sen ol Yeter (Revizeli)",
+    "tarih":  "2026-12-31",
+    "dosyalar":  [
+                     {
+                         "ad":  "Sen ol Yeter - Revize.mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/3cmrtbhfc5/0",
+                         "boyut":  2450355456,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/3cmrtbhfc5-Sen-ol-Yeter---Revize.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/3cmrtbhfc5-Sen-ol-Yeter---Revize.mp4.p2",
+                                              "boyut":  458061056
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "3cmrtbhfc5.mp3"
+}
