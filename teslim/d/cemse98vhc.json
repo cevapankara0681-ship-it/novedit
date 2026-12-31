@@ -1,0 +1,23 @@
+{
+    "musteri":  "Celil Bey",
+    "baslik":  "Sen Ol Yeter (İlahi)",
+    "tarih":  "2026-12-31",
+    "dosyalar":  [
+                     {
+                         "ad":  "Sen Ol Yeter - Celil Kocaman Vol 3.mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/cemse98vhc/0",
+                         "boyut":  2450184789,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/cemse98vhc-Sen-Ol-Yeter---Celil-Kocaman-Vol-3.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/cemse98vhc-Sen-Ol-Yeter---Celil-Kocaman-Vol-3.mp4.p2",
+                                              "boyut":  457890389
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "cemse98vhc.mp3"
+}
