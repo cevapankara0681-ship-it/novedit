@@ -1,0 +1,27 @@
+{
+    "musteri":  "Nurullah Bey",
+    "baslik":  "Youtube Jarex",
+    "tarih":  "2026-12-31",
+    "dosyalar":  [
+                     {
+                         "ad":  "Jarex Oyuncu - PUBG kurgu 4K.mp4",
+                         "url":  "https://nov-indir.yamanmedya00.workers.dev/uhqyrnrjbc/0",
+                         "boyut":  5576913510,
+                         "parcalar":  [
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/uhqyrnrjbc-Jarex-Oyuncu---PUBG-kurgu-4K.mp4.p1",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/uhqyrnrjbc-Jarex-Oyuncu---PUBG-kurgu-4K.mp4.p2",
+                                              "boyut":  1992294400
+                                          },
+                                          {
+                                              "url":  "https://github.com/cevapankara0681-ship-it/nov-teslim/releases/download/teslim/uhqyrnrjbc-Jarex-Oyuncu---PUBG-kurgu-4K.mp4.p3",
+                                              "boyut":  1592324710
+                                          }
+                                      ]
+                     }
+                 ],
+    "ses":  "uhqyrnrjbc.mp3"
+}
